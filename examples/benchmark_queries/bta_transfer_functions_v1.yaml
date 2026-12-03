@@ -1,0 +1,27 @@
+# Transfer-function questions for the BtA instance (examples/narad_bta_instance.yaml).
+# Same format as bta_benchmark_queries_v1.yaml; run with src/run_pipeline.py --queries.
+# Answers were checked against the graph with src/check_transfer_functions.py and
+# bta_transfer_functions_v1.cypher. Numeric answers need the curve evaluated, which the
+# agent has to do in Cypher (see the [0] note in the .cypher file) or a dedicated tool.
+# Relationship structure
+- Q: Which transfer function does QV1 use, and which signal is its current readback input?
+  Ans: tf_BtA_narrow_quad; bta-qd1-ps:currentM
+- Q: What is the current setpoint signal that feeds the transfer function of QH10?
+  Ans: bta-qf10-ps:setpointS
+- Q: Which magnets share the transfer function tf_BtA_narrow_quad?
+  Ans: QV1, QH2A, QH2B, QV3, QH4, QV15
+- Q: Which field parameter group does the readback signal bta-qd1-ps:currentM ultimately determine?
+  Ans: QV1/MagneticMultipoleP (through QV1/excitation and tf_BtA_narrow_quad)
+- Q: Which field component does the DV007 excitation set, and with which curve?
+  Ans: BsL (skew, vertical corrector); tf_BtA_DV007
+- Q: What is the polarity of the QV1 excitation?
+  Ans: -1
+- Q: Which excited magnets have no field parameter group to determine?
+  Ans: DH127, DH158, DV030, DV120, DV181
+# Evaluation (current -> field -> K)
+- Q: What is the integrated gradient of QV1 at 500 A?
+  Ans: -5.317 T (curve value 5.317 T, polarity -1)
+- Q: What is the integrated gradient of QH6 at 300 A?
+  Ans: 1.334 T
+- Q: What is K1 of QH6 at 300 A?
+  Ans: 0.3714 m^-2 (Bn1L 1.334 T, L 0.4985 m, Brho 7.205 T*m from pc_ref 2.160e9 eV/c)

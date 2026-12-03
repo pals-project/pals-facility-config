@@ -21,6 +21,8 @@ prefixes:
   schema: http://schema.org/  # must match linkml:types, which declares http:// (https:// breaks linkml-convert)
   dcterms: http://purl.org/dc/terms/
   sosa: http://www.w3.org/ns/sosa/
+  bmad: https://www.classe.cornell.edu/bmad/  # used only in *_mappings
+  laura: https://github.com/astec-stfc/laura/  # used only in *_mappings
   skos: http://www.w3.org/2004/02/skos/core#
   unit: http://qudt.org/vocab/unit/
   quantitykind: http://qudt.org/vocab/quantitykind/
@@ -381,6 +383,21 @@ classes:
       component_relations:
         description: A list of component relations in the accelerator system (Component <-> Component relationships).
         range: ComponentRelation
+        multivalued: true
+        inlined_as_list: true
+      transfer_functions:
+        description: Magnet transfer functions (current to field), usually one per magnet type.
+        range: TransferFunction
+        multivalued: true
+        inlined_as_list: true
+      magnet_excitations:
+        description: One per excited magnet; curve, input signals, polarity, scale, and field target.
+        range: MagnetExcitation
+        multivalued: true
+        inlined_as_list: true
+      excitation_relations:
+        description: Relations connecting magnet current, transfer function, and field (MagnetExcitation <-> Magnet, TransferFunction, Signal, field group).
+        range: ExcitationRelation
         multivalued: true
         inlined_as_list: true
     slots:
@@ -2157,6 +2174,305 @@ classes:
         description: The azimuthal angle in spherical coordinates (in radians).
 
 # ---- Enums ---------------------------------------------------------------
+  # ---- Magnet transfer functions (current -> field) ------------------------------------------------
+  # Proposed addition (PR draft, Dec 2026). Connects magnet current to magnet field:
+  #   TransferFunction  reusable curve (table or polynomial) from coil current to one
+  #                     field component, usually shared by a magnet type.
+  #   MagnetExcitation  one node per magnet: which curve, which signals feed it,
+  #                     per-magnet scale and polarity, which field group it sets.
+  #   Relations (Edges with rdf_predicate annotations, so ingestion turns each one
+  #   into a direct graph relationship):
+  #     Magnet           -has_excitation->              MagnetExcitation
+  #     MagnetExcitation -uses_transfer_function->      TransferFunction
+  #     MagnetExcitation -has_current_setpoint_input->  Signal (A)
+  #     MagnetExcitation -has_current_readback_input->  Signal (A)
+  #     MagnetExcitation -has_field_setpoint_input->    Signal (field units)
+  #     MagnetExcitation -determines_field->            MagneticMultipoleParamGroup
+  # field = polarity * scale_factor * f(current), in PALS BnNL units; K follows from
+  # the magnet's ReferenceP and length. Edge qualifiers stay on reified relation nodes
+  # after ingestion (graph_init.cypher step 3), so per-magnet values are properties of
+  # the MagnetExcitation node. NARAD evaluates these curves into plain parameter values
+  # for the flattened, instantiated PALS lattice; PALS itself never sees them.
+  # Kept inline (not an imported module): linkml-convert resolves imports relative to
+  # the working directory while linkml-validate resolves them relative to the schema,
+  # so a separate file breaks `just gen-instance-ttl` and src/run_pipeline.py.
+
+
+  # ---------------------------------------------------------------- curves
+
+  TransferFunction:
+    is_a: Node
+    abstract: true
+    mixins:
+      - HasMetaP
+    aliases:
+      - excitation curve
+      - calibration curve
+    description: >-
+      Mapping from coil current to one multipole field component, valid over
+      a stated current range. A static, measured or fitted fact about
+      installed hardware (facility layer). Ramp rates, dynamic hysteresis,
+      and fitted machine-calibration knobs belong in twin-layer extensions.
+    attributes:
+      input_unit:
+        range: UnitEnum
+        required: true
+        description: Unit of the current input (normally A).
+      multipole_order:
+        range: integer
+        required: true
+        minimum_value: 0
+        description: Order N of the output component (0 dipole, 1 quadrupole, ...), matching mag_components.order.
+      output_unit:
+        range: UnitEnum
+        required: true
+        description: Prefer SI, T*m^(1-N) for BnNL.
+      input_min:
+        range: float
+        required: true
+      input_max:
+        range: float
+        required: true
+      sign_convention:
+        range: SignConventionEnum
+        required: true
+      monotonic:
+        range: boolean
+        required: true
+        description: >-
+          True if field strictly increases with current over [input_min,
+          input_max]; required for field-to-current inversion. Checked by
+          conformance tests.
+      hysteresis_branch:
+        range: HysteresisBranchEnum
+        required: true
+      origin:
+        range: ValueOriginEnum
+        required: true
+      source:
+        range: uri
+        description: Measurement report, magnet database record, or file this curve came from.
+      measured_on:
+        range: date
+      magnet_type:
+        range: string
+        description: Magnet type the curve applies to, for type-level curves shared by many magnets.
+
+  TransferFunctionPoint:
+    is_a: ParamGroup
+    description: One measured (current, field) pair. Order is intrinsic (sort by current).
+    attributes:
+      current:
+        range: float
+        required: true
+      field:
+        range: float
+        required: true
+
+  PolynomialTerm:
+    is_a: ParamGroup
+    description: One term coefficient * current^degree.
+    attributes:
+      degree:
+        range: integer
+        required: true
+        minimum_value: 0
+      coefficient:
+        range: float
+        required: true
+
+  TabulatedTransferFunction:
+    is_a: TransferFunction
+    close_mappings:
+      - bmad:knot   # Bmad controller x_knot / y_knot tables
+    attributes:
+      points:
+        range: TransferFunctionPoint
+        multivalued: true
+        inlined_as_list: true
+        required: true
+        minimum_cardinality: 2
+      interpolation:
+        range: InterpolationEnum
+        required: true
+      extrapolation:
+        range: ExtrapolationEnum
+        required: true
+
+  PolynomialTransferFunction:
+    is_a: TransferFunction
+    description: field = sum over terms of coefficient * current^degree, on [input_min, input_max].
+    close_mappings:
+      - laura:FieldIntegral
+    attributes:
+      terms:
+        range: PolynomialTerm
+        multivalued: true
+        inlined_as_list: true
+        required: true
+        minimum_cardinality: 1
+
+  # ------------------------------------------------------- per-magnet node
+
+  MagnetExcitation:
+    is_a: Node
+    description: >-
+      How one magnet is excited: field = polarity * scale_factor *
+      f(current), where f is the linked TransferFunction and current comes
+      from the linked current signals. NARAD extends PALS: this is never
+      exported as a PALS Controller. It is evaluated against a machine-state
+      snapshot, and only the resulting numbers enter the flattened,
+      instantiated PALS lattice that is the NARAD/PALS interface. A PALS
+      ABSOLUTE Controller with one variable is the closest design-layer
+      analogue, hence a related (not close) mapping.
+    related_mappings:
+      - pals:Controller
+    attributes:
+      field_component:
+        range: FieldComponentEnum
+        required: true
+        description: >-
+          Which component of the magnet's field group the curve sets (BnL,
+          BsL, ...). Per magnet, not per curve: one BtA corrector curve drives
+          both horizontal (BnL) and vertical (BsL) correctors, depending on how
+          the magnet is mounted.
+      scale_factor:
+        range: float
+        required: true
+        description: Fixed per-magnet hardware scale applied to a shared curve (1.0 if none).
+      polarity:
+        range: integer
+        required: true
+        minimum_value: -1
+        maximum_value: 1
+        description: +1 or -1 (wiring polarity and model sign convention).
+
+  # ------------------------------------------------------------- relations
+
+  ExcitationRelation:
+    is_a: Edge
+    abstract: true
+    description: Relations that connect a magnet's current, its transfer function, and its field.
+
+  HasExcitation:
+    is_a: ExcitationRelation
+    description: The magnet is excited as described by the MagnetExcitation.
+    slot_usage:
+      subject:
+        range: Magnet
+      object:
+        range: MagnetExcitation
+      predicate:
+        required: true
+        equals_string: HasExcitation
+    annotations:
+      rdf_predicate: pals_config:has_excitation
+
+  UsesTransferFunction:
+    is_a: ExcitationRelation
+    description: The excitation converts current to field with this curve.
+    slot_usage:
+      subject:
+        range: MagnetExcitation
+      object:
+        range: TransferFunction
+      predicate:
+        required: true
+        equals_string: UsesTransferFunction
+    annotations:
+      rdf_predicate: pals_config:uses_transfer_function
+
+  HasCurrentSetpointInput:
+    is_a: ExcitationRelation
+    description: >-
+      Current setpoint that feeds the curve (e.g. MQW1I03.S, A). The signal
+      must also be bound to the magnet by HasSetpointSignal.
+    slot_usage:
+      subject:
+        range: MagnetExcitation
+      object:
+        range: Signal
+      predicate:
+        required: true
+        equals_string: HasCurrentSetpointInput
+    annotations:
+      rdf_predicate: pals_config:has_current_setpoint_input
+
+  HasCurrentReadbackInput:
+    is_a: ExcitationRelation
+    description: >-
+      Current readback that feeds the curve (e.g. MQW1I03M, A); preferred for
+      reconstructing the actual machine. The signal must also be bound to
+      the magnet by HasReadbackSignal.
+    slot_usage:
+      subject:
+        range: MagnetExcitation
+      object:
+        range: Signal
+      predicate:
+        required: true
+        equals_string: HasCurrentReadbackInput
+    annotations:
+      rdf_predicate: pals_config:has_current_readback_input
+
+  HasFieldSetpointInput:
+    is_a: ExcitationRelation
+    description: >-
+      Setpoint already in field units (e.g. CEBAF MQW1I03.BDL in G), where
+      the IOC applies the curve. It gives the field by unit conversion
+      alone; the curve then gives the expected current, to compare with the
+      current readback.
+    slot_usage:
+      subject:
+        range: MagnetExcitation
+      object:
+        range: Signal
+      predicate:
+        required: true
+        equals_string: HasFieldSetpointInput
+    annotations:
+      rdf_predicate: pals_config:has_field_setpoint_input
+
+  DeterminesField:
+    is_a: ExcitationRelation
+    description: >-
+      The excitation sets the component of order TransferFunction.multipole_order
+      (and type MagnetExcitation.field_component) in this field parameter group
+      of the same magnet. This is where a computed BnNL (and K) lands.
+    related_mappings:
+      - sosa:actsOnProperty
+    slot_usage:
+      subject:
+        range: MagnetExcitation
+      object:
+        range: MagneticMultipoleParamGroup
+      predicate:
+        required: true
+        equals_string: DeterminesField
+    annotations:
+      rdf_predicate: pals_config:determines_field
+
+  TransferFunctionCatalog:
+    description: >-
+      Container for a stand-alone file of transfer functions and excitations
+      (for example a magnet-measurement library kept apart from the facility
+      file). Not a tree root: validate such a file with
+      --target-class TransferFunctionCatalog. In a facility instance the same
+      three lists are attributes of Facility.
+    attributes:
+      transfer_functions:
+        range: TransferFunction
+        multivalued: true
+        inlined_as_list: true
+      magnet_excitations:
+        range: MagnetExcitation
+        multivalued: true
+        inlined_as_list: true
+      excitation_relations:
+        range: ExcitationRelation
+        multivalued: true
+        inlined_as_list: true
+
 enums:
   IdentifierTypeEnum:
     description: Controlled values for identifier types.
@@ -2670,3 +2986,50 @@ enums:
         description: Zero phase is at the stable zero crossing for particles below transition.
       ABOVE_TRANSITION:
         description: Zero phase is at the stable zero crossing for particles above transition..
+
+  # ---- Magnet transfer functions (see the classes section of the same name) ----
+  FieldComponentEnum:
+    permissible_values:
+      BnL:
+        description: Length-integrated normal component (PALS BnNL)
+      BsL:
+        description: Length-integrated skew component (PALS BsNL)
+      Bn:
+        description: Normal component (PALS BnN)
+      Bs:
+        description: Skew component (PALS BsN)
+      Bsol:
+        description: Solenoid field (PALS SolenoidP.Bsol)
+  SignConventionEnum:
+    permissible_values:
+      as_given:
+        description: The curve is evaluated directly; negative currents need input_min < 0.
+      odd_extension:
+        description: >-
+          For current < 0, field(I) = f(0) + sign(I) * (f(|I|) - f(0)), LAURA
+          FieldIntegral's convention (sign applied to all non-constant terms).
+  InterpolationEnum:
+    permissible_values:
+      linear:
+      monotone_cubic:
+        description: Shape-preserving piecewise cubic (PCHIP)
+      cubic_spline:
+  ExtrapolationEnum:
+    permissible_values:
+      error:
+      clamp:
+      linear:
+  HysteresisBranchEnum:
+    permissible_values:
+      ascending:
+      descending:
+      standardized:
+        description: Measured after a defined standardization (degauss) cycle
+      unspecified:
+  ValueOriginEnum:
+    permissible_values:
+      measured:
+      fitted:
+      design:
+      substituted:
+        description: Copied from another magnet or facility as a placeholder

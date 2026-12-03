@@ -1,0 +1,49 @@
+# Stand-alone transfer-function file (TransferFunctionCatalog): a tabulated curve and a magnet
+# whose control system already takes a setpoint in field units.
+#
+#   uv run linkml-validate -s src/narad/schema/narad.yaml -C TransferFunctionCatalog \
+#       examples/transfer_functions_example.yaml
+#
+# The magnet, field-group, and signal ids are real ids from examples/INJECTOR.linkml.yaml
+# (CEBAF MQW1I03 has a field setpoint MQW1I03.BDL in G, a current setpoint MQW1I03.S in A,
+# and a current readback MQW1I03M). The TABLE VALUES ARE MADE UP: they stand in for the
+# CED FieldMap attachment and must not be used for machine settings.
+# The BtA instance (examples/narad_bta_instance.yaml) shows polynomial curves embedded in a
+# facility file; this file shows the parts BtA does not use.
+transfer_functions:
+  - id: tf_MQW_standardized
+    kind: TabulatedTransferFunction
+    magnet_type: MQW
+    input_unit: A
+    multipole_order: 1
+    output_unit: T
+    input_min: 0.0
+    input_max: 9.9                # matches the CED Hmax of MQW1I03
+    sign_convention: odd_extension  # negative currents mirror the positive branch
+    monotonic: true
+    hysteresis_branch: standardized
+    origin: measured
+    points:
+      - {id: tf_MQW_standardized/p0, current: 0.0, field: 0.0}
+      - {id: tf_MQW_standardized/p1, current: 2.0, field: 0.0040}
+      - {id: tf_MQW_standardized/p2, current: 4.0, field: 0.0080}
+      - {id: tf_MQW_standardized/p3, current: 6.0, field: 0.0119}
+      - {id: tf_MQW_standardized/p4, current: 8.0, field: 0.0157}
+      - {id: tf_MQW_standardized/p5, current: 9.9, field: 0.0190}
+    interpolation: linear
+    extrapolation: error
+magnet_excitations:
+  - id: MQW1I03/excitation
+    kind: MagnetExcitation
+    field_component: BnL
+    scale_factor: 1.0
+    polarity: 1
+excitation_relations:
+  - {id: MQW1I03.has_excitation, subject: MQW1I03, predicate: HasExcitation, object: MQW1I03/excitation}
+  - {id: MQW1I03/excitation.curve, subject: MQW1I03/excitation, predicate: UsesTransferFunction, object: tf_MQW_standardized}
+  # Field setpoint: the IOC applies its own curve; the field follows by unit conversion
+  # (G -> T), and this curve gives the expected current to compare with the readback.
+  - {id: MQW1I03/excitation.field_setpoint, subject: MQW1I03/excitation, predicate: HasFieldSetpointInput, object: MQW1I03.BDL}
+  - {id: MQW1I03/excitation.setpoint, subject: MQW1I03/excitation, predicate: HasCurrentSetpointInput, object: MQW1I03.S}
+  - {id: MQW1I03/excitation.readback, subject: MQW1I03/excitation, predicate: HasCurrentReadbackInput, object: MQW1I03M}
+  - {id: MQW1I03/excitation.field, subject: MQW1I03/excitation, predicate: DeterminesField, object: MQW1I03/MagneticMultipoleP}
