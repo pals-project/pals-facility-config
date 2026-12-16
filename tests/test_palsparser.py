@@ -87,7 +87,7 @@ def test_custom_translator_uses_only_selected_iota_lattice_branch(
     facility = yaml.safe_load(output.read_text(encoding="utf-8"))["facility"]
 
     assert [beamline["id"] for beamline in facility["beamlines"]] == [
-        "inst:IOTA_RING"
+        "IOTA_RING"
     ]
     assert len(facility["components"]) == 102
     assert len(facility["component_relations"]) == 101
@@ -117,8 +117,8 @@ def test_bta_twiss_update_matches_current_lattice(tmp_path: Path) -> None:
     document = yaml.safe_load(output.read_text())
     components = document["facility"]["components"]
     assert len(components) == 163
-    assert {"inst:DH1T", "inst:DH23T"}.isdisjoint(c["id"] for c in components)
-    dh1b = next(c for c in components if c["id"] == "inst:DH1B")
+    assert {"DH1T", "DH23T"}.isdisjoint(c["id"] for c in components)
+    dh1b = next(c for c in components if c["id"] == "DH1B")
     assert dh1b["LongitudinalPlacementP"]["s_position"] == 6.592
     assert "beta_a" in dh1b["TwissP"]
 
@@ -155,7 +155,7 @@ def test_translator_derives_multipass_after_placeholder_expansion(
     )
     assert solenoid["SolenoidP"]["Bsol"] == 0.5
     # Upstream removes Placeholder elements during lattice expansion.
-    assert all(c["id"] != "inst:UNRESOLVED_PLACEHOLDER" for c in facility["components"])
+    assert all(c["id"] != "UNRESOLVED_PLACEHOLDER" for c in facility["components"])
     assert "multipass identity and relationships are not yet defined" in result.stderr
     assert len(facility["component_relations"]) == 3
 
@@ -179,7 +179,7 @@ def test_translator_reports_unresolved_line_reference(tmp_path: Path) -> None:
     bend = next(
         component
         for component in document["facility"]["components"]
-        if component["id"] == "inst:S1"
+        if component["id"] == "S1"
     )
 
     assert "patch1 (unresolved reference)" in result.stderr
@@ -207,23 +207,23 @@ def test_ex_lattice_translates_includes_inheritance_and_repeats(
     facility = document["facility"]
     components = {component["id"]: component for component in facility["components"]}
 
-    assert facility["beamlines"][0]["id"] == "inst:INJ_LINE"
+    assert facility["beamlines"][0]["id"] == "INJ_LINE"
     assert facility["beamlines"][0]["multipass"] is True
     assert list(components) == [
-        "inst:THINGZ",
-        "inst:Q1A",
-        "inst:DH1A_001",
-        "inst:PUEH001_001",
-        "inst:QUAD1_001",
-        "inst:DH1A_002",
-        "inst:PUEH001_002",
-        "inst:QUAD1_002",
+        "THINGZ",
+        "Q1A",
+        "DH1A_001",
+        "PUEH001_001",
+        "QUAD1_001",
+        "DH1A_002",
+        "PUEH001_002",
+        "QUAD1_002",
     ]
-    assert components["inst:THINGZ"]["kind"] == "Sextupole"
-    assert components["inst:Q1A"]["LongitudinalPlacementP"]["length"] == pytest.approx(
+    assert components["THINGZ"]["kind"] == "Sextupole"
+    assert components["Q1A"]["LongitudinalPlacementP"]["length"] == pytest.approx(
         1.079360186305116e-08
     )
-    assert components["inst:QUAD1_001"]["MagneticMultipoleP"]["mag_components"] == [
+    assert components["QUAD1_001"]["MagneticMultipoleP"]["mag_components"] == [
         {"order": 1, "Bn": 1.0}
     ]
     assert len(facility["component_relations"]) == 7

@@ -26,7 +26,7 @@ facility:
   - identifier_type: LOCAL
     identifier_value: BTA
   components:
-  - id: inst:BEGINNING_B1
+  - id: BEGINNING_B1
     kind: BeginningEle
     native_types:
     - BeginningEle
@@ -35,11 +35,11 @@ facility:
     - Mark
     beamline_relation: Inline
     ReferenceP:
-      id: inst:BEGINNING_B1/ReferenceP
+      id: BEGINNING_B1/ReferenceP
       species_ref: proton
       pc_ref: 2160058016.715229
     TwissP:
-      id: inst:BEGINNING_B1/TwissP
+      id: BEGINNING_B1/TwissP
       alpha_a: 1.825
       alpha_b: -0.64998
       beta_a: 12.551
@@ -50,7 +50,7 @@ facility:
       etap_y: 0.0
       phi_a: 13.281
       phi_b: 13.334
-  - id: inst:BTASTART
+  - id: BTASTART
     kind: Marker
     native_types:
     - Marker
@@ -58,7 +58,7 @@ facility:
     - Mark
     beamline_relation: Inline
     TwissP:
-      id: inst:BTASTART/TwissP
+      id: BTASTART/TwissP
       alpha_a: 1.825
       alpha_b: -0.64998
       beta_a: 12.551
@@ -69,7 +69,7 @@ facility:
       etap_y: 0.0
       phi_a: 13.281
       phi_b: 13.334
-  - id: inst:DHF6A
+  - id: DHF6A
     kind: Bend
     native_types:
     - Bend
@@ -78,16 +78,16 @@ facility:
     - Steering
     beamline_relation: Inline
     BendP:
-      id: inst:DHF6A/BendP
+      id: DHF6A/BendP
       e2: -0.07149
       g_ref: -0.057192
     MagneticMultipoleP:
-      id: inst:DHF6A/MagneticMultipoleP
+      id: DHF6A/MagneticMultipoleP
       mag_components:
       - order: 0
         Kn: -0.057192
     TwissP:
-      id: inst:DHF6A/TwissP
+      id: DHF6A/TwissP
       alpha_a: 1.393
       alpha_b: -1.061
       beta_a: 8.4782
@@ -99,10 +99,10 @@ facility:
       phi_a: 13.403
       phi_b: 13.585
     LongitudinalPlacementP:
-      id: inst:DHF6A/LongitudinalPlacementP
+      id: DHF6A/LongitudinalPlacementP
       length: 1.25
       s_position: 1.25
-  - id: inst:DHF6T
+  - id: DHF6T
     kind: Kicker
     native_types:
     - Kicker
@@ -112,7 +112,7 @@ facility:
     beamline_relation: Inline
     plane: Horizontal
     TwissP:
-      id: inst:DHF6T/TwissP
+      id: DHF6T/TwissP
       alpha_a: 1.393
       alpha_b: -1.061
       beta_a: 8.4782
@@ -124,10 +124,10 @@ facility:
       phi_a: 13.403
       phi_b: 13.585
     LongitudinalPlacementP:
-      id: inst:DHF6T/LongitudinalPlacementP
+      id: DHF6T/LongitudinalPlacementP
       length: 0.0
       s_position: 1.25
-  - id: inst:DRF6A
+  - id: DRF6A
     kind: Drift
     native_types:
     - Drift
@@ -135,10 +135,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DRF6A/LongitudinalPlacementP
+      id: DRF6A/LongitudinalPlacementP
       length: 0.03949999999999998
       s_position: 1.289
-  - id: inst:DHF6B
+  - id: DHF6B
     kind: Bend
     native_types:
     - Bend
@@ -147,17 +147,17 @@ facility:
     - Steering
     beamline_relation: Inline
     BendP:
-      id: inst:DHF6B/BendP
+      id: DHF6B/BendP
       e1: -0.03324
       e2: -0.07149
       g_ref: -0.044728314115607806
     MagneticMultipoleP:
-      id: inst:DHF6B/MagneticMultipoleP
+      id: DHF6B/MagneticMultipoleP
       mag_components:
       - order: 0
         Kn: -0.04472831411560781
     TwissP:
-      id: inst:DHF6B/TwissP
+      id: DHF6B/TwissP
       alpha_a: 0.90861
       alpha_b: -1.4813
       beta_a: 5.3232
@@ -169,10 +169,10 @@ facility:
       phi_a: 13.608
       phi_b: 13.761
     LongitudinalPlacementP:
-      id: inst:DHF6B/LongitudinalPlacementP
+      id: DHF6B/LongitudinalPlacementP
       length: 1.3269
       s_position: 2.616
-  - id: inst:DRF6B
+  - id: DRF6B
     kind: Drift
     native_types:
     - Drift
@@ -180,10 +180,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DRF6B/LongitudinalPlacementP
+      id: DRF6B/LongitudinalPlacementP
       length: 0.4064
       s_position: 3.023
-  - id: inst:PUEH001
+  - id: PUEH001
     kind: BeamPositionMonitor
     native_types:
     - Instrument
@@ -192,10 +192,10 @@ facility:
     - BeamPositionMeasurement
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:PUEH001/LongitudinalPlacementP
+      id: PUEH001/LongitudinalPlacementP
       length: 0.0
       s_position: 3.023
-  - id: inst:DR001
+  - id: DR001
     kind: Drift
     native_types:
     - Drift
@@ -203,10 +203,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DR001/LongitudinalPlacementP
+      id: DR001/LongitudinalPlacementP
       length: 1.2518000000000002
       s_position: 4.275
-  - id: inst:MW006
+  - id: MW006
     kind: BeamProfileMonitor
     native_types:
     - Instrument
@@ -215,11 +215,11 @@ facility:
     - BeamProfileMeasurement
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:MW006/LongitudinalPlacementP
+      id: MW006/LongitudinalPlacementP
       length: 0.0
       s_position: 4.275
     MetaP:
-      id: inst:MW006/MetaP
+      id: MW006/MetaP
       description: Multiwire beam-profile monitor.
       additional_metadata:
       - key: nbr_wires_x
@@ -234,7 +234,7 @@ facility:
       - key: spacing_y
         value: '0.0015'
         datatype: Float
-  - id: inst:DR006
+  - id: DR006
     kind: Drift
     native_types:
     - Drift
@@ -242,10 +242,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DR006/LongitudinalPlacementP
+      id: DR006/LongitudinalPlacementP
       length: 0.43259999999999993
       s_position: 4.707
-  - id: inst:DV007
+  - id: DV007
     kind: Kicker
     native_types:
     - Kicker
@@ -255,12 +255,12 @@ facility:
     beamline_relation: Inline
     plane: Vertical
     MagneticMultipoleP:
-      id: inst:DV007/MagneticMultipoleP
+      id: DV007/MagneticMultipoleP
       mag_components:
       - order: 0
         Ks: 0.00019785396946390708
     TwissP:
-      id: inst:DV007/TwissP
+      id: DV007/TwissP
       alpha_a: 0.11318
       alpha_b: -2.2413
       beta_a: 2.9533
@@ -272,10 +272,10 @@ facility:
       phi_a: 14.232
       phi_b: 13.935
     LongitudinalPlacementP:
-      id: inst:DV007/LongitudinalPlacementP
+      id: DV007/LongitudinalPlacementP
       length: 0.2286
       s_position: 4.936
-  - id: inst:DR007
+  - id: DR007
     kind: Drift
     native_types:
     - Drift
@@ -283,10 +283,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DR007/LongitudinalPlacementP
+      id: DR007/LongitudinalPlacementP
       length: 0.16060000000000002
       s_position: 5.096
-  - id: inst:QV1
+  - id: QV1
     kind: Quadrupole
     native_types:
     - Quadrupole
@@ -294,12 +294,12 @@ facility:
     - Focusing
     beamline_relation: Inline
     MagneticMultipoleP:
-      id: inst:QV1/MagneticMultipoleP
+      id: QV1/MagneticMultipoleP
       mag_components:
       - order: 1
         Kn: -0.543789268756699
     TwissP:
-      id: inst:QV1/TwissP
+      id: QV1/TwissP
       alpha_a: -1.1283
       alpha_b: 3.4506
       beta_a: 3.4921
@@ -311,10 +311,10 @@ facility:
       phi_a: 14.468
       phi_b: 13.972
     LongitudinalPlacementP:
-      id: inst:QV1/LongitudinalPlacementP
+      id: QV1/LongitudinalPlacementP
       length: 0.5588
       s_position: 5.655
-  - id: inst:DRQ1
+  - id: DRQ1
     kind: Drift
     native_types:
     - Drift
@@ -322,10 +322,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DRQ1/LongitudinalPlacementP
+      id: DRQ1/LongitudinalPlacementP
       length: 0.4031500000000003
       s_position: 6.058
-  - id: inst:DH1A
+  - id: DH1A
     kind: Bend
     native_types:
     - Bend
@@ -334,17 +334,17 @@ facility:
     - Steering
     beamline_relation: Inline
     BendP:
-      id: inst:DH1A/BendP
+      id: DH1A/BendP
       edge1_int: 0.02065
       edge2_int: 0.02065
       g_ref: 0.06818582244610812
     MagneticMultipoleP:
-      id: inst:DH1A/MagneticMultipoleP
+      id: DH1A/MagneticMultipoleP
       mag_components:
       - order: 0
         Kn: 0.0681858224461081
     TwissP:
-      id: inst:DH1A/TwissP
+      id: DH1A/TwissP
       alpha_a: -1.5642
       alpha_b: 2.9935
       beta_a: 5.2955
@@ -356,10 +356,10 @@ facility:
       phi_a: 14.624
       phi_b: 14.014
     LongitudinalPlacementP:
-      id: inst:DH1A/LongitudinalPlacementP
+      id: DH1A/LongitudinalPlacementP
       length: 0.2666536729738865
       s_position: 6.325
-  - id: inst:DH1B
+  - id: DH1B
     kind: Bend
     native_types:
     - Bend
@@ -368,17 +368,17 @@ facility:
     - Steering
     beamline_relation: Inline
     BendP:
-      id: inst:DH1B/BendP
+      id: DH1B/BendP
       edge1_int: 0.02065
       edge2_int: 0.02065
       g_ref: 0.06818582244610812
     MagneticMultipoleP:
-      id: inst:DH1B/MagneticMultipoleP
+      id: DH1B/MagneticMultipoleP
       mag_components:
       - order: 0
         Kn: 0.0681858224461081
     TwissP:
-      id: inst:DH1B/TwissP
+      id: DH1B/TwissP
       alpha_a: -1.7378
       alpha_b: 2.816
       beta_a: 6.1759
@@ -390,10 +390,10 @@ facility:
       phi_a: 14.671
       phi_b: 14.034
     LongitudinalPlacementP:
-      id: inst:DH1B/LongitudinalPlacementP
+      id: DH1B/LongitudinalPlacementP
       length: 0.2666536729738865
       s_position: 6.592
-  - id: inst:DRD1
+  - id: DRD1
     kind: Drift
     native_types:
     - Drift
@@ -401,10 +401,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DRD1/LongitudinalPlacementP
+      id: DRD1/LongitudinalPlacementP
       length: 0.353954
       s_position: 6.946
-  - id: inst:QH2A
+  - id: QH2A
     kind: Quadrupole
     native_types:
     - Quadrupole
@@ -412,12 +412,12 @@ facility:
     - Focusing
     beamline_relation: Inline
     MagneticMultipoleP:
-      id: inst:QH2A/MagneticMultipoleP
+      id: QH2A/MagneticMultipoleP
       mag_components:
       - order: 1
         Kn: 1.0492993067514023
     TwissP:
-      id: inst:QH2A/TwissP
+      id: QH2A/TwissP
       alpha_a: 2.3897
       alpha_b: -3.761
       beta_a: 7.2225
@@ -429,10 +429,10 @@ facility:
       phi_a: 14.795
       phi_b: 14.119
     LongitudinalPlacementP:
-      id: inst:QH2A/LongitudinalPlacementP
+      id: QH2A/LongitudinalPlacementP
       length: 0.5588
       s_position: 7.504
-  - id: inst:DRQ2A
+  - id: DRQ2A
     kind: Drift
     native_types:
     - Drift
@@ -440,10 +440,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DRQ2A/LongitudinalPlacementP
+      id: DRQ2A/LongitudinalPlacementP
       length: 0.14119599999999966
       s_position: 7.646
-  - id: inst:QH2B
+  - id: QH2B
     kind: Quadrupole
     native_types:
     - Quadrupole
@@ -451,12 +451,12 @@ facility:
     - Focusing
     beamline_relation: Inline
     MagneticMultipoleP:
-      id: inst:QH2B/MagneticMultipoleP
+      id: QH2B/MagneticMultipoleP
       mag_components:
       - order: 1
         Kn: 1.0492993067514023
     TwissP:
-      id: inst:QH2B/TwissP
+      id: QH2B/TwissP
       alpha_a: 3.5828
       alpha_b: -16.694
       beta_a: 2.8917
@@ -468,10 +468,10 @@ facility:
       phi_a: 14.937
       phi_b: 14.166
     LongitudinalPlacementP:
-      id: inst:QH2B/LongitudinalPlacementP
+      id: QH2B/LongitudinalPlacementP
       length: 0.5588
       s_position: 8.204
-  - id: inst:DRQ2B
+  - id: DRQ2B
     kind: Drift
     native_types:
     - Drift
@@ -479,10 +479,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DRQ2B/LongitudinalPlacementP
+      id: DRQ2B/LongitudinalPlacementP
       length: 0.4599000000000001
       s_position: 8.664
-  - id: inst:XF019
+  - id: XF019
     kind: Marker
     native_types:
     - Marker
@@ -490,7 +490,7 @@ facility:
     - Mark
     beamline_relation: Inline
     TwissP:
-      id: inst:XF019/TwissP
+      id: XF019/TwissP
       alpha_a: 1.3823
       alpha_b: -22.342
       beta_a: 0.60832
@@ -501,7 +501,7 @@ facility:
       etap_y: -0.00016269
       phi_a: 15.291
       phi_b: 14.181
-  - id: inst:DR019
+  - id: DR019
     kind: Drift
     native_types:
     - Drift
@@ -509,10 +509,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DR019/LongitudinalPlacementP
+      id: DR019/LongitudinalPlacementP
       length: 0.3256999999999993
       s_position: 8.99
-  - id: inst:QV3
+  - id: QV3
     kind: Quadrupole
     native_types:
     - Quadrupole
@@ -520,12 +520,12 @@ facility:
     - Focusing
     beamline_relation: Inline
     MagneticMultipoleP:
-      id: inst:QV3/MagneticMultipoleP
+      id: QV3/MagneticMultipoleP
       mag_components:
       - order: 1
         Kn: -1.4212102570001448
     TwissP:
-      id: inst:QV3/TwissP
+      id: QV3/TwissP
       alpha_a: -4.1215
       alpha_b: 21.547
       beta_a: 2.3152
@@ -537,10 +537,10 @@ facility:
       phi_a: 17.428
       phi_b: 14.196
     LongitudinalPlacementP:
-      id: inst:QV3/LongitudinalPlacementP
+      id: QV3/LongitudinalPlacementP
       length: 0.5588
       s_position: 9.549
-  - id: inst:DRQ3
+  - id: DRQ3
     kind: Drift
     native_types:
     - Drift
@@ -548,10 +548,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DRQ3/LongitudinalPlacementP
+      id: DRQ3/LongitudinalPlacementP
       length: 0.3706000000000004
       s_position: 9.919
-  - id: inst:FOIL024
+  - id: FOIL024
     kind: Marker
     native_types:
     - Marker
@@ -559,7 +559,7 @@ facility:
     - Mark
     beamline_relation: Inline
     TwissP:
-      id: inst:FOIL024/TwissP
+      id: FOIL024/TwissP
       alpha_a: -7.0006
       alpha_b: 18.661
       beta_a: 6.437
@@ -570,7 +570,7 @@ facility:
       etap_y: 0.00030165
       phi_a: 17.524
       phi_b: 14.204
-  - id: inst:DR024A
+  - id: DR024A
     kind: Drift
     native_types:
     - Drift
@@ -578,10 +578,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DR024A/LongitudinalPlacementP
+      id: DR024A/LongitudinalPlacementP
       length: 0.012100000000000347
       s_position: 9.932
-  - id: inst:DV030
+  - id: DV030
     kind: Kicker
     native_types:
     - Kicker
@@ -591,7 +591,7 @@ facility:
     beamline_relation: Inline
     plane: Vertical
     TwissP:
-      id: inst:DV030/TwissP
+      id: DV030/TwissP
       alpha_a: -8.9887
       alpha_b: 16.668
       beta_a: 10.529
@@ -603,10 +603,10 @@ facility:
       phi_a: 17.555
       phi_b: 14.21
     LongitudinalPlacementP:
-      id: inst:DV030/LongitudinalPlacementP
+      id: DV030/LongitudinalPlacementP
       length: 0.2438
       s_position: 10.175
-  - id: inst:DR024B
+  - id: DR024B
     kind: Drift
     native_types:
     - Drift
@@ -614,10 +614,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DR024B/LongitudinalPlacementP
+      id: DR024B/LongitudinalPlacementP
       length: 0.6880999999999995
       s_position: 10.863
-  - id: inst:QH4
+  - id: QH4
     kind: Quadrupole
     native_types:
     - Quadrupole
@@ -625,12 +625,12 @@ facility:
     - Focusing
     beamline_relation: Inline
     MagneticMultipoleP:
-      id: inst:QH4/MagneticMultipoleP
+      id: QH4/MagneticMultipoleP
       mag_components:
       - order: 1
         Kn: 1.3799174639073808
     TwissP:
-      id: inst:QH4/TwissP
+      id: QH4/TwissP
       alpha_a: 8.2396
       alpha_b: 0.065159
       beta_a: 30.574
@@ -642,10 +642,10 @@ facility:
       phi_a: 17.615
       phi_b: 14.283
     LongitudinalPlacementP:
-      id: inst:QH4/LongitudinalPlacementP
+      id: QH4/LongitudinalPlacementP
       length: 0.5588
       s_position: 11.422
-  - id: inst:DRQ4
+  - id: DRQ4
     kind: Drift
     native_types:
     - Drift
@@ -653,10 +653,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DRQ4/LongitudinalPlacementP
+      id: DRQ4/LongitudinalPlacementP
       length: 0.48617500000000113
       s_position: 11.908
-  - id: inst:DH2
+  - id: DH2
     kind: Bend
     native_types:
     - Bend
@@ -665,21 +665,21 @@ facility:
     - Steering
     beamline_relation: Inline
     BendP:
-      id: inst:DH2/BendP
+      id: DH2/BendP
       e1: 0.05058
       e2: 0.05058
       edge1_int: 0.02891
       edge2_int: 0.02891
       g_ref: 0.1137446624172288
     MagneticMultipoleP:
-      id: inst:DH2/MagneticMultipoleP
+      id: DH2/MagneticMultipoleP
       mag_components:
       - order: 0
         Kn: 0.11374466241722879
       - order: 1
         Kn: 0.00019564081935763354
     TwissP:
-      id: inst:DH2/TwissP
+      id: DH2/TwissP
       alpha_a: 1.6486
       alpha_b: -0.097079
       beta_a: 1.5263
@@ -691,10 +691,10 @@ facility:
       phi_a: 18.048
       phi_b: 14.549
     LongitudinalPlacementP:
-      id: inst:DH2/LongitudinalPlacementP
+      id: DH2/LongitudinalPlacementP
       length: 2.42385
       s_position: 14.332
-  - id: inst:DRD2
+  - id: DRD2
     kind: Drift
     native_types:
     - Drift
@@ -702,10 +702,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DRD2/LongitudinalPlacementP
+      id: DRD2/LongitudinalPlacementP
       length: 0.4714249999999991
       s_position: 14.804
-  - id: inst:QV5
+  - id: QV5
     kind: Quadrupole
     native_types:
     - Quadrupole
@@ -713,12 +713,12 @@ facility:
     - Focusing
     beamline_relation: Inline
     MagneticMultipoleP:
-      id: inst:QV5/MagneticMultipoleP
+      id: QV5/MagneticMultipoleP
       mag_components:
       - order: 1
         Kn: -0.013354833631008985
     TwissP:
-      id: inst:QV5/TwissP
+      id: QV5/TwissP
       alpha_a: -0.71687
       alpha_b: -0.10948
       beta_a: 0.62111
@@ -730,10 +730,10 @@ facility:
       phi_a: 19.692
       phi_b: 14.635
     LongitudinalPlacementP:
-      id: inst:QV5/LongitudinalPlacementP
+      id: QV5/LongitudinalPlacementP
       length: 0.4985
       s_position: 15.302
-  - id: inst:DRQ5
+  - id: DRQ5
     kind: Drift
     native_types:
     - Drift
@@ -741,10 +741,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DRQ5/LongitudinalPlacementP
+      id: DRQ5/LongitudinalPlacementP
       length: 0.11834999999999998
       s_position: 15.421
-  - id: inst:PUEV046
+  - id: PUEV046
     kind: BeamPositionMonitor
     native_types:
     - Instrument
@@ -753,10 +753,10 @@ facility:
     - BeamPositionMeasurement
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:PUEV046/LongitudinalPlacementP
+      id: PUEV046/LongitudinalPlacementP
       length: 0.0
       s_position: 15.421
-  - id: inst:DR046
+  - id: DR046
     kind: Drift
     native_types:
     - Drift
@@ -764,10 +764,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DR046/LongitudinalPlacementP
+      id: DR046/LongitudinalPlacementP
       length: 0.8646750000000023
       s_position: 16.285
-  - id: inst:DH3
+  - id: DH3
     kind: Bend
     native_types:
     - Bend
@@ -776,21 +776,21 @@ facility:
     - Steering
     beamline_relation: Inline
     BendP:
-      id: inst:DH3/BendP
+      id: DH3/BendP
       e1: 0.05058
       e2: 0.05058
       edge1_int: 0.02891
       edge2_int: 0.02891
       g_ref: 0.1137446624172288
     MagneticMultipoleP:
-      id: inst:DH3/MagneticMultipoleP
+      id: DH3/MagneticMultipoleP
       mag_components:
       - order: 0
         Kn: 0.11374466241722879
       - order: 1
         Kn: 0.00019564081935763354
     TwissP:
-      id: inst:DH3/TwissP
+      id: DH3/TwissP
       alpha_a: -8.4132
       alpha_b: -0.29228
       beta_a: 32.66
@@ -802,10 +802,10 @@ facility:
       phi_a: 20.532
       phi_b: 14.92
     LongitudinalPlacementP:
-      id: inst:DH3/LongitudinalPlacementP
+      id: DH3/LongitudinalPlacementP
       length: 2.42385
       s_position: 18.709
-  - id: inst:DRD3
+  - id: DRD3
     kind: Drift
     native_types:
     - Drift
@@ -813,10 +813,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DRD3/LongitudinalPlacementP
+      id: DRD3/LongitudinalPlacementP
       length: 0.4897249999999973
       s_position: 19.199
-  - id: inst:QH6
+  - id: QH6
     kind: Quadrupole
     native_types:
     - Quadrupole
@@ -824,12 +824,12 @@ facility:
     - Focusing
     beamline_relation: Inline
     MagneticMultipoleP:
-      id: inst:QH6/MagneticMultipoleP
+      id: QH6/MagneticMultipoleP
       mag_components:
       - order: 1
         Kn: 0.9743513509122018
     TwissP:
-      id: inst:QH6/TwissP
+      id: QH6/TwissP
       alpha_a: 10.847
       alpha_b: -8.0356
       beta_a: 40.69
@@ -841,10 +841,10 @@ facility:
       phi_a: 20.557
       phi_b: 14.992
     LongitudinalPlacementP:
-      id: inst:QH6/LongitudinalPlacementP
+      id: QH6/LongitudinalPlacementP
       length: 0.4985
       s_position: 19.697
-  - id: inst:DRQ6
+  - id: DRQ6
     kind: Drift
     native_types:
     - Drift
@@ -852,10 +852,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DRQ6/LongitudinalPlacementP
+      id: DRQ6/LongitudinalPlacementP
       length: 0.4714500000000008
       s_position: 20.169
-  - id: inst:XF059
+  - id: XF059
     kind: Marker
     native_types:
     - Marker
@@ -863,7 +863,7 @@ facility:
     - Mark
     beamline_relation: Inline
     TwissP:
-      id: inst:XF059/TwissP
+      id: XF059/TwissP
       alpha_a: 9.4722
       alpha_b: -9.8509
       beta_a: 31.11
@@ -874,7 +874,7 @@ facility:
       etap_y: 0.0018264
       phi_a: 20.57
       phi_b: 15.015
-  - id: inst:DR059
+  - id: DR059
     kind: Drift
     native_types:
     - Drift
@@ -882,10 +882,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DR059/LongitudinalPlacementP
+      id: DR059/LongitudinalPlacementP
       length: 0.4698999999999991
       s_position: 20.639
-  - id: inst:MW060
+  - id: MW060
     kind: BeamProfileMonitor
     native_types:
     - Instrument
@@ -894,11 +894,11 @@ facility:
     - BeamProfileMeasurement
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:MW060/LongitudinalPlacementP
+      id: MW060/LongitudinalPlacementP
       length: 0.0
       s_position: 20.639
     MetaP:
-      id: inst:MW060/MetaP
+      id: MW060/MetaP
       description: Multiwire beam-profile monitor.
       additional_metadata:
       - key: nbr_wires_x
@@ -913,7 +913,7 @@ facility:
       - key: spacing_y
         value: '0.0025'
         datatype: Float
-  - id: inst:DR060
+  - id: DR060
     kind: Drift
     native_types:
     - Drift
@@ -921,10 +921,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DR060/LongitudinalPlacementP
+      id: DR060/LongitudinalPlacementP
       length: 0.4601500000000023
       s_position: 21.099
-  - id: inst:QV7
+  - id: QV7
     kind: Quadrupole
     native_types:
     - Quadrupole
@@ -932,12 +932,12 @@ facility:
     - Focusing
     beamline_relation: Inline
     MagneticMultipoleP:
-      id: inst:QV7/MagneticMultipoleP
+      id: QV7/MagneticMultipoleP
       mag_components:
       - order: 1
         Kn: -0.8675096450596528
     TwissP:
-      id: inst:QV7/TwissP
+      id: QV7/TwissP
       alpha_a: 0.25414
       alpha_b: 7.8709
       beta_a: 12.748
@@ -949,10 +949,10 @@ facility:
       phi_a: 20.648
       phi_b: 15.052
     LongitudinalPlacementP:
-      id: inst:QV7/LongitudinalPlacementP
+      id: QV7/LongitudinalPlacementP
       length: 0.4985
       s_position: 21.597
-  - id: inst:DRQ7Y
+  - id: DRQ7Y
     kind: Drift
     native_types:
     - Drift
@@ -960,10 +960,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DRQ7Y/LongitudinalPlacementP
+      id: DRQ7Y/LongitudinalPlacementP
       length: 4.25075
       s_position: 25.848
-  - id: inst:MK077
+  - id: MK077
     kind: Marker
     native_types:
     - Marker
@@ -971,7 +971,7 @@ facility:
     - Mark
     beamline_relation: Inline
     TwissP:
-      id: inst:MK077/TwissP
+      id: MK077/TwissP
       alpha_a: -0.10083
       alpha_b: 2.5305
       beta_a: 12.097
@@ -982,7 +982,7 @@ facility:
       etap_y: -0.00056786
       phi_a: 20.997
       phi_b: 15.302
-  - id: inst:DRQ7Z
+  - id: DRQ7Z
     kind: Drift
     native_types:
     - Drift
@@ -990,10 +990,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DRQ7Z/LongitudinalPlacementP
+      id: DRQ7Z/LongitudinalPlacementP
       length: 4.25075
       s_position: 30.099
-  - id: inst:QH8
+  - id: QH8
     kind: Quadrupole
     native_types:
     - Quadrupole
@@ -1001,12 +1001,12 @@ facility:
     - Focusing
     beamline_relation: Inline
     MagneticMultipoleP:
-      id: inst:QH8/MagneticMultipoleP
+      id: QH8/MagneticMultipoleP
       mag_components:
       - order: 1
         Kn: 0.31882795472842496
     TwissP:
-      id: inst:QH8/TwissP
+      id: QH8/TwissP
       alpha_a: 1.7542
       alpha_b: -5.1126
       beta_a: 13.798
@@ -1018,10 +1018,10 @@ facility:
       phi_a: 21.359
       phi_b: 17.782
     LongitudinalPlacementP:
-      id: inst:QH8/LongitudinalPlacementP
+      id: QH8/LongitudinalPlacementP
       length: 0.4985
       s_position: 30.597
-  - id: inst:DRQ8
+  - id: DRQ8
     kind: Drift
     native_types:
     - Drift
@@ -1029,10 +1029,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DRQ8/LongitudinalPlacementP
+      id: DRQ8/LongitudinalPlacementP
       length: 0.7341
       s_position: 31.331
-  - id: inst:DH4A
+  - id: DH4A
     kind: Bend
     native_types:
     - Bend
@@ -1041,17 +1041,17 @@ facility:
     - Steering
     beamline_relation: Inline
     BendP:
-      id: inst:DH4A/BendP
+      id: DH4A/BendP
       edge1_int: 0.02065
       edge2_int: 0.02065
       g_ref: 0.03202690436350769
     MagneticMultipoleP:
-      id: inst:DH4A/MagneticMultipoleP
+      id: DH4A/MagneticMultipoleP
       mag_components:
       - order: 0
         Kn: 0.032026904363507684
     TwissP:
-      id: inst:DH4A/TwissP
+      id: DH4A/TwissP
       alpha_a: 1.4585
       alpha_b: -7.5933
       beta_a: 10.583
@@ -1063,10 +1063,10 @@ facility:
       phi_a: 21.442
       phi_b: 17.845
     LongitudinalPlacementP:
-      id: inst:DH4A/LongitudinalPlacementP
+      id: DH4A/LongitudinalPlacementP
       length: 0.26665081030218785
       s_position: 31.598
-  - id: inst:DH4T
+  - id: DH4T
     kind: Kicker
     native_types:
     - Kicker
@@ -1076,7 +1076,7 @@ facility:
     beamline_relation: Inline
     plane: Horizontal
     TwissP:
-      id: inst:DH4T/TwissP
+      id: DH4T/TwissP
       alpha_a: 1.4585
       alpha_b: -7.5933
       beta_a: 10.583
@@ -1088,10 +1088,10 @@ facility:
       phi_a: 21.442
       phi_b: 17.845
     LongitudinalPlacementP:
-      id: inst:DH4T/LongitudinalPlacementP
+      id: DH4T/LongitudinalPlacementP
       length: 0.0
       s_position: 31.598
-  - id: inst:DH4B
+  - id: DH4B
     kind: Bend
     native_types:
     - Bend
@@ -1100,17 +1100,17 @@ facility:
     - Steering
     beamline_relation: Inline
     BendP:
-      id: inst:DH4B/BendP
+      id: DH4B/BendP
       edge1_int: 0.02065
       edge2_int: 0.02065
       g_ref: 0.03202690436350769
     MagneticMultipoleP:
-      id: inst:DH4B/MagneticMultipoleP
+      id: DH4B/MagneticMultipoleP
       mag_components:
       - order: 0
         Kn: 0.032026904363507684
     TwissP:
-      id: inst:DH4B/TwissP
+      id: DH4B/TwissP
       alpha_a: 1.3797
       alpha_b: -8.2495
       beta_a: 9.826
@@ -1122,10 +1122,10 @@ facility:
       phi_a: 21.468
       phi_b: 17.855
     LongitudinalPlacementP:
-      id: inst:DH4B/LongitudinalPlacementP
+      id: DH4B/LongitudinalPlacementP
       length: 0.26665081030218785
       s_position: 31.865
-  - id: inst:DRD4
+  - id: DRD4
     kind: Drift
     native_types:
     - Drift
@@ -1133,10 +1133,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DRD4/LongitudinalPlacementP
+      id: DRD4/LongitudinalPlacementP
       length: 1.8078999999999987
       s_position: 33.673
-  - id: inst:QV9
+  - id: QV9
     kind: Quadrupole
     native_types:
     - Quadrupole
@@ -1144,12 +1144,12 @@ facility:
     - Focusing
     beamline_relation: Inline
     MagneticMultipoleP:
-      id: inst:QV9/MagneticMultipoleP
+      id: QV9/MagneticMultipoleP
       mag_components:
       - order: 1
         Kn: -0.7925788082089091
     TwissP:
-      id: inst:QV9/TwissP
+      id: QV9/TwissP
       alpha_a: -1.5724
       alpha_b: 13.601
       beta_a: 6.1434
@@ -1161,10 +1161,10 @@ facility:
       phi_a: 21.796
       phi_b: 17.905
     LongitudinalPlacementP:
-      id: inst:QV9/LongitudinalPlacementP
+      id: QV9/LongitudinalPlacementP
       length: 0.4985
       s_position: 34.171
-  - id: inst:DRQ9A
+  - id: DRQ9A
     kind: Drift
     native_types:
     - Drift
@@ -1172,10 +1172,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DRQ9A/LongitudinalPlacementP
+      id: DRQ9A/LongitudinalPlacementP
       length: 0.670250000000003
       s_position: 34.841
-  - id: inst:DV120
+  - id: DV120
     kind: Kicker
     native_types:
     - Kicker
@@ -1185,7 +1185,7 @@ facility:
     beamline_relation: Inline
     plane: Vertical
     TwissP:
-      id: inst:DV120/TwissP
+      id: DV120/TwissP
       alpha_a: -2.089
       alpha_b: 10.999
       beta_a: 9.4901
@@ -1197,10 +1197,10 @@ facility:
       phi_a: 21.916
       phi_b: 17.922
     LongitudinalPlacementP:
-      id: inst:DV120/LongitudinalPlacementP
+      id: DV120/LongitudinalPlacementP
       length: 0.2438
       s_position: 35.085
-  - id: inst:DRQ9B
+  - id: DRQ9B
     kind: Drift
     native_types:
     - Drift
@@ -1208,10 +1208,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DRQ9B/LongitudinalPlacementP
+      id: DRQ9B/LongitudinalPlacementP
       length: 1.567049999999995
       s_position: 36.652
-  - id: inst:QH10
+  - id: QH10
     kind: Quadrupole
     native_types:
     - Quadrupole
@@ -1219,12 +1219,12 @@ facility:
     - Focusing
     beamline_relation: Inline
     MagneticMultipoleP:
-      id: inst:QH10/MagneticMultipoleP
+      id: QH10/MagneticMultipoleP
       mag_components:
       - order: 1
         Kn: 0.6942945538633392
     TwissP:
-      id: inst:QH10/TwissP
+      id: QH10/TwissP
       alpha_a: 3.1044
       alpha_b: 1.3871
       beta_a: 17.357
@@ -1236,10 +1236,10 @@ facility:
       phi_a: 22.066
       phi_b: 18.022
     LongitudinalPlacementP:
-      id: inst:QH10/LongitudinalPlacementP
+      id: QH10/LongitudinalPlacementP
       length: 0.4985
       s_position: 37.151
-  - id: inst:DRQ10
+  - id: DRQ10
     kind: Drift
     native_types:
     - Drift
@@ -1247,10 +1247,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DRQ10/LongitudinalPlacementP
+      id: DRQ10/LongitudinalPlacementP
       length: 5.030150000000003
       s_position: 42.181
-  - id: inst:MW125
+  - id: MW125
     kind: BeamProfileMonitor
     native_types:
     - Instrument
@@ -1259,11 +1259,11 @@ facility:
     - BeamProfileMeasurement
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:MW125/LongitudinalPlacementP
+      id: MW125/LongitudinalPlacementP
       length: 0.0
       s_position: 42.181
     MetaP:
-      id: inst:MW125/MetaP
+      id: MW125/MetaP
       description: Multiwire beam-profile monitor.
       additional_metadata:
       - key: nbr_wires_x
@@ -1278,7 +1278,7 @@ facility:
       - key: spacing_y
         value: '0.0025'
         datatype: Float
-  - id: inst:DR125
+  - id: DR125
     kind: Drift
     native_types:
     - Drift
@@ -1286,10 +1286,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DR125/LongitudinalPlacementP
+      id: DR125/LongitudinalPlacementP
       length: 0.43049999999999866
       s_position: 42.611
-  - id: inst:DH127
+  - id: DH127
     kind: Kicker
     native_types:
     - Kicker
@@ -1299,7 +1299,7 @@ facility:
     beamline_relation: Inline
     plane: Horizontal
     TwissP:
-      id: inst:DH127/TwissP
+      id: DH127/TwissP
       alpha_a: -0.39168
       alpha_b: -0.047367
       beta_a: 1.882
@@ -1311,10 +1311,10 @@ facility:
       phi_a: 23.699
       phi_b: 19.015
     LongitudinalPlacementP:
-      id: inst:DH127/LongitudinalPlacementP
+      id: DH127/LongitudinalPlacementP
       length: 0.2438
       s_position: 42.855
-  - id: inst:DR127
+  - id: DR127
     kind: Drift
     native_types:
     - Drift
@@ -1322,10 +1322,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DR127/LongitudinalPlacementP
+      id: DR127/LongitudinalPlacementP
       length: 0.29639999999999805
       s_position: 43.152
-  - id: inst:PUEV129
+  - id: PUEV129
     kind: BeamPositionMonitor
     native_types:
     - Instrument
@@ -1334,10 +1334,10 @@ facility:
     - BeamPositionMeasurement
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:PUEV129/LongitudinalPlacementP
+      id: PUEV129/LongitudinalPlacementP
       length: 0.0
       s_position: 43.152
-  - id: inst:DR129
+  - id: DR129
     kind: Drift
     native_types:
     - Drift
@@ -1345,10 +1345,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DR129/LongitudinalPlacementP
+      id: DR129/LongitudinalPlacementP
       length: 0.11834999999999998
       s_position: 43.27
-  - id: inst:QV11
+  - id: QV11
     kind: Quadrupole
     native_types:
     - Quadrupole
@@ -1356,12 +1356,12 @@ facility:
     - Focusing
     beamline_relation: Inline
     MagneticMultipoleP:
-      id: inst:QV11/MagneticMultipoleP
+      id: QV11/MagneticMultipoleP
       mag_components:
       - order: 1
         Kn: -0.3671828230083464
     TwissP:
-      id: inst:QV11/TwissP
+      id: QV11/TwissP
       alpha_a: -1.5413
       alpha_b: 0.45748
       beta_a: 3.3706
@@ -1373,10 +1373,10 @@ facility:
       phi_a: 24.081
       phi_b: 19.242
     LongitudinalPlacementP:
-      id: inst:QV11/LongitudinalPlacementP
+      id: QV11/LongitudinalPlacementP
       length: 0.4985
       s_position: 43.768
-  - id: inst:DRQ11
+  - id: DRQ11
     kind: Drift
     native_types:
     - Drift
@@ -1384,10 +1384,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DRQ11/LongitudinalPlacementP
+      id: DRQ11/LongitudinalPlacementP
       length: 3.01295
       s_position: 46.781
-  - id: inst:MK139
+  - id: MK139
     kind: Marker
     native_types:
     - Marker
@@ -1395,7 +1395,7 @@ facility:
     - Mark
     beamline_relation: Inline
     TwissP:
-      id: inst:MK139/TwissP
+      id: MK139/TwissP
       alpha_a: -4.5586
       alpha_b: -0.47415
       beta_a: 21.749
@@ -1406,7 +1406,7 @@ facility:
       etap_y: 0.00063469
       phi_a: 24.441
       phi_b: 20.113
-  - id: inst:DR139
+  - id: DR139
     kind: Drift
     native_types:
     - Drift
@@ -1414,10 +1414,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DR139/LongitudinalPlacementP
+      id: DR139/LongitudinalPlacementP
       length: 0.552500000000002
       s_position: 47.334
-  - id: inst:DR141
+  - id: DR141
     kind: Drift
     native_types:
     - Drift
@@ -1425,10 +1425,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DR141/LongitudinalPlacementP
+      id: DR141/LongitudinalPlacementP
       length: 0.41820000000000185
       s_position: 47.752
-  - id: inst:PUEH143
+  - id: PUEH143
     kind: BeamPositionMonitor
     native_types:
     - Instrument
@@ -1437,10 +1437,10 @@ facility:
     - BeamPositionMeasurement
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:PUEH143/LongitudinalPlacementP
+      id: PUEH143/LongitudinalPlacementP
       length: 0.0
       s_position: 47.752
-  - id: inst:DR143
+  - id: DR143
     kind: Drift
     native_types:
     - Drift
@@ -1448,10 +1448,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DR143/LongitudinalPlacementP
+      id: DR143/LongitudinalPlacementP
       length: 0.11834999999999998
       s_position: 47.87
-  - id: inst:QH12
+  - id: QH12
     kind: Quadrupole
     native_types:
     - Quadrupole
@@ -1459,12 +1459,12 @@ facility:
     - Focusing
     beamline_relation: Inline
     MagneticMultipoleP:
-      id: inst:QH12/MagneticMultipoleP
+      id: QH12/MagneticMultipoleP
       mag_components:
       - order: 1
         Kn: 0.4868974442913689
     TwissP:
-      id: inst:QH12/TwissP
+      id: QH12/TwissP
       alpha_a: 2.5528
       alpha_b: -2.5907
       beta_a: 34.475
@@ -1476,10 +1476,10 @@ facility:
       phi_a: 24.496
       phi_b: 20.435
     LongitudinalPlacementP:
-      id: inst:QH12/LongitudinalPlacementP
+      id: QH12/LongitudinalPlacementP
       length: 0.4985
       s_position: 48.369
-  - id: inst:DRQ12
+  - id: DRQ12
     kind: Drift
     native_types:
     - Drift
@@ -1487,10 +1487,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DRQ12/LongitudinalPlacementP
+      id: DRQ12/LongitudinalPlacementP
       length: 3.7802499999999988
       s_position: 52.149
-  - id: inst:MK156
+  - id: MK156
     kind: Marker
     native_types:
     - Marker
@@ -1498,7 +1498,7 @@ facility:
     - Mark
     beamline_relation: Inline
     TwissP:
-      id: inst:MK156/TwissP
+      id: MK156/TwissP
       alpha_a: 1.7286
       alpha_b: -6.7606
       beta_a: 18.291
@@ -1509,7 +1509,7 @@ facility:
       etap_y: -0.0018537
       phi_a: 24.647
       phi_b: 20.657
-  - id: inst:DR156
+  - id: DR156
     kind: Drift
     native_types:
     - Drift
@@ -1517,10 +1517,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DR156/LongitudinalPlacementP
+      id: DR156/LongitudinalPlacementP
       length: 0.430600000000002
       s_position: 52.58
-  - id: inst:DH158
+  - id: DH158
     kind: Kicker
     native_types:
     - Kicker
@@ -1530,7 +1530,7 @@ facility:
     beamline_relation: Inline
     plane: Horizontal
     TwissP:
-      id: inst:DH158/TwissP
+      id: DH158/TwissP
       alpha_a: 1.5815
       alpha_b: -7.5045
       beta_a: 16.058
@@ -1542,10 +1542,10 @@ facility:
       phi_a: 24.687
       phi_b: 20.671
     LongitudinalPlacementP:
-      id: inst:DH158/LongitudinalPlacementP
+      id: DH158/LongitudinalPlacementP
       length: 0.2438
       s_position: 52.824
-  - id: inst:DR158
+  - id: DR158
     kind: Drift
     native_types:
     - Drift
@@ -1553,10 +1553,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DR158/LongitudinalPlacementP
+      id: DR158/LongitudinalPlacementP
       length: 0.29639999999999805
       s_position: 53.12
-  - id: inst:PUEV160
+  - id: PUEV160
     kind: BeamPositionMonitor
     native_types:
     - Instrument
@@ -1565,10 +1565,10 @@ facility:
     - BeamPositionMeasurement
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:PUEV160/LongitudinalPlacementP
+      id: PUEV160/LongitudinalPlacementP
       length: 0.0
       s_position: 53.12
-  - id: inst:DR160
+  - id: DR160
     kind: Drift
     native_types:
     - Drift
@@ -1576,10 +1576,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DR160/LongitudinalPlacementP
+      id: DR160/LongitudinalPlacementP
       length: 0.11834999999999998
       s_position: 53.238
-  - id: inst:QV13
+  - id: QV13
     kind: Quadrupole
     native_types:
     - Quadrupole
@@ -1587,12 +1587,12 @@ facility:
     - Focusing
     beamline_relation: Inline
     MagneticMultipoleP:
-      id: inst:QV13/MagneticMultipoleP
+      id: QV13/MagneticMultipoleP
       mag_components:
       - order: 1
         Kn: -0.9895450067507202
     TwissP:
-      id: inst:QV13/TwissP
+      id: QV13/TwissP
       alpha_a: -6.3894
       alpha_b: 19.481
       beta_a: 17.044
@@ -1604,10 +1604,10 @@ facility:
       phi_a: 24.746
       phi_b: 20.687
     LongitudinalPlacementP:
-      id: inst:QV13/LongitudinalPlacementP
+      id: QV13/LongitudinalPlacementP
       length: 0.4985
       s_position: 53.737
-  - id: inst:DRQ13
+  - id: DRQ13
     kind: Drift
     native_types:
     - Drift
@@ -1615,10 +1615,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DRQ13/LongitudinalPlacementP
+      id: DRQ13/LongitudinalPlacementP
       length: 0.5969500000000032
       s_position: 54.334
-  - id: inst:MW166
+  - id: MW166
     kind: BeamProfileMonitor
     native_types:
     - Instrument
@@ -1627,11 +1627,11 @@ facility:
     - BeamProfileMeasurement
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:MW166/LongitudinalPlacementP
+      id: MW166/LongitudinalPlacementP
       length: 0.0
       s_position: 54.334
     MetaP:
-      id: inst:MW166/MetaP
+      id: MW166/MetaP
       description: Multiwire beam-profile monitor.
       additional_metadata:
       - key: nbr_wires_x
@@ -1646,7 +1646,7 @@ facility:
       - key: spacing_y
         value: '0.0025'
         datatype: Float
-  - id: inst:DR166
+  - id: DR166
     kind: Drift
     native_types:
     - Drift
@@ -1654,10 +1654,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DR166/LongitudinalPlacementP
+      id: DR166/LongitudinalPlacementP
       length: 0.5523999999999987
       s_position: 54.886
-  - id: inst:DR168
+  - id: DR168
     kind: Drift
     native_types:
     - Drift
@@ -1665,10 +1665,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DR168/LongitudinalPlacementP
+      id: DR168/LongitudinalPlacementP
       length: 0.41829999999999806
       s_position: 55.304
-  - id: inst:PUEH170
+  - id: PUEH170
     kind: BeamPositionMonitor
     native_types:
     - Instrument
@@ -1677,10 +1677,10 @@ facility:
     - BeamPositionMeasurement
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:PUEH170/LongitudinalPlacementP
+      id: PUEH170/LongitudinalPlacementP
       length: 0.0
       s_position: 55.304
-  - id: inst:DR170
+  - id: DR170
     kind: Drift
     native_types:
     - Drift
@@ -1688,10 +1688,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DR170/LongitudinalPlacementP
+      id: DR170/LongitudinalPlacementP
       length: 0.11834999999999998
       s_position: 55.423
-  - id: inst:QH14
+  - id: QH14
     kind: Quadrupole
     native_types:
     - Quadrupole
@@ -1699,12 +1699,12 @@ facility:
     - Focusing
     beamline_relation: Inline
     MagneticMultipoleP:
-      id: inst:QH14/MagneticMultipoleP
+      id: QH14/MagneticMultipoleP
       mag_components:
       - order: 1
         Kn: 0.748989790597664
     TwissP:
-      id: inst:QH14/TwissP
+      id: QH14/TwissP
       alpha_a: 7.0562
       alpha_b: 2.875
       beta_a: 47.41
@@ -1716,10 +1716,10 @@ facility:
       phi_a: 24.817
       phi_b: 20.897
     LongitudinalPlacementP:
-      id: inst:QH14/LongitudinalPlacementP
+      id: QH14/LongitudinalPlacementP
       length: 0.4985
       s_position: 55.921
-  - id: inst:DRQ14
+  - id: DRQ14
     kind: Drift
     native_types:
     - Drift
@@ -1727,10 +1727,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DRQ14/LongitudinalPlacementP
+      id: DRQ14/LongitudinalPlacementP
       length: 0.5067499999999983
       s_position: 56.428
-  - id: inst:DH5A
+  - id: DH5A
     kind: Bend
     native_types:
     - Bend
@@ -1739,17 +1739,17 @@ facility:
     - Steering
     beamline_relation: Inline
     BendP:
-      id: inst:DH5A/BendP
+      id: DH5A/BendP
       edge1_int: 0.02065
       edge2_int: 0.02065
       g_ref: -0.1130065284655793
     MagneticMultipoleP:
-      id: inst:DH5A/MagneticMultipoleP
+      id: DH5A/MagneticMultipoleP
       mag_components:
       - order: 0
         Kn: -0.1130065284655793
     TwissP:
-      id: inst:DH5A/TwissP
+      id: DH5A/TwissP
       alpha_a: 5.8466
       alpha_b: -1.3815
       beta_a: 32.841
@@ -1761,10 +1761,10 @@ facility:
       phi_a: 24.846
       phi_b: 23.079
     LongitudinalPlacementP:
-      id: inst:DH5A/LongitudinalPlacementP
+      id: DH5A/LongitudinalPlacementP
       length: 0.6229286126725115
       s_position: 57.051
-  - id: inst:DH5T
+  - id: DH5T
     kind: Kicker
     native_types:
     - Kicker
@@ -1774,7 +1774,7 @@ facility:
     beamline_relation: Inline
     plane: Horizontal
     TwissP:
-      id: inst:DH5T/TwissP
+      id: DH5T/TwissP
       alpha_a: 5.8466
       alpha_b: -1.3815
       beta_a: 32.841
@@ -1786,10 +1786,10 @@ facility:
       phi_a: 24.846
       phi_b: 23.079
     LongitudinalPlacementP:
-      id: inst:DH5T/LongitudinalPlacementP
+      id: DH5T/LongitudinalPlacementP
       length: 0.0
       s_position: 57.051
-  - id: inst:DH5B
+  - id: DH5B
     kind: Bend
     native_types:
     - Bend
@@ -1798,17 +1798,17 @@ facility:
     - Steering
     beamline_relation: Inline
     BendP:
-      id: inst:DH5B/BendP
+      id: DH5B/BendP
       edge1_int: 0.02065
       edge2_int: 0.02065
       g_ref: -0.1130065284655793
     MagneticMultipoleP:
-      id: inst:DH5B/MagneticMultipoleP
+      id: DH5B/MagneticMultipoleP
       mag_components:
       - order: 0
         Kn: -0.1130065284655793
     TwissP:
-      id: inst:DH5B/TwissP
+      id: DH5B/TwissP
       alpha_a: 5.1798
       alpha_b: -3.7048
       beta_a: 25.978
@@ -1820,10 +1820,10 @@ facility:
       phi_a: 24.867
       phi_b: 23.444
     LongitudinalPlacementP:
-      id: inst:DH5B/LongitudinalPlacementP
+      id: DH5B/LongitudinalPlacementP
       length: 0.6229286126725115
       s_position: 57.674
-  - id: inst:DRD5
+  - id: DRD5
     kind: Drift
     native_types:
     - Drift
@@ -1831,10 +1831,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DRD5/LongitudinalPlacementP
+      id: DRD5/LongitudinalPlacementP
       length: 0.4516000000000008
       s_position: 58.125
-  - id: inst:DV181
+  - id: DV181
     kind: Kicker
     native_types:
     - Kicker
@@ -1844,7 +1844,7 @@ facility:
     beamline_relation: Inline
     plane: Vertical
     TwissP:
-      id: inst:DV181/TwissP
+      id: DV181/TwissP
       alpha_a: 4.4348
       alpha_b: -6.2988
       beta_a: 19.292
@@ -1856,10 +1856,10 @@ facility:
       phi_a: 24.898
       phi_b: 23.55
     LongitudinalPlacementP:
-      id: inst:DV181/LongitudinalPlacementP
+      id: DV181/LongitudinalPlacementP
       length: 0.2438
       s_position: 58.369
-  - id: inst:DR181
+  - id: DR181
     kind: Drift
     native_types:
     - Drift
@@ -1867,10 +1867,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DR181/LongitudinalPlacementP
+      id: DR181/LongitudinalPlacementP
       length: 0.3797999999999996
       s_position: 58.749
-  - id: inst:XF183
+  - id: XF183
     kind: Marker
     native_types:
     - Marker
@@ -1878,7 +1878,7 @@ facility:
     - Mark
     beamline_relation: Inline
     TwissP:
-      id: inst:XF183/TwissP
+      id: XF183/TwissP
       alpha_a: 4.0279
       alpha_b: -7.7155
       beta_a: 16.078
@@ -1889,7 +1889,7 @@ facility:
       etap_y: 0.0066682
       phi_a: 24.92
       phi_b: 23.579
-  - id: inst:DR183
+  - id: DR183
     kind: Drift
     native_types:
     - Drift
@@ -1897,10 +1897,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DR183/LongitudinalPlacementP
+      id: DR183/LongitudinalPlacementP
       length: 0.5255000000000035
       s_position: 59.275
-  - id: inst:QV15
+  - id: QV15
     kind: Quadrupole
     native_types:
     - Quadrupole
@@ -1908,12 +1908,12 @@ facility:
     - Focusing
     beamline_relation: Inline
     MagneticMultipoleP:
-      id: inst:QV15/MagneticMultipoleP
+      id: QV15/MagneticMultipoleP
       mag_components:
       - order: 1
         Kn: -0.71933765439868
     TwissP:
-      id: inst:QV15/TwissP
+      id: QV15/TwissP
       alpha_a: -1.1951
       alpha_b: 1.3057
       beta_a: 10.959
@@ -1925,10 +1925,10 @@ facility:
       phi_a: 25.008
       phi_b: 23.624
     LongitudinalPlacementP:
-      id: inst:QV15/LongitudinalPlacementP
+      id: QV15/LongitudinalPlacementP
       length: 0.5588
       s_position: 59.833
-  - id: inst:M1
+  - id: M1
     kind: Drift
     native_types:
     - Drift
@@ -1936,10 +1936,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:M1/LongitudinalPlacementP
+      id: M1/LongitudinalPlacementP
       length: 2.2606
       s_position: 62.094
-  - id: inst:L20SPTM1
+  - id: L20SPTM1
     kind: Bend
     native_types:
     - Bend
@@ -1948,15 +1948,15 @@ facility:
     - Steering
     beamline_relation: Inline
     BendP:
-      id: inst:L20SPTM1/BendP
+      id: L20SPTM1/BendP
       g_ref: 0.04457110731957698
     MagneticMultipoleP:
-      id: inst:L20SPTM1/MagneticMultipoleP
+      id: L20SPTM1/MagneticMultipoleP
       mag_components:
       - order: 0
         Kn: 0.04457110731957699
     TwissP:
-      id: inst:L20SPTM1/TwissP
+      id: L20SPTM1/TwissP
       alpha_a: -1.9685
       alpha_b: 1.0498
       beta_a: 22.003
@@ -1968,10 +1968,10 @@ facility:
       phi_a: 25.234
       phi_b: 23.758
     LongitudinalPlacementP:
-      id: inst:L20SPTM1/LongitudinalPlacementP
+      id: L20SPTM1/LongitudinalPlacementP
       length: 1.2309543850148328
       s_position: 63.325
-  - id: inst:DHL20T
+  - id: DHL20T
     kind: Kicker
     native_types:
     - Kicker
@@ -1981,7 +1981,7 @@ facility:
     beamline_relation: Inline
     plane: Horizontal
     TwissP:
-      id: inst:DHL20T/TwissP
+      id: DHL20T/TwissP
       alpha_a: -1.9685
       alpha_b: 1.0498
       beta_a: 22.003
@@ -1993,10 +1993,10 @@ facility:
       phi_a: 25.234
       phi_b: 23.758
     LongitudinalPlacementP:
-      id: inst:DHL20T/LongitudinalPlacementP
+      id: DHL20T/LongitudinalPlacementP
       length: 0.0
       s_position: 63.325
-  - id: inst:L20SPTM2
+  - id: L20SPTM2
     kind: Bend
     native_types:
     - Bend
@@ -2005,15 +2005,15 @@ facility:
     - Steering
     beamline_relation: Inline
     BendP:
-      id: inst:L20SPTM2/BendP
+      id: L20SPTM2/BendP
       g_ref: 0.04457110731957698
     MagneticMultipoleP:
-      id: inst:L20SPTM2/MagneticMultipoleP
+      id: L20SPTM2/MagneticMultipoleP
       mag_components:
       - order: 0
         Kn: 0.04457110731957699
     TwissP:
-      id: inst:L20SPTM2/TwissP
+      id: L20SPTM2/TwissP
       alpha_a: -2.2411
       alpha_b: 0.9822
       beta_a: 27.182
@@ -2025,10 +2025,10 @@ facility:
       phi_a: 25.285
       phi_b: 23.817
     LongitudinalPlacementP:
-      id: inst:L20SPTM2/LongitudinalPlacementP
+      id: L20SPTM2/LongitudinalPlacementP
       length: 1.2309543850148328
       s_position: 64.556
-  - id: inst:MM_A01BF
+  - id: MM_A01BF
     kind: Bend
     native_types:
     - Bend
@@ -2037,10 +2037,10 @@ facility:
     - Steering
     beamline_relation: Inline
     BendP:
-      id: inst:MM_A01BF/BendP
+      id: MM_A01BF/BendP
       g_ref: -0.011712229642227363
     MagneticMultipoleP:
-      id: inst:MM_A01BF/MagneticMultipoleP
+      id: MM_A01BF/MagneticMultipoleP
       mag_components:
       - order: 0
         Kn: -0.011712229642227363
@@ -2049,7 +2049,7 @@ facility:
       - order: 2
         Kn: 0.010112690671265677
     TwissP:
-      id: inst:MM_A01BF/TwissP
+      id: MM_A01BF/TwissP
       alpha_a: 0.50449
       alpha_b: -1.0185
       beta_a: 30.913
@@ -2061,10 +2061,10 @@ facility:
       phi_a: 25.352
       phi_b: 23.922
     LongitudinalPlacementP:
-      id: inst:MM_A01BF/LongitudinalPlacementP
+      id: MM_A01BF/LongitudinalPlacementP
       length: 2.0066461824881423
       s_position: 66.563
-  - id: inst:D2S_001
+  - id: D2S_001
     kind: Drift
     native_types:
     - Drift
@@ -2072,10 +2072,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:D2S_001/LongitudinalPlacementP
+      id: D2S_001/LongitudinalPlacementP
       length: 0.609514656
       s_position: 67.172
-  - id: inst:MM_A02BF
+  - id: MM_A02BF
     kind: Bend
     native_types:
     - Bend
@@ -2084,10 +2084,10 @@ facility:
     - Steering
     beamline_relation: Inline
     BendP:
-      id: inst:MM_A02BF/BendP
+      id: MM_A02BF/BendP
       g_ref: -0.011712229642227363
     MagneticMultipoleP:
-      id: inst:MM_A02BF/MagneticMultipoleP
+      id: MM_A02BF/MagneticMultipoleP
       mag_components:
       - order: 0
         Kn: -0.011712229642227363
@@ -2096,7 +2096,7 @@ facility:
       - order: 2
         Kn: 0.010112690671265677
     TwissP:
-      id: inst:MM_A02BF/TwissP
+      id: MM_A02BF/TwissP
       alpha_a: 2.8142
       alpha_b: -4.0947
       beta_a: 23.237
@@ -2108,10 +2108,10 @@ facility:
       phi_a: 25.445
       phi_b: 24.032
     LongitudinalPlacementP:
-      id: inst:MM_A02BF/LongitudinalPlacementP
+      id: MM_A02BF/LongitudinalPlacementP
       length: 2.0066461824881423
       s_position: 69.179
-  - id: inst:DPUE_001
+  - id: DPUE_001
     kind: Drift
     native_types:
     - Drift
@@ -2119,10 +2119,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DPUE_001/LongitudinalPlacementP
+      id: DPUE_001/LongitudinalPlacementP
       length: 0.287
       s_position: 69.466
-  - id: inst:PUE_A02
+  - id: PUE_A02
     kind: BeamPositionMonitor
     native_types:
     - Instrument
@@ -2131,13 +2131,13 @@ facility:
     - BeamPositionMeasurement
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:PUE_A02/LongitudinalPlacementP
+      id: PUE_A02/LongitudinalPlacementP
       length: 0.0
       s_position: 69.466
     MetaP:
-      id: inst:PUE_A02/MetaP
+      id: PUE_A02/MetaP
       label: “AGSBPM”
-  - id: inst:DHCA02
+  - id: DHCA02
     kind: Kicker
     native_types:
     - Kicker
@@ -2147,7 +2147,7 @@ facility:
     beamline_relation: Inline
     plane: Horizontal
     TwissP:
-      id: inst:DHCA02/TwissP
+      id: DHCA02/TwissP
       alpha_a: 2.7041
       alpha_b: -4.2596
       beta_a: 21.653
@@ -2159,10 +2159,10 @@ facility:
       phi_a: 25.458
       phi_b: 24.041
     LongitudinalPlacementP:
-      id: inst:DHCA02/LongitudinalPlacementP
+      id: DHCA02/LongitudinalPlacementP
       length: 0.0
       s_position: 69.466
-  - id: inst:DVCA02
+  - id: DVCA02
     kind: Kicker
     native_types:
     - Kicker
@@ -2172,7 +2172,7 @@ facility:
     beamline_relation: Inline
     plane: Vertical
     TwissP:
-      id: inst:DVCA02/TwissP
+      id: DVCA02/TwissP
       alpha_a: 2.7041
       alpha_b: -4.2596
       beta_a: 21.653
@@ -2184,10 +2184,10 @@ facility:
       phi_a: 25.458
       phi_b: 24.041
     LongitudinalPlacementP:
-      id: inst:DVCA02/LongitudinalPlacementP
+      id: DVCA02/LongitudinalPlacementP
       length: 0.0
       s_position: 69.466
-  - id: inst:D2TX_001
+  - id: D2TX_001
     kind: Drift
     native_types:
     - Drift
@@ -2195,10 +2195,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:D2TX_001/LongitudinalPlacementP
+      id: D2TX_001/LongitudinalPlacementP
       length: 0.322485192
       s_position: 69.788
-  - id: inst:MM_A03CD
+  - id: MM_A03CD
     kind: Bend
     native_types:
     - Bend
@@ -2207,10 +2207,10 @@ facility:
     - Steering
     beamline_relation: Inline
     BendP:
-      id: inst:MM_A03CD/BendP
+      id: MM_A03CD/BendP
       g_ref: -0.011712229630153455
     MagneticMultipoleP:
-      id: inst:MM_A03CD/MagneticMultipoleP
+      id: MM_A03CD/MagneticMultipoleP
       mag_components:
       - order: 0
         Kn: -0.011712229630153455
@@ -2219,7 +2219,7 @@ facility:
       - order: 2
         Kn: 0.008756616595046793
     TwissP:
-      id: inst:MM_A03CD/TwissP
+      id: MM_A03CD/TwissP
       alpha_a: 0.28342
       alpha_b: 0.14409
       beta_a: 13.681
@@ -2231,10 +2231,10 @@ facility:
       phi_a: 25.625
       phi_b: 24.106
     LongitudinalPlacementP:
-      id: inst:MM_A03CD/LongitudinalPlacementP
+      id: MM_A03CD/LongitudinalPlacementP
       length: 2.387677802013313
       s_position: 72.176
-  - id: inst:DSQ_001
+  - id: DSQ_001
     kind: Drift
     native_types:
     - Drift
@@ -2242,10 +2242,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DSQ_001/LongitudinalPlacementP
+      id: DSQ_001/LongitudinalPlacementP
       length: 0.37104735600000005
       s_position: 72.547
-  - id: inst:QHFV
+  - id: QHFV
     kind: Quadrupole
     native_types:
     - Quadrupole
@@ -2253,7 +2253,7 @@ facility:
     - Focusing
     beamline_relation: Inline
     TwissP:
-      id: inst:QHFV/TwissP
+      id: QHFV/TwissP
       alpha_a: 0.22326
       alpha_b: 0.12771
       beta_a: 13.295
@@ -2265,10 +2265,10 @@ facility:
       phi_a: 25.682
       phi_b: 24.122
     LongitudinalPlacementP:
-      id: inst:QHFV/LongitudinalPlacementP
+      id: QHFV/LongitudinalPlacementP
       length: 0.39088
       s_position: 72.938
-  - id: inst:QPOL
+  - id: QPOL
     kind: Quadrupole
     native_types:
     - Quadrupole
@@ -2276,7 +2276,7 @@ facility:
     - Focusing
     beamline_relation: Inline
     TwissP:
-      id: inst:QPOL/TwissP
+      id: QPOL/TwissP
       alpha_a: 0.19239
       alpha_b: 0.1193
       beta_a: 13.133
@@ -2288,10 +2288,10 @@ facility:
       phi_a: 25.711
       phi_b: 24.13
     LongitudinalPlacementP:
-      id: inst:QPOL/LongitudinalPlacementP
+      id: QPOL/LongitudinalPlacementP
       length: 0.39088
       s_position: 73.329
-  - id: inst:DSQ_002
+  - id: DSQ_002
     kind: Drift
     native_types:
     - Drift
@@ -2299,10 +2299,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DSQ_002/LongitudinalPlacementP
+      id: DSQ_002/LongitudinalPlacementP
       length: 0.37104735600000005
       s_position: 73.7
-  - id: inst:MM_A04CD
+  - id: MM_A04CD
     kind: Bend
     native_types:
     - Bend
@@ -2311,10 +2311,10 @@ facility:
     - Steering
     beamline_relation: Inline
     BendP:
-      id: inst:MM_A04CD/BendP
+      id: MM_A04CD/BendP
       g_ref: -0.011712229630153455
     MagneticMultipoleP:
-      id: inst:MM_A04CD/MagneticMultipoleP
+      id: MM_A04CD/MagneticMultipoleP
       mag_components:
       - order: 0
         Kn: -0.011712229630153455
@@ -2323,7 +2323,7 @@ facility:
       - order: 2
         Kn: 0.008756616595046793
     TwissP:
-      id: inst:MM_A04CD/TwissP
+      id: MM_A04CD/TwissP
       alpha_a: -1.768
       alpha_b: 4.5335
       beta_a: 16.513
@@ -2335,10 +2335,10 @@ facility:
       phi_a: 25.911
       phi_b: 24.194
     LongitudinalPlacementP:
-      id: inst:MM_A04CD/LongitudinalPlacementP
+      id: MM_A04CD/LongitudinalPlacementP
       length: 2.387677802013313
       s_position: 76.087
-  - id: inst:DPUE_002
+  - id: DPUE_002
     kind: Drift
     native_types:
     - Drift
@@ -2346,10 +2346,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DPUE_002/LongitudinalPlacementP
+      id: DPUE_002/LongitudinalPlacementP
       length: 0.287
       s_position: 76.374
-  - id: inst:PUE_A04
+  - id: PUE_A04
     kind: BeamPositionMonitor
     native_types:
     - Instrument
@@ -2358,13 +2358,13 @@ facility:
     - BeamPositionMeasurement
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:PUE_A04/LongitudinalPlacementP
+      id: PUE_A04/LongitudinalPlacementP
       length: 0.0
       s_position: 76.374
     MetaP:
-      id: inst:PUE_A04/MetaP
+      id: PUE_A04/MetaP
       label: “AGSBPM”
-  - id: inst:D2LX_001
+  - id: D2LX_001
     kind: Drift
     native_types:
     - Drift
@@ -2372,10 +2372,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:D2LX_001/LongitudinalPlacementP
+      id: D2LX_001/LongitudinalPlacementP
       length: 0.32245471200000003
       s_position: 76.697
-  - id: inst:MM_A05AF
+  - id: MM_A05AF
     kind: Bend
     native_types:
     - Bend
@@ -2384,10 +2384,10 @@ facility:
     - Steering
     beamline_relation: Inline
     BendP:
-      id: inst:MM_A05AF/BendP
+      id: MM_A05AF/BendP
       g_ref: -0.011712229630153455
     MagneticMultipoleP:
-      id: inst:MM_A05AF/MagneticMultipoleP
+      id: MM_A05AF/MagneticMultipoleP
       mag_components:
       - order: 0
         Kn: -0.011712229630153455
@@ -2396,7 +2396,7 @@ facility:
       - order: 2
         Kn: 0.008723426564620421
     TwissP:
-      id: inst:MM_A05AF/TwissP
+      id: MM_A05AF/TwissP
       alpha_a: 0.35885
       alpha_b: 0.81986
       beta_a: 22.877
@@ -2408,10 +2408,10 @@ facility:
       phi_a: 26.056
       phi_b: 24.32
     LongitudinalPlacementP:
-      id: inst:MM_A05AF/LongitudinalPlacementP
+      id: MM_A05AF/LongitudinalPlacementP
       length: 2.387677802013313
       s_position: 79.085
-  - id: inst:D2H_A05_001
+  - id: D2H_A05_001
     kind: Drift
     native_types:
     - Drift
@@ -2419,10 +2419,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:D2H_A05_001/LongitudinalPlacementP
+      id: D2H_A05_001/LongitudinalPlacementP
       length: 0.26192735600000006
       s_position: 79.346
-  - id: inst:KCKRA05
+  - id: KCKRA05
     kind: Bend
     native_types:
     - Bend
@@ -2431,15 +2431,15 @@ facility:
     - Steering
     beamline_relation: Inline
     BendP:
-      id: inst:KCKRA05/BendP
+      id: KCKRA05/BendP
       g_ref: 0.0029999988750001264
     MagneticMultipoleP:
-      id: inst:KCKRA05/MagneticMultipoleP
+      id: KCKRA05/MagneticMultipoleP
       mag_components:
       - order: 0
         Kn: 0.0029999988750001264
     TwissP:
-      id: inst:KCKRA05/TwissP
+      id: KCKRA05/TwissP
       alpha_a: 0.29659
       alpha_b: 0.70682
       beta_a: 22.05
@@ -2451,10 +2451,10 @@ facility:
       phi_a: 26.112
       phi_b: 24.391
     LongitudinalPlacementP:
-      id: inst:KCKRA05/LongitudinalPlacementP
+      id: KCKRA05/LongitudinalPlacementP
       length: 1.0000003750000985
       s_position: 80.346
-  - id: inst:D2H_A05_002
+  - id: D2H_A05_002
     kind: Drift
     native_types:
     - Drift
@@ -2462,10 +2462,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:D2H_A05_002/LongitudinalPlacementP
+      id: D2H_A05_002/LongitudinalPlacementP
       length: 0.26192735600000006
       s_position: 80.608
-  - id: inst:MM_A06AF
+  - id: MM_A06AF
     kind: Bend
     native_types:
     - Bend
@@ -2474,10 +2474,10 @@ facility:
     - Steering
     beamline_relation: Inline
     BendP:
-      id: inst:MM_A06AF/BendP
+      id: MM_A06AF/BendP
       g_ref: -0.011712229630153455
     MagneticMultipoleP:
-      id: inst:MM_A06AF/MagneticMultipoleP
+      id: MM_A06AF/MagneticMultipoleP
       mag_components:
       - order: 0
         Kn: -0.011712229630153455
@@ -2486,7 +2486,7 @@ facility:
       - order: 2
         Kn: 0.008723426564620421
     TwissP:
-      id: inst:MM_A06AF/TwissP
+      id: MM_A06AF/TwissP
       alpha_a: 2.1438
       alpha_b: -1.4238
       beta_a: 15.499
@@ -2498,10 +2498,10 @@ facility:
       phi_a: 26.248
       phi_b: 24.554
     LongitudinalPlacementP:
-      id: inst:MM_A06AF/LongitudinalPlacementP
+      id: MM_A06AF/LongitudinalPlacementP
       length: 2.387677802013313
       s_position: 82.996
-  - id: inst:D2L
+  - id: D2L
     kind: Drift
     native_types:
     - Drift
@@ -2509,10 +2509,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:D2L/LongitudinalPlacementP
+      id: D2L/LongitudinalPlacementP
       length: 0.609454712
       s_position: 83.605
-  - id: inst:MM_A07CD
+  - id: MM_A07CD
     kind: Bend
     native_types:
     - Bend
@@ -2521,10 +2521,10 @@ facility:
     - Steering
     beamline_relation: Inline
     BendP:
-      id: inst:MM_A07CD/BendP
+      id: MM_A07CD/BendP
       g_ref: -0.011712229630153455
     MagneticMultipoleP:
-      id: inst:MM_A07CD/MagneticMultipoleP
+      id: MM_A07CD/MagneticMultipoleP
       mag_components:
       - order: 0
         KnL: -0.0279650307
@@ -2533,7 +2533,7 @@ facility:
       - order: 2
         Kn: 0.008756616595046793
     TwissP:
-      id: inst:MM_A07CD/TwissP
+      id: MM_A07CD/TwissP
       alpha_a: 0.25502
       alpha_b: 0.81332
       beta_a: 8.2512
@@ -2545,10 +2545,10 @@ facility:
       phi_a: 26.534
       phi_b: 24.696
     LongitudinalPlacementP:
-      id: inst:MM_A07CD/LongitudinalPlacementP
+      id: MM_A07CD/LongitudinalPlacementP
       length: 2.387677802013313
       s_position: 85.993
-  - id: inst:DSS_001
+  - id: DSS_001
     kind: Drift
     native_types:
     - Drift
@@ -2556,10 +2556,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DSS_001/LongitudinalPlacementP
+      id: DSS_001/LongitudinalPlacementP
       length: 0.43442735600000004
       s_position: 86.428
-  - id: inst:SXV
+  - id: SXV
     kind: Sextupole
     native_types:
     - Sextupole
@@ -2567,7 +2567,7 @@ facility:
     - Focusing
     beamline_relation: Inline
     TwissP:
-      id: inst:SXV/TwissP
+      id: SXV/TwissP
       alpha_a: 0.1144
       alpha_b: 0.72972
       beta_a: 7.8488
@@ -2579,10 +2579,10 @@ facility:
       phi_a: 26.67
       phi_b: 24.749
     LongitudinalPlacementP:
-      id: inst:SXV/LongitudinalPlacementP
+      id: SXV/LongitudinalPlacementP
       length: 0.655
       s_position: 87.083
-  - id: inst:DSS_002
+  - id: DSS_002
     kind: Drift
     native_types:
     - Drift
@@ -2590,10 +2590,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DSS_002/LongitudinalPlacementP
+      id: DSS_002/LongitudinalPlacementP
       length: 0.43442735600000004
       s_position: 87.517
-  - id: inst:MM_A08CD
+  - id: MM_A08CD
     kind: Bend
     native_types:
     - Bend
@@ -2602,10 +2602,10 @@ facility:
     - Steering
     beamline_relation: Inline
     BendP:
-      id: inst:MM_A08CD/BendP
+      id: MM_A08CD/BendP
       g_ref: -0.011712229630153455
     MagneticMultipoleP:
-      id: inst:MM_A08CD/MagneticMultipoleP
+      id: MM_A08CD/MagneticMultipoleP
       mag_components:
       - order: 0
         KnL: -0.0279650307
@@ -2614,7 +2614,7 @@ facility:
       - order: 2
         Kn: 0.008756616595046793
     TwissP:
-      id: inst:MM_A08CD/TwissP
+      id: MM_A08CD/TwissP
       alpha_a: -1.3538
       alpha_b: 2.0507
       beta_a: 10.609
@@ -2626,10 +2626,10 @@ facility:
       phi_a: 27.005
       phi_b: 24.92
     LongitudinalPlacementP:
-      id: inst:MM_A08CD/LongitudinalPlacementP
+      id: MM_A08CD/LongitudinalPlacementP
       length: 2.387677802013313
       s_position: 89.905
-  - id: inst:DPUE_003
+  - id: DPUE_003
     kind: Drift
     native_types:
     - Drift
@@ -2637,10 +2637,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DPUE_003/LongitudinalPlacementP
+      id: DPUE_003/LongitudinalPlacementP
       length: 0.287
       s_position: 90.192
-  - id: inst:PUE_A08
+  - id: PUE_A08
     kind: BeamPositionMonitor
     native_types:
     - Instrument
@@ -2649,13 +2649,13 @@ facility:
     - BeamPositionMeasurement
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:PUE_A08/LongitudinalPlacementP
+      id: PUE_A08/LongitudinalPlacementP
       length: 0.0
       s_position: 90.192
     MetaP:
-      id: inst:PUE_A08/MetaP
+      id: PUE_A08/MetaP
       label: “AGSBPM”
-  - id: inst:DHCA08
+  - id: DHCA08
     kind: Kicker
     native_types:
     - Kicker
@@ -2665,7 +2665,7 @@ facility:
     beamline_relation: Inline
     plane: Horizontal
     TwissP:
-      id: inst:DHCA08/TwissP
+      id: DHCA08/TwissP
       alpha_a: -1.4304
       alpha_b: 1.9274
       beta_a: 11.408
@@ -2677,10 +2677,10 @@ facility:
       phi_a: 27.031
       phi_b: 24.945
     LongitudinalPlacementP:
-      id: inst:DHCA08/LongitudinalPlacementP
+      id: DHCA08/LongitudinalPlacementP
       length: 0.0
       s_position: 90.192
-  - id: inst:DVCA08
+  - id: DVCA08
     kind: Kicker
     native_types:
     - Kicker
@@ -2690,7 +2690,7 @@ facility:
     beamline_relation: Inline
     plane: Vertical
     TwissP:
-      id: inst:DVCA08/TwissP
+      id: DVCA08/TwissP
       alpha_a: -1.4304
       alpha_b: 1.9274
       beta_a: 11.408
@@ -2702,10 +2702,10 @@ facility:
       phi_a: 27.031
       phi_b: 24.945
     LongitudinalPlacementP:
-      id: inst:DVCA08/LongitudinalPlacementP
+      id: DVCA08/LongitudinalPlacementP
       length: 0.0
       s_position: 90.192
-  - id: inst:D2TX_002
+  - id: D2TX_002
     kind: Drift
     native_types:
     - Drift
@@ -2713,10 +2713,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:D2TX_002/LongitudinalPlacementP
+      id: D2TX_002/LongitudinalPlacementP
       length: 0.322485192
       s_position: 90.514
-  - id: inst:MM_A09BF
+  - id: MM_A09BF
     kind: Bend
     native_types:
     - Bend
@@ -2725,10 +2725,10 @@ facility:
     - Steering
     beamline_relation: Inline
     BendP:
-      id: inst:MM_A09BF/BendP
+      id: MM_A09BF/BendP
       g_ref: -0.011712229642227363
     MagneticMultipoleP:
-      id: inst:MM_A09BF/MagneticMultipoleP
+      id: MM_A09BF/MagneticMultipoleP
       mag_components:
       - order: 0
         Kn: -0.011712229642227363
@@ -2737,7 +2737,7 @@ facility:
       - order: 2
         Kn: 0.010112690671265677
     TwissP:
-      id: inst:MM_A09BF/TwissP
+      id: MM_A09BF/TwissP
       alpha_a: -0.378
       alpha_b: 0.47669
       beta_a: 16.428
@@ -2749,10 +2749,10 @@ facility:
       phi_a: 27.195
       phi_b: 25.263
     LongitudinalPlacementP:
-      id: inst:MM_A09BF/LongitudinalPlacementP
+      id: MM_A09BF/LongitudinalPlacementP
       length: 2.0066461824881423
       s_position: 92.521
-  - id: inst:D2S_002
+  - id: D2S_002
     kind: Drift
     native_types:
     - Drift
@@ -2760,10 +2760,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:D2S_002/LongitudinalPlacementP
+      id: D2S_002/LongitudinalPlacementP
       length: 0.609514656
       s_position: 93.13
-  - id: inst:MM_A10BF
+  - id: MM_A10BF
     kind: Bend
     native_types:
     - Bend
@@ -2772,10 +2772,10 @@ facility:
     - Steering
     beamline_relation: Inline
     BendP:
-      id: inst:MM_A10BF/BendP
+      id: MM_A10BF/BendP
       g_ref: -0.011712229642227363
     MagneticMultipoleP:
-      id: inst:MM_A10BF/MagneticMultipoleP
+      id: MM_A10BF/MagneticMultipoleP
       mag_components:
       - order: 0
         Kn: -0.011712229642227363
@@ -2784,7 +2784,7 @@ facility:
       - order: 2
         Kn: 0.010112690671265677
     TwissP:
-      id: inst:MM_A10BF/TwissP
+      id: MM_A10BF/TwissP
       alpha_a: 1.0516
       alpha_b: -0.57704
       beta_a: 15.559
@@ -2796,10 +2796,10 @@ facility:
       phi_a: 27.351
       phi_b: 25.788
     LongitudinalPlacementP:
-      id: inst:MM_A10BF/LongitudinalPlacementP
+      id: MM_A10BF/LongitudinalPlacementP
       length: 2.0066461824881423
       s_position: 95.137
-  - id: inst:D10_001
+  - id: D10_001
     kind: Drift
     native_types:
     - Drift
@@ -2807,10 +2807,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:D10_001/LongitudinalPlacementP
+      id: D10_001/LongitudinalPlacementP
       length: 1.523839218
       s_position: 96.661
-  - id: inst:D10_002
+  - id: D10_002
     kind: Drift
     native_types:
     - Drift
@@ -2818,10 +2818,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:D10_002/LongitudinalPlacementP
+      id: D10_002/LongitudinalPlacementP
       length: 1.523839218
       s_position: 98.185
-  - id: inst:MM_A11BD
+  - id: MM_A11BD
     kind: Bend
     native_types:
     - Bend
@@ -2830,10 +2830,10 @@ facility:
     - Steering
     beamline_relation: Inline
     BendP:
-      id: inst:MM_A11BD/BendP
+      id: MM_A11BD/BendP
       g_ref: -0.011712229642227363
     MagneticMultipoleP:
-      id: inst:MM_A11BD/MagneticMultipoleP
+      id: MM_A11BD/MagneticMultipoleP
       mag_components:
       - order: 0
         Kn: -0.011712229642227363
@@ -2842,7 +2842,7 @@ facility:
       - order: 2
         Kn: 0.010003388034307203
     TwissP:
-      id: inst:MM_A11BD/TwissP
+      id: MM_A11BD/TwissP
       alpha_a: -0.55113
       alpha_b: -0.31127
       beta_a: 10.24
@@ -2854,10 +2854,10 @@ facility:
       phi_a: 27.795
       phi_b: 26.34
     LongitudinalPlacementP:
-      id: inst:MM_A11BD/LongitudinalPlacementP
+      id: MM_A11BD/LongitudinalPlacementP
       length: 2.0066461824881423
       s_position: 100.191
-  - id: inst:D2S_003
+  - id: D2S_003
     kind: Drift
     native_types:
     - Drift
@@ -2865,10 +2865,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:D2S_003/LongitudinalPlacementP
+      id: D2S_003/LongitudinalPlacementP
       length: 0.609514656
       s_position: 100.801
-  - id: inst:MM_A12BD
+  - id: MM_A12BD
     kind: Bend
     native_types:
     - Bend
@@ -2877,10 +2877,10 @@ facility:
     - Steering
     beamline_relation: Inline
     BendP:
-      id: inst:MM_A12BD/BendP
+      id: MM_A12BD/BendP
       g_ref: -0.011712229642227363
     MagneticMultipoleP:
-      id: inst:MM_A12BD/MagneticMultipoleP
+      id: MM_A12BD/MagneticMultipoleP
       mag_components:
       - order: 0
         Kn: -0.011712229642227363
@@ -2889,7 +2889,7 @@ facility:
       - order: 2
         Kn: 0.010003388034307203
     TwissP:
-      id: inst:MM_A12BD/TwissP
+      id: MM_A12BD/TwissP
       alpha_a: -2.3891
       alpha_b: 0.93483
       beta_a: 16.649
@@ -2901,10 +2901,10 @@ facility:
       phi_a: 28.007
       phi_b: 26.515
     LongitudinalPlacementP:
-      id: inst:MM_A12BD/LongitudinalPlacementP
+      id: MM_A12BD/LongitudinalPlacementP
       length: 2.0066461824881423
       s_position: 102.807
-  - id: inst:DPUE_004
+  - id: DPUE_004
     kind: Drift
     native_types:
     - Drift
@@ -2912,10 +2912,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DPUE_004/LongitudinalPlacementP
+      id: DPUE_004/LongitudinalPlacementP
       length: 0.287
       s_position: 103.094
-  - id: inst:PUE_A12
+  - id: PUE_A12
     kind: BeamPositionMonitor
     native_types:
     - Instrument
@@ -2924,13 +2924,13 @@ facility:
     - BeamPositionMeasurement
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:PUE_A12/LongitudinalPlacementP
+      id: PUE_A12/LongitudinalPlacementP
       length: 0.0
       s_position: 103.094
     MetaP:
-      id: inst:PUE_A12/MetaP
+      id: PUE_A12/MetaP
       label: “AGSBPM”
-  - id: inst:DHCA12
+  - id: DHCA12
     kind: Kicker
     native_types:
     - Kicker
@@ -2940,7 +2940,7 @@ facility:
     beamline_relation: Inline
     plane: Horizontal
     TwissP:
-      id: inst:DHCA12/TwissP
+      id: DHCA12/TwissP
       alpha_a: -2.5047
       alpha_b: 0.89617
       beta_a: 18.054
@@ -2952,10 +2952,10 @@ facility:
       phi_a: 28.023
       phi_b: 26.536
     LongitudinalPlacementP:
-      id: inst:DHCA12/LongitudinalPlacementP
+      id: DHCA12/LongitudinalPlacementP
       length: 0.0
       s_position: 103.094
-  - id: inst:DVCA12
+  - id: DVCA12
     kind: Kicker
     native_types:
     - Kicker
@@ -2965,7 +2965,7 @@ facility:
     beamline_relation: Inline
     plane: Vertical
     TwissP:
-      id: inst:DVCA12/TwissP
+      id: DVCA12/TwissP
       alpha_a: -2.5047
       alpha_b: 0.89617
       beta_a: 18.054
@@ -2977,10 +2977,10 @@ facility:
       phi_a: 28.023
       phi_b: 26.536
     LongitudinalPlacementP:
-      id: inst:DVCA12/LongitudinalPlacementP
+      id: DVCA12/LongitudinalPlacementP
       length: 0.0
       s_position: 103.094
-  - id: inst:D2TX_003
+  - id: D2TX_003
     kind: Drift
     native_types:
     - Drift
@@ -2988,10 +2988,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:D2TX_003/LongitudinalPlacementP
+      id: D2TX_003/LongitudinalPlacementP
       length: 0.322485192
       s_position: 103.417
-  - id: inst:MM_A13CF
+  - id: MM_A13CF
     kind: Bend
     native_types:
     - Bend
@@ -3000,10 +3000,10 @@ facility:
     - Steering
     beamline_relation: Inline
     BendP:
-      id: inst:MM_A13CF/BendP
+      id: MM_A13CF/BendP
       g_ref: -0.011712229630153455
     MagneticMultipoleP:
-      id: inst:MM_A13CF/MagneticMultipoleP
+      id: MM_A13CF/MagneticMultipoleP
       mag_components:
       - order: 0
         Kn: -0.011712229630153455
@@ -3012,7 +3012,7 @@ facility:
       - order: 2
         Kn: 0.008845277832145091
     TwissP:
-      id: inst:MM_A13CF/TwissP
+      id: MM_A13CF/TwissP
       alpha_a: -0.20208
       alpha_b: -0.79226
       beta_a: 27.189
@@ -3024,10 +3024,10 @@ facility:
       phi_a: 28.139
       phi_b: 26.758
     LongitudinalPlacementP:
-      id: inst:MM_A13CF/LongitudinalPlacementP
+      id: MM_A13CF/LongitudinalPlacementP
       length: 2.387677802013313
       s_position: 105.805
-  - id: inst:DSS_003
+  - id: DSS_003
     kind: Drift
     native_types:
     - Drift
@@ -3035,10 +3035,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DSS_003/LongitudinalPlacementP
+      id: DSS_003/LongitudinalPlacementP
       length: 0.43442735600000004
       s_position: 106.239
-  - id: inst:SXH
+  - id: SXH
     kind: Sextupole
     native_types:
     - Sextupole
@@ -3046,7 +3046,7 @@ facility:
     - Focusing
     beamline_relation: Inline
     TwissP:
-      id: inst:SXH/TwissP
+      id: SXH/TwissP
       alpha_a: -0.24379
       alpha_b: -0.932
       beta_a: 27.675
@@ -3058,10 +3058,10 @@ facility:
       phi_a: 28.179
       phi_b: 26.838
     LongitudinalPlacementP:
-      id: inst:SXH/LongitudinalPlacementP
+      id: SXH/LongitudinalPlacementP
       length: 0.655
       s_position: 106.894
-  - id: inst:DSS_004
+  - id: DSS_004
     kind: Drift
     native_types:
     - Drift
@@ -3069,10 +3069,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DSS_004/LongitudinalPlacementP
+      id: DSS_004/LongitudinalPlacementP
       length: 0.43442735600000004
       s_position: 107.329
-  - id: inst:MM_A14CF
+  - id: MM_A14CF
     kind: Bend
     native_types:
     - Bend
@@ -3081,10 +3081,10 @@ facility:
     - Steering
     beamline_relation: Inline
     BendP:
-      id: inst:MM_A14CF/BendP
+      id: MM_A14CF/BendP
       g_ref: -0.011712229630153455
     MagneticMultipoleP:
-      id: inst:MM_A14CF/MagneticMultipoleP
+      id: MM_A14CF/MagneticMultipoleP
       mag_components:
       - order: 0
         KnL: -0.0279650307
@@ -3093,7 +3093,7 @@ facility:
       - order: 2
         Kn: 0.008845277832145091
     TwissP:
-      id: inst:MM_A14CF/TwissP
+      id: MM_A14CF/TwissP
       alpha_a: 2.4739
       alpha_b: -4.0899
       beta_a: 22.059
@@ -3105,10 +3105,10 @@ facility:
       phi_a: 28.286
       phi_b: 26.991
     LongitudinalPlacementP:
-      id: inst:MM_A14CF/LongitudinalPlacementP
+      id: MM_A14CF/LongitudinalPlacementP
       length: 2.387677802013313
       s_position: 109.716
-  - id: inst:DPUE_005
+  - id: DPUE_005
     kind: Drift
     native_types:
     - Drift
@@ -3116,10 +3116,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DPUE_005/LongitudinalPlacementP
+      id: DPUE_005/LongitudinalPlacementP
       length: 0.287
       s_position: 110.003
-  - id: inst:PUE_A14
+  - id: PUE_A14
     kind: BeamPositionMonitor
     native_types:
     - Instrument
@@ -3128,13 +3128,13 @@ facility:
     - BeamPositionMeasurement
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:PUE_A14/LongitudinalPlacementP
+      id: PUE_A14/LongitudinalPlacementP
       length: 0.0
       s_position: 110.003
     MetaP:
-      id: inst:PUE_A14/MetaP
+      id: PUE_A14/MetaP
       label: “AGSBPM”
-  - id: inst:D2LX_002
+  - id: D2LX_002
     kind: Drift
     native_types:
     - Drift
@@ -3142,10 +3142,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:D2LX_002/LongitudinalPlacementP
+      id: D2LX_002/LongitudinalPlacementP
       length: 0.32245471200000003
       s_position: 110.326
-  - id: inst:MM_A15AD
+  - id: MM_A15AD
     kind: Bend
     native_types:
     - Bend
@@ -3154,10 +3154,10 @@ facility:
     - Steering
     beamline_relation: Inline
     BendP:
-      id: inst:MM_A15AD/BendP
+      id: MM_A15AD/BendP
       g_ref: -0.011712229630153455
     MagneticMultipoleP:
-      id: inst:MM_A15AD/MagneticMultipoleP
+      id: MM_A15AD/MagneticMultipoleP
       mag_components:
       - order: 0
         KnL: -0.0279650307
@@ -3166,7 +3166,7 @@ facility:
       - order: 2
         Kn: 0.008609656995266375
     TwissP:
-      id: inst:MM_A15AD/TwissP
+      id: MM_A15AD/TwissP
       alpha_a: 0.080366
       alpha_b: -0.48962
       beta_a: 14.003
@@ -3178,10 +3178,10 @@ facility:
       phi_a: 28.469
       phi_b: 27.073
     LongitudinalPlacementP:
-      id: inst:MM_A15AD/LongitudinalPlacementP
+      id: MM_A15AD/LongitudinalPlacementP
       length: 2.387677802013313
       s_position: 112.713
-  - id: inst:D2H
+  - id: D2H
     kind: Drift
     native_types:
     - Drift
@@ -3189,10 +3189,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:D2H/LongitudinalPlacementP
+      id: D2H/LongitudinalPlacementP
       length: 0.7619273560000001
       s_position: 113.475
-  - id: inst:MWA15
+  - id: MWA15
     kind: BeamProfileMonitor
     native_types:
     - Instrument
@@ -3201,11 +3201,11 @@ facility:
     - BeamProfileMeasurement
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:MWA15/LongitudinalPlacementP
+      id: MWA15/LongitudinalPlacementP
       length: 0.0
       s_position: 113.475
     MetaP:
-      id: inst:MWA15/MetaP
+      id: MWA15/MetaP
       description: Multiwire beam-profile monitor.
       additional_metadata:
       - key: nbr_wires_x
@@ -3220,7 +3220,7 @@ facility:
       - key: spacing_y
         value: '0.002'
         datatype: Float
-  - id: inst:END_B0
+  - id: END_B0
     kind: Marker
     native_types:
     - Marker
@@ -3228,7 +3228,7 @@ facility:
     - Mark
     beamline_relation: Inline
     TwissP:
-      id: inst:END_B0/TwissP
+      id: END_B0/TwissP
       alpha_a: 0.025604
       alpha_b: -0.51066
       beta_a: 13.922
@@ -3240,7 +3240,7 @@ facility:
       phi_a: 28.524
       phi_b: 27.09
   beamlines:
-  - id: inst:BTA_LINE
+  - id: BTA_LINE
     kind: BeamLine
     functions:
     - BeamLineSection
@@ -3249,7 +3249,7 @@ facility:
     multipass: false
     periodic: false
   signals:
-  - id: inst:btaMW006Cntl:horInDataM
+  - id: btaMW006Cntl:horInDataM
     kind: Signal
     alias:
     - horizontal_profile
@@ -3261,7 +3261,7 @@ facility:
     native_data_type: FloatArray
     native_unit: V
     access_protocol: ADO
-  - id: inst:btaMW006Cntl:verInDataM
+  - id: btaMW006Cntl:verInDataM
     kind: Signal
     alias:
     - vertical_profile
@@ -3273,7 +3273,7 @@ facility:
     native_data_type: FloatArray
     native_unit: V
     access_protocol: ADO
-  - id: inst:btaMW006Cntl:harpIsM
+  - id: btaMW006Cntl:harpIsM
     kind: Signal
     alias:
     - insertion_status
@@ -3285,7 +3285,7 @@ facility:
     native_data_type: String
     native_unit: none
     access_protocol: ADO
-  - id: inst:bta-tv7-ps:setpointS
+  - id: bta-tv7-ps:setpointS
     kind: Signal
     alias:
     - current_setpoint
@@ -3297,7 +3297,7 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-tv7-ps:currentM
+  - id: bta-tv7-ps:currentM
     kind: Signal
     alias:
     - current_readback
@@ -3309,12 +3309,12 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-tv7-ps:rangeC
+  - id: bta-tv7-ps:rangeC
     kind: Signal
     alias:
     - current_range
     MetaP:
-      id: inst:bta-tv7-ps:rangeC/MetaP
+      id: bta-tv7-ps:rangeC/MetaP
       additional_metadata:
       - key: array_order
         value: maximum,minimum
@@ -3330,7 +3330,7 @@ facility:
     native_data_type: FloatArray
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-tv7-ps:stateS
+  - id: bta-tv7-ps:stateS
     kind: Signal
     alias:
     - magnet_status
@@ -3342,7 +3342,7 @@ facility:
     native_data_type: String
     native_unit: none
     access_protocol: ADO
-  - id: inst:bta-qd1-ps:setpointS
+  - id: bta-qd1-ps:setpointS
     kind: Signal
     alias:
     - current_setpoint
@@ -3354,7 +3354,7 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qd1-ps:currentM
+  - id: bta-qd1-ps:currentM
     kind: Signal
     alias:
     - current_readback
@@ -3366,12 +3366,12 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qd1-ps:rangeC
+  - id: bta-qd1-ps:rangeC
     kind: Signal
     alias:
     - current_range
     MetaP:
-      id: inst:bta-qd1-ps:rangeC/MetaP
+      id: bta-qd1-ps:rangeC/MetaP
       additional_metadata:
       - key: array_order
         value: maximum,minimum
@@ -3387,7 +3387,7 @@ facility:
     native_data_type: FloatArray
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qd1-ps:stateS
+  - id: bta-qd1-ps:stateS
     kind: Signal
     alias:
     - magnet_status
@@ -3399,7 +3399,7 @@ facility:
     native_data_type: String
     native_unit: none
     access_protocol: ADO
-  - id: inst:bta-qf2-ps:setpointS
+  - id: bta-qf2-ps:setpointS
     kind: Signal
     alias:
     - current_setpoint
@@ -3411,7 +3411,7 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qf2-ps:currentM
+  - id: bta-qf2-ps:currentM
     kind: Signal
     alias:
     - current_readback
@@ -3423,12 +3423,12 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qf2-ps:rangeC
+  - id: bta-qf2-ps:rangeC
     kind: Signal
     alias:
     - current_range
     MetaP:
-      id: inst:bta-qf2-ps:rangeC/MetaP
+      id: bta-qf2-ps:rangeC/MetaP
       additional_metadata:
       - key: array_order
         value: maximum,minimum
@@ -3444,7 +3444,7 @@ facility:
     native_data_type: FloatArray
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qf2-ps:stateS
+  - id: bta-qf2-ps:stateS
     kind: Signal
     alias:
     - magnet_status
@@ -3456,7 +3456,7 @@ facility:
     native_data_type: String
     native_unit: none
     access_protocol: ADO
-  - id: inst:bta-qd3-ps:setpointS
+  - id: bta-qd3-ps:setpointS
     kind: Signal
     alias:
     - current_setpoint
@@ -3468,7 +3468,7 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qd3-ps:currentM
+  - id: bta-qd3-ps:currentM
     kind: Signal
     alias:
     - current_readback
@@ -3480,12 +3480,12 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qd3-ps:rangeC
+  - id: bta-qd3-ps:rangeC
     kind: Signal
     alias:
     - current_range
     MetaP:
-      id: inst:bta-qd3-ps:rangeC/MetaP
+      id: bta-qd3-ps:rangeC/MetaP
       additional_metadata:
       - key: array_order
         value: maximum,minimum
@@ -3501,7 +3501,7 @@ facility:
     native_data_type: FloatArray
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qd3-ps:stateS
+  - id: bta-qd3-ps:stateS
     kind: Signal
     alias:
     - magnet_status
@@ -3513,7 +3513,7 @@ facility:
     native_data_type: String
     native_unit: none
     access_protocol: ADO
-  - id: inst:bta-tv30-ps:setpointS
+  - id: bta-tv30-ps:setpointS
     kind: Signal
     alias:
     - current_setpoint
@@ -3525,7 +3525,7 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-tv30-ps:currentM
+  - id: bta-tv30-ps:currentM
     kind: Signal
     alias:
     - current_readback
@@ -3537,12 +3537,12 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-tv30-ps:rangeC
+  - id: bta-tv30-ps:rangeC
     kind: Signal
     alias:
     - current_range
     MetaP:
-      id: inst:bta-tv30-ps:rangeC/MetaP
+      id: bta-tv30-ps:rangeC/MetaP
       additional_metadata:
       - key: array_order
         value: maximum,minimum
@@ -3558,7 +3558,7 @@ facility:
     native_data_type: FloatArray
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-tv30-ps:stateS
+  - id: bta-tv30-ps:stateS
     kind: Signal
     alias:
     - magnet_status
@@ -3570,7 +3570,7 @@ facility:
     native_data_type: String
     native_unit: none
     access_protocol: ADO
-  - id: inst:bta-qf4-ps:setpointS
+  - id: bta-qf4-ps:setpointS
     kind: Signal
     alias:
     - current_setpoint
@@ -3582,7 +3582,7 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qf4-ps:currentM
+  - id: bta-qf4-ps:currentM
     kind: Signal
     alias:
     - current_readback
@@ -3594,12 +3594,12 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qf4-ps:rangeC
+  - id: bta-qf4-ps:rangeC
     kind: Signal
     alias:
     - current_range
     MetaP:
-      id: inst:bta-qf4-ps:rangeC/MetaP
+      id: bta-qf4-ps:rangeC/MetaP
       additional_metadata:
       - key: array_order
         value: maximum,minimum
@@ -3615,7 +3615,7 @@ facility:
     native_data_type: FloatArray
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qf4-ps:stateS
+  - id: bta-qf4-ps:stateS
     kind: Signal
     alias:
     - magnet_status
@@ -3627,7 +3627,7 @@ facility:
     native_data_type: String
     native_unit: none
     access_protocol: ADO
-  - id: inst:bta-qd5-ps:setpointS
+  - id: bta-qd5-ps:setpointS
     kind: Signal
     alias:
     - current_setpoint
@@ -3639,7 +3639,7 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qd5-ps:currentM
+  - id: bta-qd5-ps:currentM
     kind: Signal
     alias:
     - current_readback
@@ -3651,12 +3651,12 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qd5-ps:rangeC
+  - id: bta-qd5-ps:rangeC
     kind: Signal
     alias:
     - current_range
     MetaP:
-      id: inst:bta-qd5-ps:rangeC/MetaP
+      id: bta-qd5-ps:rangeC/MetaP
       additional_metadata:
       - key: array_order
         value: maximum,minimum
@@ -3672,7 +3672,7 @@ facility:
     native_data_type: FloatArray
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qd5-ps:stateS
+  - id: bta-qd5-ps:stateS
     kind: Signal
     alias:
     - magnet_status
@@ -3684,7 +3684,7 @@ facility:
     native_data_type: String
     native_unit: none
     access_protocol: ADO
-  - id: inst:bta-qf6-ps:setpointS
+  - id: bta-qf6-ps:setpointS
     kind: Signal
     alias:
     - current_setpoint
@@ -3696,7 +3696,7 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qf6-ps:currentM
+  - id: bta-qf6-ps:currentM
     kind: Signal
     alias:
     - current_readback
@@ -3708,12 +3708,12 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qf6-ps:rangeC
+  - id: bta-qf6-ps:rangeC
     kind: Signal
     alias:
     - current_range
     MetaP:
-      id: inst:bta-qf6-ps:rangeC/MetaP
+      id: bta-qf6-ps:rangeC/MetaP
       additional_metadata:
       - key: array_order
         value: maximum,minimum
@@ -3729,7 +3729,7 @@ facility:
     native_data_type: FloatArray
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qf6-ps:stateS
+  - id: bta-qf6-ps:stateS
     kind: Signal
     alias:
     - magnet_status
@@ -3741,7 +3741,7 @@ facility:
     native_data_type: String
     native_unit: none
     access_protocol: ADO
-  - id: inst:btaMW060Cntl:horInDataM
+  - id: btaMW060Cntl:horInDataM
     kind: Signal
     alias:
     - horizontal_profile
@@ -3753,7 +3753,7 @@ facility:
     native_data_type: FloatArray
     native_unit: V
     access_protocol: ADO
-  - id: inst:btaMW060Cntl:verInDataM
+  - id: btaMW060Cntl:verInDataM
     kind: Signal
     alias:
     - vertical_profile
@@ -3765,7 +3765,7 @@ facility:
     native_data_type: FloatArray
     native_unit: V
     access_protocol: ADO
-  - id: inst:btaMW060Cntl:harpIsM
+  - id: btaMW060Cntl:harpIsM
     kind: Signal
     alias:
     - insertion_status
@@ -3777,7 +3777,7 @@ facility:
     native_data_type: String
     native_unit: none
     access_protocol: ADO
-  - id: inst:bta-qd7-ps:setpointS
+  - id: bta-qd7-ps:setpointS
     kind: Signal
     alias:
     - current_setpoint
@@ -3789,7 +3789,7 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qd7-ps:currentM
+  - id: bta-qd7-ps:currentM
     kind: Signal
     alias:
     - current_readback
@@ -3801,12 +3801,12 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qd7-ps:rangeC
+  - id: bta-qd7-ps:rangeC
     kind: Signal
     alias:
     - current_range
     MetaP:
-      id: inst:bta-qd7-ps:rangeC/MetaP
+      id: bta-qd7-ps:rangeC/MetaP
       additional_metadata:
       - key: array_order
         value: maximum,minimum
@@ -3822,7 +3822,7 @@ facility:
     native_data_type: FloatArray
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qd7-ps:stateS
+  - id: bta-qd7-ps:stateS
     kind: Signal
     alias:
     - magnet_status
@@ -3834,7 +3834,7 @@ facility:
     native_data_type: String
     native_unit: none
     access_protocol: ADO
-  - id: inst:bta-qf8-ps:setpointS
+  - id: bta-qf8-ps:setpointS
     kind: Signal
     alias:
     - current_setpoint
@@ -3846,7 +3846,7 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qf8-ps:currentM
+  - id: bta-qf8-ps:currentM
     kind: Signal
     alias:
     - current_readback
@@ -3858,12 +3858,12 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qf8-ps:rangeC
+  - id: bta-qf8-ps:rangeC
     kind: Signal
     alias:
     - current_range
     MetaP:
-      id: inst:bta-qf8-ps:rangeC/MetaP
+      id: bta-qf8-ps:rangeC/MetaP
       additional_metadata:
       - key: array_order
         value: maximum,minimum
@@ -3879,7 +3879,7 @@ facility:
     native_data_type: FloatArray
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qf8-ps:stateS
+  - id: bta-qf8-ps:stateS
     kind: Signal
     alias:
     - magnet_status
@@ -3891,7 +3891,7 @@ facility:
     native_data_type: String
     native_unit: none
     access_protocol: ADO
-  - id: inst:bta-th4-ps:setpointS
+  - id: bta-th4-ps:setpointS
     kind: Signal
     alias:
     - current_setpoint
@@ -3903,7 +3903,7 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-th4-ps:currentM
+  - id: bta-th4-ps:currentM
     kind: Signal
     alias:
     - current_readback
@@ -3915,12 +3915,12 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-th4-ps:rangeC
+  - id: bta-th4-ps:rangeC
     kind: Signal
     alias:
     - current_range
     MetaP:
-      id: inst:bta-th4-ps:rangeC/MetaP
+      id: bta-th4-ps:rangeC/MetaP
       additional_metadata:
       - key: array_order
         value: maximum,minimum
@@ -3936,7 +3936,7 @@ facility:
     native_data_type: FloatArray
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-th4-ps:stateS
+  - id: bta-th4-ps:stateS
     kind: Signal
     alias:
     - magnet_status
@@ -3948,7 +3948,7 @@ facility:
     native_data_type: String
     native_unit: none
     access_protocol: ADO
-  - id: inst:bta-qd9-ps:setpointS
+  - id: bta-qd9-ps:setpointS
     kind: Signal
     alias:
     - current_setpoint
@@ -3960,7 +3960,7 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qd9-ps:currentM
+  - id: bta-qd9-ps:currentM
     kind: Signal
     alias:
     - current_readback
@@ -3972,12 +3972,12 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qd9-ps:rangeC
+  - id: bta-qd9-ps:rangeC
     kind: Signal
     alias:
     - current_range
     MetaP:
-      id: inst:bta-qd9-ps:rangeC/MetaP
+      id: bta-qd9-ps:rangeC/MetaP
       additional_metadata:
       - key: array_order
         value: maximum,minimum
@@ -3993,7 +3993,7 @@ facility:
     native_data_type: FloatArray
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qd9-ps:stateS
+  - id: bta-qd9-ps:stateS
     kind: Signal
     alias:
     - magnet_status
@@ -4005,7 +4005,7 @@ facility:
     native_data_type: String
     native_unit: none
     access_protocol: ADO
-  - id: inst:bta-tv120-ps:setpointS
+  - id: bta-tv120-ps:setpointS
     kind: Signal
     alias:
     - current_setpoint
@@ -4017,7 +4017,7 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-tv120-ps:currentM
+  - id: bta-tv120-ps:currentM
     kind: Signal
     alias:
     - current_readback
@@ -4029,12 +4029,12 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-tv120-ps:rangeC
+  - id: bta-tv120-ps:rangeC
     kind: Signal
     alias:
     - current_range
     MetaP:
-      id: inst:bta-tv120-ps:rangeC/MetaP
+      id: bta-tv120-ps:rangeC/MetaP
       additional_metadata:
       - key: array_order
         value: maximum,minimum
@@ -4050,7 +4050,7 @@ facility:
     native_data_type: FloatArray
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-tv120-ps:stateS
+  - id: bta-tv120-ps:stateS
     kind: Signal
     alias:
     - magnet_status
@@ -4062,7 +4062,7 @@ facility:
     native_data_type: String
     native_unit: none
     access_protocol: ADO
-  - id: inst:bta-qf10-ps:setpointS
+  - id: bta-qf10-ps:setpointS
     kind: Signal
     alias:
     - current_setpoint
@@ -4074,7 +4074,7 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qf10-ps:currentM
+  - id: bta-qf10-ps:currentM
     kind: Signal
     alias:
     - current_readback
@@ -4086,12 +4086,12 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qf10-ps:rangeC
+  - id: bta-qf10-ps:rangeC
     kind: Signal
     alias:
     - current_range
     MetaP:
-      id: inst:bta-qf10-ps:rangeC/MetaP
+      id: bta-qf10-ps:rangeC/MetaP
       additional_metadata:
       - key: array_order
         value: maximum,minimum
@@ -4107,7 +4107,7 @@ facility:
     native_data_type: FloatArray
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qf10-ps:stateS
+  - id: bta-qf10-ps:stateS
     kind: Signal
     alias:
     - magnet_status
@@ -4119,7 +4119,7 @@ facility:
     native_data_type: String
     native_unit: none
     access_protocol: ADO
-  - id: inst:btaMW125Cntl:horInDataM
+  - id: btaMW125Cntl:horInDataM
     kind: Signal
     alias:
     - horizontal_profile
@@ -4131,7 +4131,7 @@ facility:
     native_data_type: FloatArray
     native_unit: V
     access_protocol: ADO
-  - id: inst:btaMW125Cntl:verInDataM
+  - id: btaMW125Cntl:verInDataM
     kind: Signal
     alias:
     - vertical_profile
@@ -4143,7 +4143,7 @@ facility:
     native_data_type: FloatArray
     native_unit: V
     access_protocol: ADO
-  - id: inst:btaMW125Cntl:harpIsM
+  - id: btaMW125Cntl:harpIsM
     kind: Signal
     alias:
     - insertion_status
@@ -4155,7 +4155,7 @@ facility:
     native_data_type: String
     native_unit: none
     access_protocol: ADO
-  - id: inst:bta-th127-ps:setpointS
+  - id: bta-th127-ps:setpointS
     kind: Signal
     alias:
     - current_setpoint
@@ -4167,7 +4167,7 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-th127-ps:currentM
+  - id: bta-th127-ps:currentM
     kind: Signal
     alias:
     - current_readback
@@ -4179,12 +4179,12 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-th127-ps:rangeC
+  - id: bta-th127-ps:rangeC
     kind: Signal
     alias:
     - current_range
     MetaP:
-      id: inst:bta-th127-ps:rangeC/MetaP
+      id: bta-th127-ps:rangeC/MetaP
       additional_metadata:
       - key: array_order
         value: maximum,minimum
@@ -4200,7 +4200,7 @@ facility:
     native_data_type: FloatArray
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-th127-ps:stateS
+  - id: bta-th127-ps:stateS
     kind: Signal
     alias:
     - magnet_status
@@ -4212,7 +4212,7 @@ facility:
     native_data_type: String
     native_unit: none
     access_protocol: ADO
-  - id: inst:bta-qd11-ps:setpointS
+  - id: bta-qd11-ps:setpointS
     kind: Signal
     alias:
     - current_setpoint
@@ -4224,7 +4224,7 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qd11-ps:currentM
+  - id: bta-qd11-ps:currentM
     kind: Signal
     alias:
     - current_readback
@@ -4236,12 +4236,12 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qd11-ps:rangeC
+  - id: bta-qd11-ps:rangeC
     kind: Signal
     alias:
     - current_range
     MetaP:
-      id: inst:bta-qd11-ps:rangeC/MetaP
+      id: bta-qd11-ps:rangeC/MetaP
       additional_metadata:
       - key: array_order
         value: maximum,minimum
@@ -4257,7 +4257,7 @@ facility:
     native_data_type: FloatArray
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qd11-ps:stateS
+  - id: bta-qd11-ps:stateS
     kind: Signal
     alias:
     - magnet_status
@@ -4269,7 +4269,7 @@ facility:
     native_data_type: String
     native_unit: none
     access_protocol: ADO
-  - id: inst:bta-qf12-ps:setpointS
+  - id: bta-qf12-ps:setpointS
     kind: Signal
     alias:
     - current_setpoint
@@ -4281,7 +4281,7 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qf12-ps:currentM
+  - id: bta-qf12-ps:currentM
     kind: Signal
     alias:
     - current_readback
@@ -4293,12 +4293,12 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qf12-ps:rangeC
+  - id: bta-qf12-ps:rangeC
     kind: Signal
     alias:
     - current_range
     MetaP:
-      id: inst:bta-qf12-ps:rangeC/MetaP
+      id: bta-qf12-ps:rangeC/MetaP
       additional_metadata:
       - key: array_order
         value: maximum,minimum
@@ -4314,7 +4314,7 @@ facility:
     native_data_type: FloatArray
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qf12-ps:stateS
+  - id: bta-qf12-ps:stateS
     kind: Signal
     alias:
     - magnet_status
@@ -4326,7 +4326,7 @@ facility:
     native_data_type: String
     native_unit: none
     access_protocol: ADO
-  - id: inst:bta-th158-ps:setpointS
+  - id: bta-th158-ps:setpointS
     kind: Signal
     alias:
     - current_setpoint
@@ -4338,7 +4338,7 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-th158-ps:currentM
+  - id: bta-th158-ps:currentM
     kind: Signal
     alias:
     - current_readback
@@ -4350,12 +4350,12 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-th158-ps:rangeC
+  - id: bta-th158-ps:rangeC
     kind: Signal
     alias:
     - current_range
     MetaP:
-      id: inst:bta-th158-ps:rangeC/MetaP
+      id: bta-th158-ps:rangeC/MetaP
       additional_metadata:
       - key: array_order
         value: maximum,minimum
@@ -4371,7 +4371,7 @@ facility:
     native_data_type: FloatArray
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-th158-ps:stateS
+  - id: bta-th158-ps:stateS
     kind: Signal
     alias:
     - magnet_status
@@ -4383,7 +4383,7 @@ facility:
     native_data_type: String
     native_unit: none
     access_protocol: ADO
-  - id: inst:bta-qd13-ps:setpointS
+  - id: bta-qd13-ps:setpointS
     kind: Signal
     alias:
     - current_setpoint
@@ -4395,7 +4395,7 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qd13-ps:currentM
+  - id: bta-qd13-ps:currentM
     kind: Signal
     alias:
     - current_readback
@@ -4407,12 +4407,12 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qd13-ps:rangeC
+  - id: bta-qd13-ps:rangeC
     kind: Signal
     alias:
     - current_range
     MetaP:
-      id: inst:bta-qd13-ps:rangeC/MetaP
+      id: bta-qd13-ps:rangeC/MetaP
       additional_metadata:
       - key: array_order
         value: maximum,minimum
@@ -4428,7 +4428,7 @@ facility:
     native_data_type: FloatArray
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qd13-ps:stateS
+  - id: bta-qd13-ps:stateS
     kind: Signal
     alias:
     - magnet_status
@@ -4440,7 +4440,7 @@ facility:
     native_data_type: String
     native_unit: none
     access_protocol: ADO
-  - id: inst:btaMW166Cntl:horInDataM
+  - id: btaMW166Cntl:horInDataM
     kind: Signal
     alias:
     - horizontal_profile
@@ -4452,7 +4452,7 @@ facility:
     native_data_type: FloatArray
     native_unit: V
     access_protocol: ADO
-  - id: inst:btaMW166Cntl:verInDataM
+  - id: btaMW166Cntl:verInDataM
     kind: Signal
     alias:
     - vertical_profile
@@ -4464,7 +4464,7 @@ facility:
     native_data_type: FloatArray
     native_unit: V
     access_protocol: ADO
-  - id: inst:btaMW166Cntl:harpIsM
+  - id: btaMW166Cntl:harpIsM
     kind: Signal
     alias:
     - insertion_status
@@ -4476,7 +4476,7 @@ facility:
     native_data_type: String
     native_unit: none
     access_protocol: ADO
-  - id: inst:bta-qf14-ps:setpointS
+  - id: bta-qf14-ps:setpointS
     kind: Signal
     alias:
     - current_setpoint
@@ -4488,7 +4488,7 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qf14-ps:currentM
+  - id: bta-qf14-ps:currentM
     kind: Signal
     alias:
     - current_readback
@@ -4500,12 +4500,12 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qf14-ps:rangeC
+  - id: bta-qf14-ps:rangeC
     kind: Signal
     alias:
     - current_range
     MetaP:
-      id: inst:bta-qf14-ps:rangeC/MetaP
+      id: bta-qf14-ps:rangeC/MetaP
       additional_metadata:
       - key: array_order
         value: maximum,minimum
@@ -4521,7 +4521,7 @@ facility:
     native_data_type: FloatArray
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qf14-ps:stateS
+  - id: bta-qf14-ps:stateS
     kind: Signal
     alias:
     - magnet_status
@@ -4533,7 +4533,7 @@ facility:
     native_data_type: String
     native_unit: none
     access_protocol: ADO
-  - id: inst:bta-th5-ps:setpointS
+  - id: bta-th5-ps:setpointS
     kind: Signal
     alias:
     - current_setpoint
@@ -4545,7 +4545,7 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-th5-ps:currentM
+  - id: bta-th5-ps:currentM
     kind: Signal
     alias:
     - current_readback
@@ -4557,12 +4557,12 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-th5-ps:rangeC
+  - id: bta-th5-ps:rangeC
     kind: Signal
     alias:
     - current_range
     MetaP:
-      id: inst:bta-th5-ps:rangeC/MetaP
+      id: bta-th5-ps:rangeC/MetaP
       additional_metadata:
       - key: array_order
         value: maximum,minimum
@@ -4578,7 +4578,7 @@ facility:
     native_data_type: FloatArray
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-th5-ps:stateS
+  - id: bta-th5-ps:stateS
     kind: Signal
     alias:
     - magnet_status
@@ -4590,7 +4590,7 @@ facility:
     native_data_type: String
     native_unit: none
     access_protocol: ADO
-  - id: inst:bta-tv181-ps:setpointS
+  - id: bta-tv181-ps:setpointS
     kind: Signal
     alias:
     - current_setpoint
@@ -4602,7 +4602,7 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-tv181-ps:currentM
+  - id: bta-tv181-ps:currentM
     kind: Signal
     alias:
     - current_readback
@@ -4614,12 +4614,12 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-tv181-ps:rangeC
+  - id: bta-tv181-ps:rangeC
     kind: Signal
     alias:
     - current_range
     MetaP:
-      id: inst:bta-tv181-ps:rangeC/MetaP
+      id: bta-tv181-ps:rangeC/MetaP
       additional_metadata:
       - key: array_order
         value: maximum,minimum
@@ -4635,7 +4635,7 @@ facility:
     native_data_type: FloatArray
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-tv181-ps:stateS
+  - id: bta-tv181-ps:stateS
     kind: Signal
     alias:
     - magnet_status
@@ -4647,7 +4647,7 @@ facility:
     native_data_type: String
     native_unit: none
     access_protocol: ADO
-  - id: inst:bta-qd15-ps:setpointS
+  - id: bta-qd15-ps:setpointS
     kind: Signal
     alias:
     - current_setpoint
@@ -4659,7 +4659,7 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qd15-ps:currentM
+  - id: bta-qd15-ps:currentM
     kind: Signal
     alias:
     - current_readback
@@ -4671,12 +4671,12 @@ facility:
     native_data_type: Float
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qd15-ps:rangeC
+  - id: bta-qd15-ps:rangeC
     kind: Signal
     alias:
     - current_range
     MetaP:
-      id: inst:bta-qd15-ps:rangeC/MetaP
+      id: bta-qd15-ps:rangeC/MetaP
       additional_metadata:
       - key: array_order
         value: maximum,minimum
@@ -4692,7 +4692,7 @@ facility:
     native_data_type: FloatArray
     native_unit: A
     access_protocol: ADO
-  - id: inst:bta-qd15-ps:stateS
+  - id: bta-qd15-ps:stateS
     kind: Signal
     alias:
     - magnet_status
@@ -4704,7 +4704,7 @@ facility:
     native_data_type: String
     native_unit: none
     access_protocol: ADO
-  - id: inst:adrA15MWCntl:horInDataM
+  - id: adrA15MWCntl:horInDataM
     kind: Signal
     alias:
     - horizontal_profile
@@ -4716,7 +4716,7 @@ facility:
     native_data_type: FloatArray
     native_unit: V
     access_protocol: ADO
-  - id: inst:adrA15MWCntl:verInDataM
+  - id: adrA15MWCntl:verInDataM
     kind: Signal
     alias:
     - vertical_profile
@@ -4728,7 +4728,7 @@ facility:
     native_data_type: FloatArray
     native_unit: V
     access_protocol: ADO
-  - id: inst:adrA15MWCntl:harpIsM
+  - id: adrA15MWCntl:harpIsM
     kind: Signal
     alias:
     - insertion_status
@@ -4741,1420 +4741,1420 @@ facility:
     native_unit: none
     access_protocol: ADO
   signal_bindings:
-  - id: inst:MW006.horizontal_profile_binding
-    subject: inst:MW006
+  - id: MW006.horizontal_profile_binding
+    subject: MW006
     predicate: HasReadbackSignal
-    object: inst:btaMW006Cntl:horInDataM
-  - id: inst:MW006.vertical_profile_binding
-    subject: inst:MW006
+    object: btaMW006Cntl:horInDataM
+  - id: MW006.vertical_profile_binding
+    subject: MW006
     predicate: HasReadbackSignal
-    object: inst:btaMW006Cntl:verInDataM
-  - id: inst:MW006.insertion_status_binding
-    subject: inst:MW006
+    object: btaMW006Cntl:verInDataM
+  - id: MW006.insertion_status_binding
+    subject: MW006
     predicate: HasSignal
-    object: inst:btaMW006Cntl:harpIsM
-  - id: inst:DV007.current_setpoint_binding
-    subject: inst:DV007
+    object: btaMW006Cntl:harpIsM
+  - id: DV007.current_setpoint_binding
+    subject: DV007
     predicate: HasSetpointSignal
-    object: inst:bta-tv7-ps:setpointS
-  - id: inst:DV007.current_readback_binding
-    subject: inst:DV007
+    object: bta-tv7-ps:setpointS
+  - id: DV007.current_readback_binding
+    subject: DV007
     predicate: HasReadbackSignal
-    object: inst:bta-tv7-ps:currentM
-  - id: inst:DV007.current_range_binding
-    subject: inst:DV007
+    object: bta-tv7-ps:currentM
+  - id: DV007.current_range_binding
+    subject: DV007
     predicate: HasLimitSignal
-    object: inst:bta-tv7-ps:rangeC
-  - id: inst:DV007.magnet_status_binding
-    subject: inst:DV007
+    object: bta-tv7-ps:rangeC
+  - id: DV007.magnet_status_binding
+    subject: DV007
     predicate: HasSignal
-    object: inst:bta-tv7-ps:stateS
-  - id: inst:QV1.current_setpoint_binding
-    subject: inst:QV1
+    object: bta-tv7-ps:stateS
+  - id: QV1.current_setpoint_binding
+    subject: QV1
     predicate: HasSetpointSignal
-    object: inst:bta-qd1-ps:setpointS
-  - id: inst:QV1.current_readback_binding
-    subject: inst:QV1
+    object: bta-qd1-ps:setpointS
+  - id: QV1.current_readback_binding
+    subject: QV1
     predicate: HasReadbackSignal
-    object: inst:bta-qd1-ps:currentM
-  - id: inst:QV1.current_range_binding
-    subject: inst:QV1
+    object: bta-qd1-ps:currentM
+  - id: QV1.current_range_binding
+    subject: QV1
     predicate: HasLimitSignal
-    object: inst:bta-qd1-ps:rangeC
-  - id: inst:QV1.magnet_status_binding
-    subject: inst:QV1
+    object: bta-qd1-ps:rangeC
+  - id: QV1.magnet_status_binding
+    subject: QV1
     predicate: HasSignal
-    object: inst:bta-qd1-ps:stateS
-  - id: inst:QH2A.current_setpoint_binding
-    subject: inst:QH2A
+    object: bta-qd1-ps:stateS
+  - id: QH2A.current_setpoint_binding
+    subject: QH2A
     predicate: HasSetpointSignal
-    object: inst:bta-qf2-ps:setpointS
-  - id: inst:QH2A.current_readback_binding
-    subject: inst:QH2A
+    object: bta-qf2-ps:setpointS
+  - id: QH2A.current_readback_binding
+    subject: QH2A
     predicate: HasReadbackSignal
-    object: inst:bta-qf2-ps:currentM
-  - id: inst:QH2A.current_range_binding
-    subject: inst:QH2A
+    object: bta-qf2-ps:currentM
+  - id: QH2A.current_range_binding
+    subject: QH2A
     predicate: HasLimitSignal
-    object: inst:bta-qf2-ps:rangeC
-  - id: inst:QH2A.magnet_status_binding
-    subject: inst:QH2A
+    object: bta-qf2-ps:rangeC
+  - id: QH2A.magnet_status_binding
+    subject: QH2A
     predicate: HasSignal
-    object: inst:bta-qf2-ps:stateS
-  - id: inst:QH2B.current_setpoint_binding
-    subject: inst:QH2B
+    object: bta-qf2-ps:stateS
+  - id: QH2B.current_setpoint_binding
+    subject: QH2B
     predicate: HasSetpointSignal
-    object: inst:bta-qf2-ps:setpointS
-  - id: inst:QH2B.current_readback_binding
-    subject: inst:QH2B
+    object: bta-qf2-ps:setpointS
+  - id: QH2B.current_readback_binding
+    subject: QH2B
     predicate: HasReadbackSignal
-    object: inst:bta-qf2-ps:currentM
-  - id: inst:QH2B.current_range_binding
-    subject: inst:QH2B
+    object: bta-qf2-ps:currentM
+  - id: QH2B.current_range_binding
+    subject: QH2B
     predicate: HasLimitSignal
-    object: inst:bta-qf2-ps:rangeC
-  - id: inst:QH2B.magnet_status_binding
-    subject: inst:QH2B
+    object: bta-qf2-ps:rangeC
+  - id: QH2B.magnet_status_binding
+    subject: QH2B
     predicate: HasSignal
-    object: inst:bta-qf2-ps:stateS
-  - id: inst:QV3.current_setpoint_binding
-    subject: inst:QV3
+    object: bta-qf2-ps:stateS
+  - id: QV3.current_setpoint_binding
+    subject: QV3
     predicate: HasSetpointSignal
-    object: inst:bta-qd3-ps:setpointS
-  - id: inst:QV3.current_readback_binding
-    subject: inst:QV3
+    object: bta-qd3-ps:setpointS
+  - id: QV3.current_readback_binding
+    subject: QV3
     predicate: HasReadbackSignal
-    object: inst:bta-qd3-ps:currentM
-  - id: inst:QV3.current_range_binding
-    subject: inst:QV3
+    object: bta-qd3-ps:currentM
+  - id: QV3.current_range_binding
+    subject: QV3
     predicate: HasLimitSignal
-    object: inst:bta-qd3-ps:rangeC
-  - id: inst:QV3.magnet_status_binding
-    subject: inst:QV3
+    object: bta-qd3-ps:rangeC
+  - id: QV3.magnet_status_binding
+    subject: QV3
     predicate: HasSignal
-    object: inst:bta-qd3-ps:stateS
-  - id: inst:DV030.current_setpoint_binding
-    subject: inst:DV030
+    object: bta-qd3-ps:stateS
+  - id: DV030.current_setpoint_binding
+    subject: DV030
     predicate: HasSetpointSignal
-    object: inst:bta-tv30-ps:setpointS
-  - id: inst:DV030.current_readback_binding
-    subject: inst:DV030
+    object: bta-tv30-ps:setpointS
+  - id: DV030.current_readback_binding
+    subject: DV030
     predicate: HasReadbackSignal
-    object: inst:bta-tv30-ps:currentM
-  - id: inst:DV030.current_range_binding
-    subject: inst:DV030
+    object: bta-tv30-ps:currentM
+  - id: DV030.current_range_binding
+    subject: DV030
     predicate: HasLimitSignal
-    object: inst:bta-tv30-ps:rangeC
-  - id: inst:DV030.magnet_status_binding
-    subject: inst:DV030
+    object: bta-tv30-ps:rangeC
+  - id: DV030.magnet_status_binding
+    subject: DV030
     predicate: HasSignal
-    object: inst:bta-tv30-ps:stateS
-  - id: inst:QH4.current_setpoint_binding
-    subject: inst:QH4
+    object: bta-tv30-ps:stateS
+  - id: QH4.current_setpoint_binding
+    subject: QH4
     predicate: HasSetpointSignal
-    object: inst:bta-qf4-ps:setpointS
-  - id: inst:QH4.current_readback_binding
-    subject: inst:QH4
+    object: bta-qf4-ps:setpointS
+  - id: QH4.current_readback_binding
+    subject: QH4
     predicate: HasReadbackSignal
-    object: inst:bta-qf4-ps:currentM
-  - id: inst:QH4.current_range_binding
-    subject: inst:QH4
+    object: bta-qf4-ps:currentM
+  - id: QH4.current_range_binding
+    subject: QH4
     predicate: HasLimitSignal
-    object: inst:bta-qf4-ps:rangeC
-  - id: inst:QH4.magnet_status_binding
-    subject: inst:QH4
+    object: bta-qf4-ps:rangeC
+  - id: QH4.magnet_status_binding
+    subject: QH4
     predicate: HasSignal
-    object: inst:bta-qf4-ps:stateS
-  - id: inst:QV5.current_setpoint_binding
-    subject: inst:QV5
+    object: bta-qf4-ps:stateS
+  - id: QV5.current_setpoint_binding
+    subject: QV5
     predicate: HasSetpointSignal
-    object: inst:bta-qd5-ps:setpointS
-  - id: inst:QV5.current_readback_binding
-    subject: inst:QV5
+    object: bta-qd5-ps:setpointS
+  - id: QV5.current_readback_binding
+    subject: QV5
     predicate: HasReadbackSignal
-    object: inst:bta-qd5-ps:currentM
-  - id: inst:QV5.current_range_binding
-    subject: inst:QV5
+    object: bta-qd5-ps:currentM
+  - id: QV5.current_range_binding
+    subject: QV5
     predicate: HasLimitSignal
-    object: inst:bta-qd5-ps:rangeC
-  - id: inst:QV5.magnet_status_binding
-    subject: inst:QV5
+    object: bta-qd5-ps:rangeC
+  - id: QV5.magnet_status_binding
+    subject: QV5
     predicate: HasSignal
-    object: inst:bta-qd5-ps:stateS
-  - id: inst:QH6.current_setpoint_binding
-    subject: inst:QH6
+    object: bta-qd5-ps:stateS
+  - id: QH6.current_setpoint_binding
+    subject: QH6
     predicate: HasSetpointSignal
-    object: inst:bta-qf6-ps:setpointS
-  - id: inst:QH6.current_readback_binding
-    subject: inst:QH6
+    object: bta-qf6-ps:setpointS
+  - id: QH6.current_readback_binding
+    subject: QH6
     predicate: HasReadbackSignal
-    object: inst:bta-qf6-ps:currentM
-  - id: inst:QH6.current_range_binding
-    subject: inst:QH6
+    object: bta-qf6-ps:currentM
+  - id: QH6.current_range_binding
+    subject: QH6
     predicate: HasLimitSignal
-    object: inst:bta-qf6-ps:rangeC
-  - id: inst:QH6.magnet_status_binding
-    subject: inst:QH6
+    object: bta-qf6-ps:rangeC
+  - id: QH6.magnet_status_binding
+    subject: QH6
     predicate: HasSignal
-    object: inst:bta-qf6-ps:stateS
-  - id: inst:MW060.horizontal_profile_binding
-    subject: inst:MW060
+    object: bta-qf6-ps:stateS
+  - id: MW060.horizontal_profile_binding
+    subject: MW060
     predicate: HasReadbackSignal
-    object: inst:btaMW060Cntl:horInDataM
-  - id: inst:MW060.vertical_profile_binding
-    subject: inst:MW060
+    object: btaMW060Cntl:horInDataM
+  - id: MW060.vertical_profile_binding
+    subject: MW060
     predicate: HasReadbackSignal
-    object: inst:btaMW060Cntl:verInDataM
-  - id: inst:MW060.insertion_status_binding
-    subject: inst:MW060
+    object: btaMW060Cntl:verInDataM
+  - id: MW060.insertion_status_binding
+    subject: MW060
     predicate: HasSignal
-    object: inst:btaMW060Cntl:harpIsM
-  - id: inst:QV7.current_setpoint_binding
-    subject: inst:QV7
+    object: btaMW060Cntl:harpIsM
+  - id: QV7.current_setpoint_binding
+    subject: QV7
     predicate: HasSetpointSignal
-    object: inst:bta-qd7-ps:setpointS
-  - id: inst:QV7.current_readback_binding
-    subject: inst:QV7
+    object: bta-qd7-ps:setpointS
+  - id: QV7.current_readback_binding
+    subject: QV7
     predicate: HasReadbackSignal
-    object: inst:bta-qd7-ps:currentM
-  - id: inst:QV7.current_range_binding
-    subject: inst:QV7
+    object: bta-qd7-ps:currentM
+  - id: QV7.current_range_binding
+    subject: QV7
     predicate: HasLimitSignal
-    object: inst:bta-qd7-ps:rangeC
-  - id: inst:QV7.magnet_status_binding
-    subject: inst:QV7
+    object: bta-qd7-ps:rangeC
+  - id: QV7.magnet_status_binding
+    subject: QV7
     predicate: HasSignal
-    object: inst:bta-qd7-ps:stateS
-  - id: inst:QH8.current_setpoint_binding
-    subject: inst:QH8
+    object: bta-qd7-ps:stateS
+  - id: QH8.current_setpoint_binding
+    subject: QH8
     predicate: HasSetpointSignal
-    object: inst:bta-qf8-ps:setpointS
-  - id: inst:QH8.current_readback_binding
-    subject: inst:QH8
+    object: bta-qf8-ps:setpointS
+  - id: QH8.current_readback_binding
+    subject: QH8
     predicate: HasReadbackSignal
-    object: inst:bta-qf8-ps:currentM
-  - id: inst:QH8.current_range_binding
-    subject: inst:QH8
+    object: bta-qf8-ps:currentM
+  - id: QH8.current_range_binding
+    subject: QH8
     predicate: HasLimitSignal
-    object: inst:bta-qf8-ps:rangeC
-  - id: inst:QH8.magnet_status_binding
-    subject: inst:QH8
+    object: bta-qf8-ps:rangeC
+  - id: QH8.magnet_status_binding
+    subject: QH8
     predicate: HasSignal
-    object: inst:bta-qf8-ps:stateS
-  - id: inst:DH4T.current_setpoint_binding
-    subject: inst:DH4T
+    object: bta-qf8-ps:stateS
+  - id: DH4T.current_setpoint_binding
+    subject: DH4T
     predicate: HasSetpointSignal
-    object: inst:bta-th4-ps:setpointS
-  - id: inst:DH4T.current_readback_binding
-    subject: inst:DH4T
+    object: bta-th4-ps:setpointS
+  - id: DH4T.current_readback_binding
+    subject: DH4T
     predicate: HasReadbackSignal
-    object: inst:bta-th4-ps:currentM
-  - id: inst:DH4T.current_range_binding
-    subject: inst:DH4T
+    object: bta-th4-ps:currentM
+  - id: DH4T.current_range_binding
+    subject: DH4T
     predicate: HasLimitSignal
-    object: inst:bta-th4-ps:rangeC
-  - id: inst:DH4T.magnet_status_binding
-    subject: inst:DH4T
+    object: bta-th4-ps:rangeC
+  - id: DH4T.magnet_status_binding
+    subject: DH4T
     predicate: HasSignal
-    object: inst:bta-th4-ps:stateS
-  - id: inst:QV9.current_setpoint_binding
-    subject: inst:QV9
+    object: bta-th4-ps:stateS
+  - id: QV9.current_setpoint_binding
+    subject: QV9
     predicate: HasSetpointSignal
-    object: inst:bta-qd9-ps:setpointS
-  - id: inst:QV9.current_readback_binding
-    subject: inst:QV9
+    object: bta-qd9-ps:setpointS
+  - id: QV9.current_readback_binding
+    subject: QV9
     predicate: HasReadbackSignal
-    object: inst:bta-qd9-ps:currentM
-  - id: inst:QV9.current_range_binding
-    subject: inst:QV9
+    object: bta-qd9-ps:currentM
+  - id: QV9.current_range_binding
+    subject: QV9
     predicate: HasLimitSignal
-    object: inst:bta-qd9-ps:rangeC
-  - id: inst:QV9.magnet_status_binding
-    subject: inst:QV9
+    object: bta-qd9-ps:rangeC
+  - id: QV9.magnet_status_binding
+    subject: QV9
     predicate: HasSignal
-    object: inst:bta-qd9-ps:stateS
-  - id: inst:DV120.current_setpoint_binding
-    subject: inst:DV120
+    object: bta-qd9-ps:stateS
+  - id: DV120.current_setpoint_binding
+    subject: DV120
     predicate: HasSetpointSignal
-    object: inst:bta-tv120-ps:setpointS
-  - id: inst:DV120.current_readback_binding
-    subject: inst:DV120
+    object: bta-tv120-ps:setpointS
+  - id: DV120.current_readback_binding
+    subject: DV120
     predicate: HasReadbackSignal
-    object: inst:bta-tv120-ps:currentM
-  - id: inst:DV120.current_range_binding
-    subject: inst:DV120
+    object: bta-tv120-ps:currentM
+  - id: DV120.current_range_binding
+    subject: DV120
     predicate: HasLimitSignal
-    object: inst:bta-tv120-ps:rangeC
-  - id: inst:DV120.magnet_status_binding
-    subject: inst:DV120
+    object: bta-tv120-ps:rangeC
+  - id: DV120.magnet_status_binding
+    subject: DV120
     predicate: HasSignal
-    object: inst:bta-tv120-ps:stateS
-  - id: inst:QH10.current_setpoint_binding
-    subject: inst:QH10
+    object: bta-tv120-ps:stateS
+  - id: QH10.current_setpoint_binding
+    subject: QH10
     predicate: HasSetpointSignal
-    object: inst:bta-qf10-ps:setpointS
-  - id: inst:QH10.current_readback_binding
-    subject: inst:QH10
+    object: bta-qf10-ps:setpointS
+  - id: QH10.current_readback_binding
+    subject: QH10
     predicate: HasReadbackSignal
-    object: inst:bta-qf10-ps:currentM
-  - id: inst:QH10.current_range_binding
-    subject: inst:QH10
+    object: bta-qf10-ps:currentM
+  - id: QH10.current_range_binding
+    subject: QH10
     predicate: HasLimitSignal
-    object: inst:bta-qf10-ps:rangeC
-  - id: inst:QH10.magnet_status_binding
-    subject: inst:QH10
+    object: bta-qf10-ps:rangeC
+  - id: QH10.magnet_status_binding
+    subject: QH10
     predicate: HasSignal
-    object: inst:bta-qf10-ps:stateS
-  - id: inst:MW125.horizontal_profile_binding
-    subject: inst:MW125
+    object: bta-qf10-ps:stateS
+  - id: MW125.horizontal_profile_binding
+    subject: MW125
     predicate: HasReadbackSignal
-    object: inst:btaMW125Cntl:horInDataM
-  - id: inst:MW125.vertical_profile_binding
-    subject: inst:MW125
+    object: btaMW125Cntl:horInDataM
+  - id: MW125.vertical_profile_binding
+    subject: MW125
     predicate: HasReadbackSignal
-    object: inst:btaMW125Cntl:verInDataM
-  - id: inst:MW125.insertion_status_binding
-    subject: inst:MW125
+    object: btaMW125Cntl:verInDataM
+  - id: MW125.insertion_status_binding
+    subject: MW125
     predicate: HasSignal
-    object: inst:btaMW125Cntl:harpIsM
-  - id: inst:DH127.current_setpoint_binding
-    subject: inst:DH127
+    object: btaMW125Cntl:harpIsM
+  - id: DH127.current_setpoint_binding
+    subject: DH127
     predicate: HasSetpointSignal
-    object: inst:bta-th127-ps:setpointS
-  - id: inst:DH127.current_readback_binding
-    subject: inst:DH127
+    object: bta-th127-ps:setpointS
+  - id: DH127.current_readback_binding
+    subject: DH127
     predicate: HasReadbackSignal
-    object: inst:bta-th127-ps:currentM
-  - id: inst:DH127.current_range_binding
-    subject: inst:DH127
+    object: bta-th127-ps:currentM
+  - id: DH127.current_range_binding
+    subject: DH127
     predicate: HasLimitSignal
-    object: inst:bta-th127-ps:rangeC
-  - id: inst:DH127.magnet_status_binding
-    subject: inst:DH127
+    object: bta-th127-ps:rangeC
+  - id: DH127.magnet_status_binding
+    subject: DH127
     predicate: HasSignal
-    object: inst:bta-th127-ps:stateS
-  - id: inst:QV11.current_setpoint_binding
-    subject: inst:QV11
+    object: bta-th127-ps:stateS
+  - id: QV11.current_setpoint_binding
+    subject: QV11
     predicate: HasSetpointSignal
-    object: inst:bta-qd11-ps:setpointS
-  - id: inst:QV11.current_readback_binding
-    subject: inst:QV11
+    object: bta-qd11-ps:setpointS
+  - id: QV11.current_readback_binding
+    subject: QV11
     predicate: HasReadbackSignal
-    object: inst:bta-qd11-ps:currentM
-  - id: inst:QV11.current_range_binding
-    subject: inst:QV11
+    object: bta-qd11-ps:currentM
+  - id: QV11.current_range_binding
+    subject: QV11
     predicate: HasLimitSignal
-    object: inst:bta-qd11-ps:rangeC
-  - id: inst:QV11.magnet_status_binding
-    subject: inst:QV11
+    object: bta-qd11-ps:rangeC
+  - id: QV11.magnet_status_binding
+    subject: QV11
     predicate: HasSignal
-    object: inst:bta-qd11-ps:stateS
-  - id: inst:QH12.current_setpoint_binding
-    subject: inst:QH12
+    object: bta-qd11-ps:stateS
+  - id: QH12.current_setpoint_binding
+    subject: QH12
     predicate: HasSetpointSignal
-    object: inst:bta-qf12-ps:setpointS
-  - id: inst:QH12.current_readback_binding
-    subject: inst:QH12
+    object: bta-qf12-ps:setpointS
+  - id: QH12.current_readback_binding
+    subject: QH12
     predicate: HasReadbackSignal
-    object: inst:bta-qf12-ps:currentM
-  - id: inst:QH12.current_range_binding
-    subject: inst:QH12
+    object: bta-qf12-ps:currentM
+  - id: QH12.current_range_binding
+    subject: QH12
     predicate: HasLimitSignal
-    object: inst:bta-qf12-ps:rangeC
-  - id: inst:QH12.magnet_status_binding
-    subject: inst:QH12
+    object: bta-qf12-ps:rangeC
+  - id: QH12.magnet_status_binding
+    subject: QH12
     predicate: HasSignal
-    object: inst:bta-qf12-ps:stateS
-  - id: inst:DH158.current_setpoint_binding
-    subject: inst:DH158
+    object: bta-qf12-ps:stateS
+  - id: DH158.current_setpoint_binding
+    subject: DH158
     predicate: HasSetpointSignal
-    object: inst:bta-th158-ps:setpointS
-  - id: inst:DH158.current_readback_binding
-    subject: inst:DH158
+    object: bta-th158-ps:setpointS
+  - id: DH158.current_readback_binding
+    subject: DH158
     predicate: HasReadbackSignal
-    object: inst:bta-th158-ps:currentM
-  - id: inst:DH158.current_range_binding
-    subject: inst:DH158
+    object: bta-th158-ps:currentM
+  - id: DH158.current_range_binding
+    subject: DH158
     predicate: HasLimitSignal
-    object: inst:bta-th158-ps:rangeC
-  - id: inst:DH158.magnet_status_binding
-    subject: inst:DH158
+    object: bta-th158-ps:rangeC
+  - id: DH158.magnet_status_binding
+    subject: DH158
     predicate: HasSignal
-    object: inst:bta-th158-ps:stateS
-  - id: inst:QV13.current_setpoint_binding
-    subject: inst:QV13
+    object: bta-th158-ps:stateS
+  - id: QV13.current_setpoint_binding
+    subject: QV13
     predicate: HasSetpointSignal
-    object: inst:bta-qd13-ps:setpointS
-  - id: inst:QV13.current_readback_binding
-    subject: inst:QV13
+    object: bta-qd13-ps:setpointS
+  - id: QV13.current_readback_binding
+    subject: QV13
     predicate: HasReadbackSignal
-    object: inst:bta-qd13-ps:currentM
-  - id: inst:QV13.current_range_binding
-    subject: inst:QV13
+    object: bta-qd13-ps:currentM
+  - id: QV13.current_range_binding
+    subject: QV13
     predicate: HasLimitSignal
-    object: inst:bta-qd13-ps:rangeC
-  - id: inst:QV13.magnet_status_binding
-    subject: inst:QV13
+    object: bta-qd13-ps:rangeC
+  - id: QV13.magnet_status_binding
+    subject: QV13
     predicate: HasSignal
-    object: inst:bta-qd13-ps:stateS
-  - id: inst:MW166.horizontal_profile_binding
-    subject: inst:MW166
+    object: bta-qd13-ps:stateS
+  - id: MW166.horizontal_profile_binding
+    subject: MW166
     predicate: HasReadbackSignal
-    object: inst:btaMW166Cntl:horInDataM
-  - id: inst:MW166.vertical_profile_binding
-    subject: inst:MW166
+    object: btaMW166Cntl:horInDataM
+  - id: MW166.vertical_profile_binding
+    subject: MW166
     predicate: HasReadbackSignal
-    object: inst:btaMW166Cntl:verInDataM
-  - id: inst:MW166.insertion_status_binding
-    subject: inst:MW166
+    object: btaMW166Cntl:verInDataM
+  - id: MW166.insertion_status_binding
+    subject: MW166
     predicate: HasSignal
-    object: inst:btaMW166Cntl:harpIsM
-  - id: inst:QH14.current_setpoint_binding
-    subject: inst:QH14
+    object: btaMW166Cntl:harpIsM
+  - id: QH14.current_setpoint_binding
+    subject: QH14
     predicate: HasSetpointSignal
-    object: inst:bta-qf14-ps:setpointS
-  - id: inst:QH14.current_readback_binding
-    subject: inst:QH14
+    object: bta-qf14-ps:setpointS
+  - id: QH14.current_readback_binding
+    subject: QH14
     predicate: HasReadbackSignal
-    object: inst:bta-qf14-ps:currentM
-  - id: inst:QH14.current_range_binding
-    subject: inst:QH14
+    object: bta-qf14-ps:currentM
+  - id: QH14.current_range_binding
+    subject: QH14
     predicate: HasLimitSignal
-    object: inst:bta-qf14-ps:rangeC
-  - id: inst:QH14.magnet_status_binding
-    subject: inst:QH14
+    object: bta-qf14-ps:rangeC
+  - id: QH14.magnet_status_binding
+    subject: QH14
     predicate: HasSignal
-    object: inst:bta-qf14-ps:stateS
-  - id: inst:DH5T.current_setpoint_binding
-    subject: inst:DH5T
+    object: bta-qf14-ps:stateS
+  - id: DH5T.current_setpoint_binding
+    subject: DH5T
     predicate: HasSetpointSignal
-    object: inst:bta-th5-ps:setpointS
-  - id: inst:DH5T.current_readback_binding
-    subject: inst:DH5T
+    object: bta-th5-ps:setpointS
+  - id: DH5T.current_readback_binding
+    subject: DH5T
     predicate: HasReadbackSignal
-    object: inst:bta-th5-ps:currentM
-  - id: inst:DH5T.current_range_binding
-    subject: inst:DH5T
+    object: bta-th5-ps:currentM
+  - id: DH5T.current_range_binding
+    subject: DH5T
     predicate: HasLimitSignal
-    object: inst:bta-th5-ps:rangeC
-  - id: inst:DH5T.magnet_status_binding
-    subject: inst:DH5T
+    object: bta-th5-ps:rangeC
+  - id: DH5T.magnet_status_binding
+    subject: DH5T
     predicate: HasSignal
-    object: inst:bta-th5-ps:stateS
-  - id: inst:DV181.current_setpoint_binding
-    subject: inst:DV181
+    object: bta-th5-ps:stateS
+  - id: DV181.current_setpoint_binding
+    subject: DV181
     predicate: HasSetpointSignal
-    object: inst:bta-tv181-ps:setpointS
-  - id: inst:DV181.current_readback_binding
-    subject: inst:DV181
+    object: bta-tv181-ps:setpointS
+  - id: DV181.current_readback_binding
+    subject: DV181
     predicate: HasReadbackSignal
-    object: inst:bta-tv181-ps:currentM
-  - id: inst:DV181.current_range_binding
-    subject: inst:DV181
+    object: bta-tv181-ps:currentM
+  - id: DV181.current_range_binding
+    subject: DV181
     predicate: HasLimitSignal
-    object: inst:bta-tv181-ps:rangeC
-  - id: inst:DV181.magnet_status_binding
-    subject: inst:DV181
+    object: bta-tv181-ps:rangeC
+  - id: DV181.magnet_status_binding
+    subject: DV181
     predicate: HasSignal
-    object: inst:bta-tv181-ps:stateS
-  - id: inst:QV15.current_setpoint_binding
-    subject: inst:QV15
+    object: bta-tv181-ps:stateS
+  - id: QV15.current_setpoint_binding
+    subject: QV15
     predicate: HasSetpointSignal
-    object: inst:bta-qd15-ps:setpointS
-  - id: inst:QV15.current_readback_binding
-    subject: inst:QV15
+    object: bta-qd15-ps:setpointS
+  - id: QV15.current_readback_binding
+    subject: QV15
     predicate: HasReadbackSignal
-    object: inst:bta-qd15-ps:currentM
-  - id: inst:QV15.current_range_binding
-    subject: inst:QV15
+    object: bta-qd15-ps:currentM
+  - id: QV15.current_range_binding
+    subject: QV15
     predicate: HasLimitSignal
-    object: inst:bta-qd15-ps:rangeC
-  - id: inst:QV15.magnet_status_binding
-    subject: inst:QV15
+    object: bta-qd15-ps:rangeC
+  - id: QV15.magnet_status_binding
+    subject: QV15
     predicate: HasSignal
-    object: inst:bta-qd15-ps:stateS
-  - id: inst:MWA15.horizontal_profile_binding
-    subject: inst:MWA15
+    object: bta-qd15-ps:stateS
+  - id: MWA15.horizontal_profile_binding
+    subject: MWA15
     predicate: HasReadbackSignal
-    object: inst:adrA15MWCntl:horInDataM
-  - id: inst:MWA15.vertical_profile_binding
-    subject: inst:MWA15
+    object: adrA15MWCntl:horInDataM
+  - id: MWA15.vertical_profile_binding
+    subject: MWA15
     predicate: HasReadbackSignal
-    object: inst:adrA15MWCntl:verInDataM
-  - id: inst:MWA15.insertion_status_binding
-    subject: inst:MWA15
+    object: adrA15MWCntl:verInDataM
+  - id: MWA15.insertion_status_binding
+    subject: MWA15
     predicate: HasSignal
-    object: inst:adrA15MWCntl:harpIsM
+    object: adrA15MWCntl:harpIsM
   component_relations:
-  - id: inst:BTA_LINE_BEGINNING_B1_PRECEDES_BTASTART
-    subject: inst:BEGINNING_B1
+  - id: BTA_LINE_BEGINNING_B1_PRECEDES_BTASTART
+    subject: BEGINNING_B1
     predicate: Precedes
-    object: inst:BTASTART
+    object: BTASTART
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_BTASTART_PRECEDES_DHF6A
-    subject: inst:BTASTART
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_BTASTART_PRECEDES_DHF6A
+    subject: BTASTART
     predicate: Precedes
-    object: inst:DHF6A
+    object: DHF6A
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DHF6A_PRECEDES_DHF6T
-    subject: inst:DHF6A
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DHF6A_PRECEDES_DHF6T
+    subject: DHF6A
     predicate: Precedes
-    object: inst:DHF6T
+    object: DHF6T
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DHF6T_PRECEDES_DRF6A
-    subject: inst:DHF6T
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DHF6T_PRECEDES_DRF6A
+    subject: DHF6T
     predicate: Precedes
-    object: inst:DRF6A
+    object: DRF6A
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DRF6A_PRECEDES_DHF6B
-    subject: inst:DRF6A
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DRF6A_PRECEDES_DHF6B
+    subject: DRF6A
     predicate: Precedes
-    object: inst:DHF6B
+    object: DHF6B
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DHF6B_PRECEDES_DRF6B
-    subject: inst:DHF6B
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DHF6B_PRECEDES_DRF6B
+    subject: DHF6B
     predicate: Precedes
-    object: inst:DRF6B
+    object: DRF6B
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DRF6B_PRECEDES_PUEH001
-    subject: inst:DRF6B
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DRF6B_PRECEDES_PUEH001
+    subject: DRF6B
     predicate: Precedes
-    object: inst:PUEH001
+    object: PUEH001
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_PUEH001_PRECEDES_DR001
-    subject: inst:PUEH001
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_PUEH001_PRECEDES_DR001
+    subject: PUEH001
     predicate: Precedes
-    object: inst:DR001
+    object: DR001
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DR001_PRECEDES_MW006
-    subject: inst:DR001
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DR001_PRECEDES_MW006
+    subject: DR001
     predicate: Precedes
-    object: inst:MW006
+    object: MW006
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_MW006_PRECEDES_DR006
-    subject: inst:MW006
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_MW006_PRECEDES_DR006
+    subject: MW006
     predicate: Precedes
-    object: inst:DR006
+    object: DR006
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DR006_PRECEDES_DV007
-    subject: inst:DR006
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DR006_PRECEDES_DV007
+    subject: DR006
     predicate: Precedes
-    object: inst:DV007
+    object: DV007
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DV007_PRECEDES_DR007
-    subject: inst:DV007
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DV007_PRECEDES_DR007
+    subject: DV007
     predicate: Precedes
-    object: inst:DR007
+    object: DR007
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DR007_PRECEDES_QV1
-    subject: inst:DR007
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DR007_PRECEDES_QV1
+    subject: DR007
     predicate: Precedes
-    object: inst:QV1
+    object: QV1
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_QV1_PRECEDES_DRQ1
-    subject: inst:QV1
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_QV1_PRECEDES_DRQ1
+    subject: QV1
     predicate: Precedes
-    object: inst:DRQ1
+    object: DRQ1
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DRQ1_PRECEDES_DH1A
-    subject: inst:DRQ1
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DRQ1_PRECEDES_DH1A
+    subject: DRQ1
     predicate: Precedes
-    object: inst:DH1A
+    object: DH1A
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DH1A_PRECEDES_DH1B
-    subject: inst:DH1A
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DH1A_PRECEDES_DH1B
+    subject: DH1A
     predicate: Precedes
-    object: inst:DH1B
+    object: DH1B
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DH1B_PRECEDES_DRD1
-    subject: inst:DH1B
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DH1B_PRECEDES_DRD1
+    subject: DH1B
     predicate: Precedes
-    object: inst:DRD1
+    object: DRD1
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DRD1_PRECEDES_QH2A
-    subject: inst:DRD1
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DRD1_PRECEDES_QH2A
+    subject: DRD1
     predicate: Precedes
-    object: inst:QH2A
+    object: QH2A
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_QH2A_PRECEDES_DRQ2A
-    subject: inst:QH2A
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_QH2A_PRECEDES_DRQ2A
+    subject: QH2A
     predicate: Precedes
-    object: inst:DRQ2A
+    object: DRQ2A
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DRQ2A_PRECEDES_QH2B
-    subject: inst:DRQ2A
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DRQ2A_PRECEDES_QH2B
+    subject: DRQ2A
     predicate: Precedes
-    object: inst:QH2B
+    object: QH2B
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_QH2B_PRECEDES_DRQ2B
-    subject: inst:QH2B
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_QH2B_PRECEDES_DRQ2B
+    subject: QH2B
     predicate: Precedes
-    object: inst:DRQ2B
+    object: DRQ2B
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DRQ2B_PRECEDES_XF019
-    subject: inst:DRQ2B
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DRQ2B_PRECEDES_XF019
+    subject: DRQ2B
     predicate: Precedes
-    object: inst:XF019
+    object: XF019
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_XF019_PRECEDES_DR019
-    subject: inst:XF019
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_XF019_PRECEDES_DR019
+    subject: XF019
     predicate: Precedes
-    object: inst:DR019
+    object: DR019
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DR019_PRECEDES_QV3
-    subject: inst:DR019
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DR019_PRECEDES_QV3
+    subject: DR019
     predicate: Precedes
-    object: inst:QV3
+    object: QV3
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_QV3_PRECEDES_DRQ3
-    subject: inst:QV3
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_QV3_PRECEDES_DRQ3
+    subject: QV3
     predicate: Precedes
-    object: inst:DRQ3
+    object: DRQ3
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DRQ3_PRECEDES_FOIL024
-    subject: inst:DRQ3
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DRQ3_PRECEDES_FOIL024
+    subject: DRQ3
     predicate: Precedes
-    object: inst:FOIL024
+    object: FOIL024
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_FOIL024_PRECEDES_DR024A
-    subject: inst:FOIL024
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_FOIL024_PRECEDES_DR024A
+    subject: FOIL024
     predicate: Precedes
-    object: inst:DR024A
+    object: DR024A
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DR024A_PRECEDES_DV030
-    subject: inst:DR024A
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DR024A_PRECEDES_DV030
+    subject: DR024A
     predicate: Precedes
-    object: inst:DV030
+    object: DV030
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DV030_PRECEDES_DR024B
-    subject: inst:DV030
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DV030_PRECEDES_DR024B
+    subject: DV030
     predicate: Precedes
-    object: inst:DR024B
+    object: DR024B
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DR024B_PRECEDES_QH4
-    subject: inst:DR024B
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DR024B_PRECEDES_QH4
+    subject: DR024B
     predicate: Precedes
-    object: inst:QH4
+    object: QH4
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_QH4_PRECEDES_DRQ4
-    subject: inst:QH4
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_QH4_PRECEDES_DRQ4
+    subject: QH4
     predicate: Precedes
-    object: inst:DRQ4
+    object: DRQ4
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DRQ4_PRECEDES_DH2
-    subject: inst:DRQ4
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DRQ4_PRECEDES_DH2
+    subject: DRQ4
     predicate: Precedes
-    object: inst:DH2
+    object: DH2
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DH2_PRECEDES_DRD2
-    subject: inst:DH2
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DH2_PRECEDES_DRD2
+    subject: DH2
     predicate: Precedes
-    object: inst:DRD2
+    object: DRD2
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DRD2_PRECEDES_QV5
-    subject: inst:DRD2
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DRD2_PRECEDES_QV5
+    subject: DRD2
     predicate: Precedes
-    object: inst:QV5
+    object: QV5
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_QV5_PRECEDES_DRQ5
-    subject: inst:QV5
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_QV5_PRECEDES_DRQ5
+    subject: QV5
     predicate: Precedes
-    object: inst:DRQ5
+    object: DRQ5
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DRQ5_PRECEDES_PUEV046
-    subject: inst:DRQ5
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DRQ5_PRECEDES_PUEV046
+    subject: DRQ5
     predicate: Precedes
-    object: inst:PUEV046
+    object: PUEV046
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_PUEV046_PRECEDES_DR046
-    subject: inst:PUEV046
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_PUEV046_PRECEDES_DR046
+    subject: PUEV046
     predicate: Precedes
-    object: inst:DR046
+    object: DR046
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DR046_PRECEDES_DH3
-    subject: inst:DR046
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DR046_PRECEDES_DH3
+    subject: DR046
     predicate: Precedes
-    object: inst:DH3
+    object: DH3
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DH3_PRECEDES_DRD3
-    subject: inst:DH3
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DH3_PRECEDES_DRD3
+    subject: DH3
     predicate: Precedes
-    object: inst:DRD3
+    object: DRD3
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DRD3_PRECEDES_QH6
-    subject: inst:DRD3
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DRD3_PRECEDES_QH6
+    subject: DRD3
     predicate: Precedes
-    object: inst:QH6
+    object: QH6
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_QH6_PRECEDES_DRQ6
-    subject: inst:QH6
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_QH6_PRECEDES_DRQ6
+    subject: QH6
     predicate: Precedes
-    object: inst:DRQ6
+    object: DRQ6
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DRQ6_PRECEDES_XF059
-    subject: inst:DRQ6
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DRQ6_PRECEDES_XF059
+    subject: DRQ6
     predicate: Precedes
-    object: inst:XF059
+    object: XF059
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_XF059_PRECEDES_DR059
-    subject: inst:XF059
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_XF059_PRECEDES_DR059
+    subject: XF059
     predicate: Precedes
-    object: inst:DR059
+    object: DR059
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DR059_PRECEDES_MW060
-    subject: inst:DR059
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DR059_PRECEDES_MW060
+    subject: DR059
     predicate: Precedes
-    object: inst:MW060
+    object: MW060
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_MW060_PRECEDES_DR060
-    subject: inst:MW060
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_MW060_PRECEDES_DR060
+    subject: MW060
     predicate: Precedes
-    object: inst:DR060
+    object: DR060
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DR060_PRECEDES_QV7
-    subject: inst:DR060
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DR060_PRECEDES_QV7
+    subject: DR060
     predicate: Precedes
-    object: inst:QV7
+    object: QV7
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_QV7_PRECEDES_DRQ7Y
-    subject: inst:QV7
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_QV7_PRECEDES_DRQ7Y
+    subject: QV7
     predicate: Precedes
-    object: inst:DRQ7Y
+    object: DRQ7Y
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DRQ7Y_PRECEDES_MK077
-    subject: inst:DRQ7Y
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DRQ7Y_PRECEDES_MK077
+    subject: DRQ7Y
     predicate: Precedes
-    object: inst:MK077
+    object: MK077
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_MK077_PRECEDES_DRQ7Z
-    subject: inst:MK077
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_MK077_PRECEDES_DRQ7Z
+    subject: MK077
     predicate: Precedes
-    object: inst:DRQ7Z
+    object: DRQ7Z
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DRQ7Z_PRECEDES_QH8
-    subject: inst:DRQ7Z
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DRQ7Z_PRECEDES_QH8
+    subject: DRQ7Z
     predicate: Precedes
-    object: inst:QH8
+    object: QH8
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_QH8_PRECEDES_DRQ8
-    subject: inst:QH8
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_QH8_PRECEDES_DRQ8
+    subject: QH8
     predicate: Precedes
-    object: inst:DRQ8
+    object: DRQ8
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DRQ8_PRECEDES_DH4A
-    subject: inst:DRQ8
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DRQ8_PRECEDES_DH4A
+    subject: DRQ8
     predicate: Precedes
-    object: inst:DH4A
+    object: DH4A
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DH4A_PRECEDES_DH4T
-    subject: inst:DH4A
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DH4A_PRECEDES_DH4T
+    subject: DH4A
     predicate: Precedes
-    object: inst:DH4T
+    object: DH4T
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DH4T_PRECEDES_DH4B
-    subject: inst:DH4T
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DH4T_PRECEDES_DH4B
+    subject: DH4T
     predicate: Precedes
-    object: inst:DH4B
+    object: DH4B
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DH4B_PRECEDES_DRD4
-    subject: inst:DH4B
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DH4B_PRECEDES_DRD4
+    subject: DH4B
     predicate: Precedes
-    object: inst:DRD4
+    object: DRD4
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DRD4_PRECEDES_QV9
-    subject: inst:DRD4
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DRD4_PRECEDES_QV9
+    subject: DRD4
     predicate: Precedes
-    object: inst:QV9
+    object: QV9
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_QV9_PRECEDES_DRQ9A
-    subject: inst:QV9
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_QV9_PRECEDES_DRQ9A
+    subject: QV9
     predicate: Precedes
-    object: inst:DRQ9A
+    object: DRQ9A
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DRQ9A_PRECEDES_DV120
-    subject: inst:DRQ9A
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DRQ9A_PRECEDES_DV120
+    subject: DRQ9A
     predicate: Precedes
-    object: inst:DV120
+    object: DV120
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DV120_PRECEDES_DRQ9B
-    subject: inst:DV120
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DV120_PRECEDES_DRQ9B
+    subject: DV120
     predicate: Precedes
-    object: inst:DRQ9B
+    object: DRQ9B
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DRQ9B_PRECEDES_QH10
-    subject: inst:DRQ9B
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DRQ9B_PRECEDES_QH10
+    subject: DRQ9B
     predicate: Precedes
-    object: inst:QH10
+    object: QH10
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_QH10_PRECEDES_DRQ10
-    subject: inst:QH10
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_QH10_PRECEDES_DRQ10
+    subject: QH10
     predicate: Precedes
-    object: inst:DRQ10
+    object: DRQ10
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DRQ10_PRECEDES_MW125
-    subject: inst:DRQ10
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DRQ10_PRECEDES_MW125
+    subject: DRQ10
     predicate: Precedes
-    object: inst:MW125
+    object: MW125
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_MW125_PRECEDES_DR125
-    subject: inst:MW125
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_MW125_PRECEDES_DR125
+    subject: MW125
     predicate: Precedes
-    object: inst:DR125
+    object: DR125
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DR125_PRECEDES_DH127
-    subject: inst:DR125
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DR125_PRECEDES_DH127
+    subject: DR125
     predicate: Precedes
-    object: inst:DH127
+    object: DH127
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DH127_PRECEDES_DR127
-    subject: inst:DH127
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DH127_PRECEDES_DR127
+    subject: DH127
     predicate: Precedes
-    object: inst:DR127
+    object: DR127
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DR127_PRECEDES_PUEV129
-    subject: inst:DR127
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DR127_PRECEDES_PUEV129
+    subject: DR127
     predicate: Precedes
-    object: inst:PUEV129
+    object: PUEV129
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_PUEV129_PRECEDES_DR129
-    subject: inst:PUEV129
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_PUEV129_PRECEDES_DR129
+    subject: PUEV129
     predicate: Precedes
-    object: inst:DR129
+    object: DR129
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DR129_PRECEDES_QV11
-    subject: inst:DR129
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DR129_PRECEDES_QV11
+    subject: DR129
     predicate: Precedes
-    object: inst:QV11
+    object: QV11
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_QV11_PRECEDES_DRQ11
-    subject: inst:QV11
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_QV11_PRECEDES_DRQ11
+    subject: QV11
     predicate: Precedes
-    object: inst:DRQ11
+    object: DRQ11
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DRQ11_PRECEDES_MK139
-    subject: inst:DRQ11
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DRQ11_PRECEDES_MK139
+    subject: DRQ11
     predicate: Precedes
-    object: inst:MK139
+    object: MK139
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_MK139_PRECEDES_DR139
-    subject: inst:MK139
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_MK139_PRECEDES_DR139
+    subject: MK139
     predicate: Precedes
-    object: inst:DR139
+    object: DR139
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DR139_PRECEDES_DR141
-    subject: inst:DR139
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DR139_PRECEDES_DR141
+    subject: DR139
     predicate: Precedes
-    object: inst:DR141
+    object: DR141
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DR141_PRECEDES_PUEH143
-    subject: inst:DR141
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DR141_PRECEDES_PUEH143
+    subject: DR141
     predicate: Precedes
-    object: inst:PUEH143
+    object: PUEH143
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_PUEH143_PRECEDES_DR143
-    subject: inst:PUEH143
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_PUEH143_PRECEDES_DR143
+    subject: PUEH143
     predicate: Precedes
-    object: inst:DR143
+    object: DR143
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DR143_PRECEDES_QH12
-    subject: inst:DR143
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DR143_PRECEDES_QH12
+    subject: DR143
     predicate: Precedes
-    object: inst:QH12
+    object: QH12
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_QH12_PRECEDES_DRQ12
-    subject: inst:QH12
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_QH12_PRECEDES_DRQ12
+    subject: QH12
     predicate: Precedes
-    object: inst:DRQ12
+    object: DRQ12
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DRQ12_PRECEDES_MK156
-    subject: inst:DRQ12
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DRQ12_PRECEDES_MK156
+    subject: DRQ12
     predicate: Precedes
-    object: inst:MK156
+    object: MK156
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_MK156_PRECEDES_DR156
-    subject: inst:MK156
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_MK156_PRECEDES_DR156
+    subject: MK156
     predicate: Precedes
-    object: inst:DR156
+    object: DR156
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DR156_PRECEDES_DH158
-    subject: inst:DR156
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DR156_PRECEDES_DH158
+    subject: DR156
     predicate: Precedes
-    object: inst:DH158
+    object: DH158
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DH158_PRECEDES_DR158
-    subject: inst:DH158
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DH158_PRECEDES_DR158
+    subject: DH158
     predicate: Precedes
-    object: inst:DR158
+    object: DR158
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DR158_PRECEDES_PUEV160
-    subject: inst:DR158
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DR158_PRECEDES_PUEV160
+    subject: DR158
     predicate: Precedes
-    object: inst:PUEV160
+    object: PUEV160
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_PUEV160_PRECEDES_DR160
-    subject: inst:PUEV160
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_PUEV160_PRECEDES_DR160
+    subject: PUEV160
     predicate: Precedes
-    object: inst:DR160
+    object: DR160
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DR160_PRECEDES_QV13
-    subject: inst:DR160
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DR160_PRECEDES_QV13
+    subject: DR160
     predicate: Precedes
-    object: inst:QV13
+    object: QV13
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_QV13_PRECEDES_DRQ13
-    subject: inst:QV13
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_QV13_PRECEDES_DRQ13
+    subject: QV13
     predicate: Precedes
-    object: inst:DRQ13
+    object: DRQ13
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DRQ13_PRECEDES_MW166
-    subject: inst:DRQ13
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DRQ13_PRECEDES_MW166
+    subject: DRQ13
     predicate: Precedes
-    object: inst:MW166
+    object: MW166
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_MW166_PRECEDES_DR166
-    subject: inst:MW166
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_MW166_PRECEDES_DR166
+    subject: MW166
     predicate: Precedes
-    object: inst:DR166
+    object: DR166
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DR166_PRECEDES_DR168
-    subject: inst:DR166
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DR166_PRECEDES_DR168
+    subject: DR166
     predicate: Precedes
-    object: inst:DR168
+    object: DR168
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DR168_PRECEDES_PUEH170
-    subject: inst:DR168
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DR168_PRECEDES_PUEH170
+    subject: DR168
     predicate: Precedes
-    object: inst:PUEH170
+    object: PUEH170
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_PUEH170_PRECEDES_DR170
-    subject: inst:PUEH170
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_PUEH170_PRECEDES_DR170
+    subject: PUEH170
     predicate: Precedes
-    object: inst:DR170
+    object: DR170
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DR170_PRECEDES_QH14
-    subject: inst:DR170
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DR170_PRECEDES_QH14
+    subject: DR170
     predicate: Precedes
-    object: inst:QH14
+    object: QH14
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_QH14_PRECEDES_DRQ14
-    subject: inst:QH14
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_QH14_PRECEDES_DRQ14
+    subject: QH14
     predicate: Precedes
-    object: inst:DRQ14
+    object: DRQ14
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DRQ14_PRECEDES_DH5A
-    subject: inst:DRQ14
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DRQ14_PRECEDES_DH5A
+    subject: DRQ14
     predicate: Precedes
-    object: inst:DH5A
+    object: DH5A
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DH5A_PRECEDES_DH5T
-    subject: inst:DH5A
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DH5A_PRECEDES_DH5T
+    subject: DH5A
     predicate: Precedes
-    object: inst:DH5T
+    object: DH5T
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DH5T_PRECEDES_DH5B
-    subject: inst:DH5T
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DH5T_PRECEDES_DH5B
+    subject: DH5T
     predicate: Precedes
-    object: inst:DH5B
+    object: DH5B
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DH5B_PRECEDES_DRD5
-    subject: inst:DH5B
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DH5B_PRECEDES_DRD5
+    subject: DH5B
     predicate: Precedes
-    object: inst:DRD5
+    object: DRD5
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DRD5_PRECEDES_DV181
-    subject: inst:DRD5
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DRD5_PRECEDES_DV181
+    subject: DRD5
     predicate: Precedes
-    object: inst:DV181
+    object: DV181
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DV181_PRECEDES_DR181
-    subject: inst:DV181
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DV181_PRECEDES_DR181
+    subject: DV181
     predicate: Precedes
-    object: inst:DR181
+    object: DR181
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DR181_PRECEDES_XF183
-    subject: inst:DR181
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DR181_PRECEDES_XF183
+    subject: DR181
     predicate: Precedes
-    object: inst:XF183
+    object: XF183
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_XF183_PRECEDES_DR183
-    subject: inst:XF183
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_XF183_PRECEDES_DR183
+    subject: XF183
     predicate: Precedes
-    object: inst:DR183
+    object: DR183
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DR183_PRECEDES_QV15
-    subject: inst:DR183
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DR183_PRECEDES_QV15
+    subject: DR183
     predicate: Precedes
-    object: inst:QV15
+    object: QV15
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_QV15_PRECEDES_M1
-    subject: inst:QV15
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_QV15_PRECEDES_M1
+    subject: QV15
     predicate: Precedes
-    object: inst:M1
+    object: M1
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_M1_PRECEDES_L20SPTM1
-    subject: inst:M1
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_M1_PRECEDES_L20SPTM1
+    subject: M1
     predicate: Precedes
-    object: inst:L20SPTM1
+    object: L20SPTM1
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_L20SPTM1_PRECEDES_DHL20T
-    subject: inst:L20SPTM1
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_L20SPTM1_PRECEDES_DHL20T
+    subject: L20SPTM1
     predicate: Precedes
-    object: inst:DHL20T
+    object: DHL20T
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DHL20T_PRECEDES_L20SPTM2
-    subject: inst:DHL20T
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DHL20T_PRECEDES_L20SPTM2
+    subject: DHL20T
     predicate: Precedes
-    object: inst:L20SPTM2
+    object: L20SPTM2
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_L20SPTM2_PRECEDES_MM_A01BF
-    subject: inst:L20SPTM2
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_L20SPTM2_PRECEDES_MM_A01BF
+    subject: L20SPTM2
     predicate: Precedes
-    object: inst:MM_A01BF
+    object: MM_A01BF
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_MM_A01BF_PRECEDES_D2S_001
-    subject: inst:MM_A01BF
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_MM_A01BF_PRECEDES_D2S_001
+    subject: MM_A01BF
     predicate: Precedes
-    object: inst:D2S_001
+    object: D2S_001
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_D2S_001_PRECEDES_MM_A02BF
-    subject: inst:D2S_001
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_D2S_001_PRECEDES_MM_A02BF
+    subject: D2S_001
     predicate: Precedes
-    object: inst:MM_A02BF
+    object: MM_A02BF
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_MM_A02BF_PRECEDES_DPUE_001
-    subject: inst:MM_A02BF
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_MM_A02BF_PRECEDES_DPUE_001
+    subject: MM_A02BF
     predicate: Precedes
-    object: inst:DPUE_001
+    object: DPUE_001
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DPUE_001_PRECEDES_PUE_A02
-    subject: inst:DPUE_001
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DPUE_001_PRECEDES_PUE_A02
+    subject: DPUE_001
     predicate: Precedes
-    object: inst:PUE_A02
+    object: PUE_A02
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_PUE_A02_PRECEDES_DHCA02
-    subject: inst:PUE_A02
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_PUE_A02_PRECEDES_DHCA02
+    subject: PUE_A02
     predicate: Precedes
-    object: inst:DHCA02
+    object: DHCA02
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DHCA02_PRECEDES_DVCA02
-    subject: inst:DHCA02
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DHCA02_PRECEDES_DVCA02
+    subject: DHCA02
     predicate: Precedes
-    object: inst:DVCA02
+    object: DVCA02
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DVCA02_PRECEDES_D2TX_001
-    subject: inst:DVCA02
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DVCA02_PRECEDES_D2TX_001
+    subject: DVCA02
     predicate: Precedes
-    object: inst:D2TX_001
+    object: D2TX_001
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_D2TX_001_PRECEDES_MM_A03CD
-    subject: inst:D2TX_001
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_D2TX_001_PRECEDES_MM_A03CD
+    subject: D2TX_001
     predicate: Precedes
-    object: inst:MM_A03CD
+    object: MM_A03CD
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_MM_A03CD_PRECEDES_DSQ_001
-    subject: inst:MM_A03CD
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_MM_A03CD_PRECEDES_DSQ_001
+    subject: MM_A03CD
     predicate: Precedes
-    object: inst:DSQ_001
+    object: DSQ_001
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DSQ_001_PRECEDES_QHFV
-    subject: inst:DSQ_001
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DSQ_001_PRECEDES_QHFV
+    subject: DSQ_001
     predicate: Precedes
-    object: inst:QHFV
+    object: QHFV
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_QHFV_PRECEDES_QPOL
-    subject: inst:QHFV
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_QHFV_PRECEDES_QPOL
+    subject: QHFV
     predicate: Precedes
-    object: inst:QPOL
+    object: QPOL
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_QPOL_PRECEDES_DSQ_002
-    subject: inst:QPOL
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_QPOL_PRECEDES_DSQ_002
+    subject: QPOL
     predicate: Precedes
-    object: inst:DSQ_002
+    object: DSQ_002
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DSQ_002_PRECEDES_MM_A04CD
-    subject: inst:DSQ_002
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DSQ_002_PRECEDES_MM_A04CD
+    subject: DSQ_002
     predicate: Precedes
-    object: inst:MM_A04CD
+    object: MM_A04CD
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_MM_A04CD_PRECEDES_DPUE_002
-    subject: inst:MM_A04CD
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_MM_A04CD_PRECEDES_DPUE_002
+    subject: MM_A04CD
     predicate: Precedes
-    object: inst:DPUE_002
+    object: DPUE_002
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DPUE_002_PRECEDES_PUE_A04
-    subject: inst:DPUE_002
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DPUE_002_PRECEDES_PUE_A04
+    subject: DPUE_002
     predicate: Precedes
-    object: inst:PUE_A04
+    object: PUE_A04
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_PUE_A04_PRECEDES_D2LX_001
-    subject: inst:PUE_A04
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_PUE_A04_PRECEDES_D2LX_001
+    subject: PUE_A04
     predicate: Precedes
-    object: inst:D2LX_001
+    object: D2LX_001
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_D2LX_001_PRECEDES_MM_A05AF
-    subject: inst:D2LX_001
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_D2LX_001_PRECEDES_MM_A05AF
+    subject: D2LX_001
     predicate: Precedes
-    object: inst:MM_A05AF
+    object: MM_A05AF
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_MM_A05AF_PRECEDES_D2H_A05_001
-    subject: inst:MM_A05AF
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_MM_A05AF_PRECEDES_D2H_A05_001
+    subject: MM_A05AF
     predicate: Precedes
-    object: inst:D2H_A05_001
+    object: D2H_A05_001
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_D2H_A05_001_PRECEDES_KCKRA05
-    subject: inst:D2H_A05_001
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_D2H_A05_001_PRECEDES_KCKRA05
+    subject: D2H_A05_001
     predicate: Precedes
-    object: inst:KCKRA05
+    object: KCKRA05
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_KCKRA05_PRECEDES_D2H_A05_002
-    subject: inst:KCKRA05
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_KCKRA05_PRECEDES_D2H_A05_002
+    subject: KCKRA05
     predicate: Precedes
-    object: inst:D2H_A05_002
+    object: D2H_A05_002
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_D2H_A05_002_PRECEDES_MM_A06AF
-    subject: inst:D2H_A05_002
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_D2H_A05_002_PRECEDES_MM_A06AF
+    subject: D2H_A05_002
     predicate: Precedes
-    object: inst:MM_A06AF
+    object: MM_A06AF
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_MM_A06AF_PRECEDES_D2L
-    subject: inst:MM_A06AF
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_MM_A06AF_PRECEDES_D2L
+    subject: MM_A06AF
     predicate: Precedes
-    object: inst:D2L
+    object: D2L
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_D2L_PRECEDES_MM_A07CD
-    subject: inst:D2L
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_D2L_PRECEDES_MM_A07CD
+    subject: D2L
     predicate: Precedes
-    object: inst:MM_A07CD
+    object: MM_A07CD
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_MM_A07CD_PRECEDES_DSS_001
-    subject: inst:MM_A07CD
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_MM_A07CD_PRECEDES_DSS_001
+    subject: MM_A07CD
     predicate: Precedes
-    object: inst:DSS_001
+    object: DSS_001
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DSS_001_PRECEDES_SXV
-    subject: inst:DSS_001
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DSS_001_PRECEDES_SXV
+    subject: DSS_001
     predicate: Precedes
-    object: inst:SXV
+    object: SXV
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_SXV_PRECEDES_DSS_002
-    subject: inst:SXV
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_SXV_PRECEDES_DSS_002
+    subject: SXV
     predicate: Precedes
-    object: inst:DSS_002
+    object: DSS_002
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DSS_002_PRECEDES_MM_A08CD
-    subject: inst:DSS_002
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DSS_002_PRECEDES_MM_A08CD
+    subject: DSS_002
     predicate: Precedes
-    object: inst:MM_A08CD
+    object: MM_A08CD
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_MM_A08CD_PRECEDES_DPUE_003
-    subject: inst:MM_A08CD
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_MM_A08CD_PRECEDES_DPUE_003
+    subject: MM_A08CD
     predicate: Precedes
-    object: inst:DPUE_003
+    object: DPUE_003
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DPUE_003_PRECEDES_PUE_A08
-    subject: inst:DPUE_003
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DPUE_003_PRECEDES_PUE_A08
+    subject: DPUE_003
     predicate: Precedes
-    object: inst:PUE_A08
+    object: PUE_A08
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_PUE_A08_PRECEDES_DHCA08
-    subject: inst:PUE_A08
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_PUE_A08_PRECEDES_DHCA08
+    subject: PUE_A08
     predicate: Precedes
-    object: inst:DHCA08
+    object: DHCA08
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DHCA08_PRECEDES_DVCA08
-    subject: inst:DHCA08
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DHCA08_PRECEDES_DVCA08
+    subject: DHCA08
     predicate: Precedes
-    object: inst:DVCA08
+    object: DVCA08
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DVCA08_PRECEDES_D2TX_002
-    subject: inst:DVCA08
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DVCA08_PRECEDES_D2TX_002
+    subject: DVCA08
     predicate: Precedes
-    object: inst:D2TX_002
+    object: D2TX_002
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_D2TX_002_PRECEDES_MM_A09BF
-    subject: inst:D2TX_002
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_D2TX_002_PRECEDES_MM_A09BF
+    subject: D2TX_002
     predicate: Precedes
-    object: inst:MM_A09BF
+    object: MM_A09BF
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_MM_A09BF_PRECEDES_D2S_002
-    subject: inst:MM_A09BF
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_MM_A09BF_PRECEDES_D2S_002
+    subject: MM_A09BF
     predicate: Precedes
-    object: inst:D2S_002
+    object: D2S_002
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_D2S_002_PRECEDES_MM_A10BF
-    subject: inst:D2S_002
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_D2S_002_PRECEDES_MM_A10BF
+    subject: D2S_002
     predicate: Precedes
-    object: inst:MM_A10BF
+    object: MM_A10BF
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_MM_A10BF_PRECEDES_D10_001
-    subject: inst:MM_A10BF
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_MM_A10BF_PRECEDES_D10_001
+    subject: MM_A10BF
     predicate: Precedes
-    object: inst:D10_001
+    object: D10_001
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_D10_001_PRECEDES_D10_002
-    subject: inst:D10_001
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_D10_001_PRECEDES_D10_002
+    subject: D10_001
     predicate: Precedes
-    object: inst:D10_002
+    object: D10_002
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_D10_002_PRECEDES_MM_A11BD
-    subject: inst:D10_002
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_D10_002_PRECEDES_MM_A11BD
+    subject: D10_002
     predicate: Precedes
-    object: inst:MM_A11BD
+    object: MM_A11BD
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_MM_A11BD_PRECEDES_D2S_003
-    subject: inst:MM_A11BD
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_MM_A11BD_PRECEDES_D2S_003
+    subject: MM_A11BD
     predicate: Precedes
-    object: inst:D2S_003
+    object: D2S_003
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_D2S_003_PRECEDES_MM_A12BD
-    subject: inst:D2S_003
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_D2S_003_PRECEDES_MM_A12BD
+    subject: D2S_003
     predicate: Precedes
-    object: inst:MM_A12BD
+    object: MM_A12BD
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_MM_A12BD_PRECEDES_DPUE_004
-    subject: inst:MM_A12BD
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_MM_A12BD_PRECEDES_DPUE_004
+    subject: MM_A12BD
     predicate: Precedes
-    object: inst:DPUE_004
+    object: DPUE_004
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DPUE_004_PRECEDES_PUE_A12
-    subject: inst:DPUE_004
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DPUE_004_PRECEDES_PUE_A12
+    subject: DPUE_004
     predicate: Precedes
-    object: inst:PUE_A12
+    object: PUE_A12
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_PUE_A12_PRECEDES_DHCA12
-    subject: inst:PUE_A12
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_PUE_A12_PRECEDES_DHCA12
+    subject: PUE_A12
     predicate: Precedes
-    object: inst:DHCA12
+    object: DHCA12
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DHCA12_PRECEDES_DVCA12
-    subject: inst:DHCA12
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DHCA12_PRECEDES_DVCA12
+    subject: DHCA12
     predicate: Precedes
-    object: inst:DVCA12
+    object: DVCA12
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DVCA12_PRECEDES_D2TX_003
-    subject: inst:DVCA12
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DVCA12_PRECEDES_D2TX_003
+    subject: DVCA12
     predicate: Precedes
-    object: inst:D2TX_003
+    object: D2TX_003
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_D2TX_003_PRECEDES_MM_A13CF
-    subject: inst:D2TX_003
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_D2TX_003_PRECEDES_MM_A13CF
+    subject: D2TX_003
     predicate: Precedes
-    object: inst:MM_A13CF
+    object: MM_A13CF
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_MM_A13CF_PRECEDES_DSS_003
-    subject: inst:MM_A13CF
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_MM_A13CF_PRECEDES_DSS_003
+    subject: MM_A13CF
     predicate: Precedes
-    object: inst:DSS_003
+    object: DSS_003
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DSS_003_PRECEDES_SXH
-    subject: inst:DSS_003
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DSS_003_PRECEDES_SXH
+    subject: DSS_003
     predicate: Precedes
-    object: inst:SXH
+    object: SXH
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_SXH_PRECEDES_DSS_004
-    subject: inst:SXH
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_SXH_PRECEDES_DSS_004
+    subject: SXH
     predicate: Precedes
-    object: inst:DSS_004
+    object: DSS_004
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DSS_004_PRECEDES_MM_A14CF
-    subject: inst:DSS_004
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DSS_004_PRECEDES_MM_A14CF
+    subject: DSS_004
     predicate: Precedes
-    object: inst:MM_A14CF
+    object: MM_A14CF
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_MM_A14CF_PRECEDES_DPUE_005
-    subject: inst:MM_A14CF
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_MM_A14CF_PRECEDES_DPUE_005
+    subject: MM_A14CF
     predicate: Precedes
-    object: inst:DPUE_005
+    object: DPUE_005
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_DPUE_005_PRECEDES_PUE_A14
-    subject: inst:DPUE_005
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_DPUE_005_PRECEDES_PUE_A14
+    subject: DPUE_005
     predicate: Precedes
-    object: inst:PUE_A14
+    object: PUE_A14
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_PUE_A14_PRECEDES_D2LX_002
-    subject: inst:PUE_A14
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_PUE_A14_PRECEDES_D2LX_002
+    subject: PUE_A14
     predicate: Precedes
-    object: inst:D2LX_002
+    object: D2LX_002
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_D2LX_002_PRECEDES_MM_A15AD
-    subject: inst:D2LX_002
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_D2LX_002_PRECEDES_MM_A15AD
+    subject: D2LX_002
     predicate: Precedes
-    object: inst:MM_A15AD
+    object: MM_A15AD
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_MM_A15AD_PRECEDES_D2H
-    subject: inst:MM_A15AD
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_MM_A15AD_PRECEDES_D2H
+    subject: MM_A15AD
     predicate: Precedes
-    object: inst:D2H
+    object: D2H
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_D2H_PRECEDES_MWA15
-    subject: inst:D2H
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_D2H_PRECEDES_MWA15
+    subject: D2H
     predicate: Precedes
-    object: inst:MWA15
+    object: MWA15
     context: beamline_order
-    beamline_context: inst:BTA_LINE
-  - id: inst:BTA_LINE_MWA15_PRECEDES_END_B0
-    subject: inst:MWA15
+    beamline_context: BTA_LINE
+  - id: BTA_LINE_MWA15_PRECEDES_END_B0
+    subject: MWA15
     predicate: Precedes
-    object: inst:END_B0
+    object: END_B0
     context: beamline_order
-    beamline_context: inst:BTA_LINE
+    beamline_context: BTA_LINE

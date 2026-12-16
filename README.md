@@ -57,6 +57,12 @@ uv run pytest
 
 ## PALS-to-NARAD Workflow
 
+Generated instance IDs are bare local identifiers, such as `QV1`,
+`QV1/MagneticMultipoleP`, and `bta-qv1-ps:setpointS`. Relations reference these
+IDs exactly, matching the JLab examples. RDF export adds absolute identifiers
+through `src/resolve_instance_ids.py`. Regenerate older skeletons before running
+the enrichment workflow to replace the former `inst:` convention.
+
 Translator code and facility enrichment rules are kept in `src/translators/`.
 PALS inputs are tracked in `examples/pals_inputs/`, while final NARAD instances
 remain directly under `examples/`.

@@ -105,3 +105,43 @@ def test_fictional_toy_ring_has_no_affiliation():
         (EXAMPLES / "toy_ring_narad_instance.yaml").read_text(encoding="utf-8")
     )
     assert "affiliation" not in document
+
+
+@pytest.mark.parametrize("facility", ["bta", "booster", "toy_ring"])
+def test_generated_instance_uses_bare_ids_and_resolvable_references(facility):
+    import importlib
+    from translators.palsparserpy_to_narad import build_document
+
+    enricher = importlib.import_module(f"translators.enrichers.{facility}")
+    existing = yaml.safe_load((EXAMPLES / f"{facility}_narad_instance.yaml").read_text())
+    skeleton = build_document(EXAMPLES / "pals_inputs" / f"{facility}.pals.yaml")
+    document = enricher.enrich_document(skeleton, existing)
+    identifiers = []
+    references = []
+
+    def collect(node):
+        if isinstance(node, dict):
+            for key, value in node.items():
+                if key == "id":
+                    identifiers.append(value)
+                elif key in {"subject", "object", "beamline_context"}:
+                    references.append(value)
+                collect(value)
+        elif isinstance(node, list):
+            for item in node:
+                collect(item)
+
+    collect(document)
+    assert identifiers
+    assert len(identifiers) == len(set(identifiers))
+    assert all(not value.startswith("inst:") for value in identifiers + references)
+    assert set(references) <= set(identifiers)
+    for field in ("version", "created_date", "updated_date", "change_log"):
+        assert document[field] == existing[field]
+    components = {c["id"] for c in document["facility"]["components"]}
+    for relation in document["facility"]["component_relations"]:
+        assert relation["subject"] in components
+        assert relation["object"] in components
+        assert relation["id"].endswith(
+            f"_{relation['subject']}_PRECEDES_{relation['object']}"
+        )

@@ -148,8 +148,8 @@ def translation_rule(source_kind: str) -> dict[str, Any] | None:
 
 
 def instance_id(name: str) -> str:
-    """Return a stable local instance CURIE."""
-    return f"inst:{name.upper()}"
+    """Return a stable bare local instance identifier."""
+    return name.upper()
 
 
 def normalize_parameter_groups(entity: dict[str, Any], *, replace_ids: bool = False) -> None:
@@ -401,7 +401,7 @@ def build_document(source_path: Path) -> dict[str, Any]:
     beamline_id = instance_id(beamline_name)
     relations = [
         {
-            "id": f"inst:{beamline_name.upper()}_{subject[5:]}_PRECEDES_{obj[5:]}",
+            "id": f"{beamline_name.upper()}_{subject}_PRECEDES_{obj}",
             "subject": subject,
             "predicate": "Precedes",
             "object": obj,

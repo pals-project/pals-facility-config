@@ -39,12 +39,12 @@ def test_merge_preserves_existing_fields_and_group_id():
             "summary": "Test fixture creation.",
         }],
         "facility": {"components": [{
-            "id": "inst:BEGINNING_B1",
+            "id": "BEGINNING_B1",
             "kind": "BeginningEle",
             "functions": ["Mark"],
             "beamline_relation": "Inline",
             "TwissP": {
-                "id": "inst:custom_twiss",
+                "id": "custom_twiss",
                 "beta_a": 5.0,
                 "dbeta_a_dpz": 23.85,
             },
@@ -54,7 +54,7 @@ def test_merge_preserves_existing_fields_and_group_id():
         document, [updater.TwissRow("BEGINNING", 0.0, {"beta_a": 6.0})]
     ) == (0, 1)
     assert document["facility"]["components"][0]["TwissP"] == {
-        "id": "inst:custom_twiss", "beta_a": 6.0, "dbeta_a_dpz": 23.85,
+        "id": "custom_twiss", "beta_a": 6.0, "dbeta_a_dpz": 23.85,
     }
 
 
@@ -101,11 +101,11 @@ def test_partial_overlap_repeated_names_and_missing_values(tmp_path):
             "summary": "Test fixture creation.",
         }],
         "facility": {"components": [
-            {"id": "inst:MARK", "kind": "Marker",
-             "TwissP": {"id": "inst:first", "beta_b": 10.0, "dbeta_a_dpz": 23.0}},
-            {"id": "inst:MARK_002", "kind": "Marker"},
-            {"id": "inst:OTHER", "kind": "Marker",
-             "TwissP": {"id": "inst:other", "beta_a": 11.0}},
+            {"id": "MARK", "kind": "Marker",
+             "TwissP": {"id": "first", "beta_b": 10.0, "dbeta_a_dpz": 23.0}},
+            {"id": "MARK_002", "kind": "Marker"},
+            {"id": "OTHER", "kind": "Marker",
+             "TwissP": {"id": "other", "beta_a": 11.0}},
         ]},
     }
     for component in document["facility"]["components"]:
@@ -113,9 +113,9 @@ def test_partial_overlap_repeated_names_and_missing_values(tmp_path):
     assert updater.add_twiss_data(document, updater.read_twiss_table(table)) == (0, 2)
     first, second, other = document["facility"]["components"]
     assert first["TwissP"] == {
-        "id": "inst:first", "beta_a": 6.0, "beta_b": 10.0, "dbeta_a_dpz": 23.0,
+        "id": "first", "beta_a": 6.0, "beta_b": 10.0, "dbeta_a_dpz": 23.0,
     }
     assert second["TwissP"] == {
-        "id": "inst:MARK_002/TwissP", "beta_a": 7.0, "beta_b": 8.0,
+        "id": "MARK_002/TwissP", "beta_a": 7.0, "beta_b": 8.0,
     }
-    assert other["TwissP"] == {"id": "inst:other", "beta_a": 11.0}
+    assert other["TwissP"] == {"id": "other", "beta_a": 11.0}

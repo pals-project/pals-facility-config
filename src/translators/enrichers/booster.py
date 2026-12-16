@@ -375,7 +375,7 @@ def generate_ado_signals(
                 **ADO_SIGNAL_SPECS[semantic_name.removeprefix("stopband_").removeprefix("main_").removeprefix("backleg_")],
                 **ADO_SIGNAL_SPEC_OVERRIDES.get(component["kind"], {}).get(semantic_name, {}),
             }
-            signal_id = f"inst:{ado_name}"
+            signal_id = ado_name
             signal = {
                 **ADO_SIGNAL_DEFAULTS,
                 "id": signal_id,

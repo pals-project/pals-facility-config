@@ -178,7 +178,7 @@ def generate_epics_signals(
                     base_semantic = semantic_name.removeprefix(f"{plane}_")
                     break
             spec = EPICS_SIGNAL_SPECS[base_semantic]
-            signal_id = f"inst:{epics_name}"
+            signal_id = epics_name
             signal = {
                 **EPICS_SIGNAL_DEFAULTS,
                 "id": signal_id,

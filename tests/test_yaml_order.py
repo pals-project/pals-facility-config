@@ -6,9 +6,9 @@ def test_serialized_components_put_identity_before_parameter_groups() -> None:
         "facility": {
             "components": [
                 {
-                    "ReferenceP": {"id": "inst:BEGIN/ReferenceP"},
-                    "TwissP": {"id": "inst:BEGIN/TwissP"},
-                    "id": "inst:BEGIN",
+                    "ReferenceP": {"id": "BEGIN/ReferenceP"},
+                    "TwissP": {"id": "BEGIN/TwissP"},
+                    "id": "BEGIN",
                     "kind": "BeginningEle",
                     "native_types": ["BeginningEle"],
                     "functions": ["Mark"],

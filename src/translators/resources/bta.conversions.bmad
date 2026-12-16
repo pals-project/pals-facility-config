@@ -1,0 +1,161 @@
+!==============================================================
+! Conversions and transfer functions for BtA transfer line
+! Translated from BtA.madx file
+! 8/23/23  Lucy Lin
+!
+! This file contains the polynomial expansions and other
+! expressions required for converting
+! from current to field quantities as required by mad.
+!
+!==============================================================
+
+
+!==============================================================
+! Element lengths
+!==============================================================
+
+
+! BtA element lengths
+
+LS1 = 1.250    ! Booster-F6 1st Septum Magnet
+LS2 = 1.3269   ! Booster-F6 2nd Septum Magnet
+
+LD2Cor = 0.00385  ! add to length of D2 and D3 to correct for overbend (15 deg instead of 10 deg)
+
+LD1 = 0.5333      ! lengths for D1, D4
+LD2 = 2.4200+LD2Cor      ! lengths for D2, D3
+LD5 = 1.2456      ! length  for D5
+
+
+LC1 = 0.2286     ! length for DV007
+LC2 = 0.2438     ! lengths for all other correctors
+
+LQ1 = 0.5588     ! lengths for Q1-4 & 15
+LQ5 = 0.4985     ! lengths for Q5-14
+
+
+D_PUE =  0.3676       ! pue offset from quad
+
+NQA = 4.363E-02        !Narrow, Q1-Q4, Q15
+NQB = 9.266E-03
+NQC = 6.309E-06
+NQD = -8.609E-09
+NQE = 2.226E-12
+
+BQA = 1.907E-02        !Broad, Q5-Q14
+BQB = 3.868E-03
+BQC = 2.538E-06
+BQD = -2.952E-09
+BQE = 6.995E-13
+
+!========================================================
+! Dipoles
+!========================================================
+
+
+
+
+!========================================================
+! Quadrupoles
+!========================================================
+
+
+! BtA quads
+
+Q1G  = (NQA +  IQ1*(NQB +  IQ1*(NQC +  IQ1*(NQD +  IQ1*NQE))))/LQ1
+Q2AG = (NQA +  IQ2*(NQB +  IQ2*(NQC +  IQ2*(NQD +  IQ2*NQE))))/LQ1
+Q2BG = (NQA +  IQ2*(NQB +  IQ2*(NQC +  IQ2*(NQD +  IQ2*NQE))))/LQ1
+Q3G  = (NQA +  IQ3*(NQB +  IQ3*(NQC +  IQ3*(NQD +  IQ3*NQE))))/LQ1
+Q4G  = (NQA +  IQ4*(NQB +  IQ4*(NQC +  IQ4*(NQD +  IQ4*NQE))))/LQ1
+Q5G  = (BQA +  IQ5*(BQB +  IQ5*(BQC +  IQ5*(BQD +  IQ5*BQE))))/LQ5
+Q6G  = (BQA +  IQ6*(BQB +  IQ6*(BQC +  IQ6*(BQD +  IQ6*BQE))))/LQ5
+Q7G  = (BQA +  IQ7*(BQB +  IQ7*(BQC +  IQ7*(BQD +  IQ7*BQE))))/LQ5
+Q8G  = (BQA +  IQ8*(BQB +  IQ8*(BQC +  IQ8*(BQD +  IQ8*BQE))))/LQ5
+Q9G  = (BQA +  IQ9*(BQB +  IQ9*(BQC +  IQ9*(BQD +  IQ9*BQE))))/LQ5
+Q10G = (BQA + IQ10*(BQB + IQ10*(BQC + IQ10*(BQD + IQ10*BQE))))/LQ5
+Q11G = (BQA + IQ11*(BQB + IQ11*(BQC + IQ11*(BQD + IQ11*BQE))))/LQ5
+Q12G = (BQA + IQ12*(BQB + IQ12*(BQC + IQ12*(BQD + IQ12*BQE))))/LQ5
+Q13G = (BQA + IQ13*(BQB + IQ13*(BQC + IQ13*(BQD + IQ13*BQE))))/LQ5
+Q14G = (BQA + IQ14*(BQB + IQ14*(BQC + IQ14*(BQD + IQ14*BQE))))/LQ5
+Q15G = (NQA + IQ15*(NQB + IQ15*(NQC + IQ15*(NQD + IQ15*NQE))))/LQ1
+
+F0 = 1.0
+F1 = 1.0
+F2 = 1.0
+
+Q1K1  = -F0*F1*Q1G/BRHO_U
+Q2K1  = F0*F1*Q2AG/BRHO_U
+Q2BK1 = F0*F1*Q2BG/BRHO_U
+Q3K1  = -F0*F1*Q3G/BRHO_U
+
+Q4K1  = F0*F2*Q4G/BRHO_D
+Q5K1  = -F0*F2*Q5G/BRHO_D
+Q6K1  = F0*F2*Q6G/BRHO_D
+Q7K1  = -F0*F2*Q7G/BRHO_D
+Q8K1  = F0*F2*Q8G/BRHO_D
+Q9K1  = -F0*F2*Q9G/BRHO_D
+Q10K1 = F0*F2*Q10G/BRHO_D
+Q11K1 = -F0*F2*Q11G/BRHO_D
+Q12K1 = F0*F2*Q12G/BRHO_D
+Q13K1 = -F0*F2*Q13G/BRHO_D
+Q14K1 = F0*F2*Q14G/BRHO_D
+Q15K1 = -F0*F2*Q15G/BRHO_D
+
+
+!==============================
+! BtA Orbit Steerer Corrections
+! =============================
+
+! Polynomial transfer funcions from current to Bdl (Tesla-meters)
+
+
+
+
+
+! DV007
+!------------------------------
+
+A007 =  1.586e-4*0
+B007 =  6.589e-4
+C007 = -9.611e-8
+
+B_DV007  =    A007  &
+           + B007 * I_DV007 &
+           + C007 * I_DV007 * I_DV007
+
+! DH127, DV141, DH158, DV168, DV181
+!------------------------------
+Acor =  1.000e-4*0
+Bcor =  7.944e-4
+Ccor = -2.479e-6
+
+
+B_DV030 = Acor                      + &
+          Bcor * I_DV030            + &
+          Ccor * I_DV030 * I_DV030
+
+B_DV120 = Acor                      + &
+          Bcor * I_DV120            + &
+          Ccor * I_DV120 * I_DV120
+
+
+
+B_DH127 = Acor                      + &
+          Bcor * I_DH127            + &
+          Ccor * I_DH127 * I_DH127
+
+B_DH158 = Acor                      + &
+          Bcor * I_DH158            + &
+          Ccor * I_DH158 * I_DH158
+
+
+B_DV181 = Acor                      + &
+          Bcor * I_DV181            + &
+          Ccor * I_DV181 * I_DV181
+
+
+
+
+
+
+

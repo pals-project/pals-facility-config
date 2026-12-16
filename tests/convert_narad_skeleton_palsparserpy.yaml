@@ -5,7 +5,7 @@ notes:
 - Generated from a PALSParserPy-expanded lattice without control system enrichment.
 facility:
   components:
-  - id: inst:BEG
+  - id: BEG
     kind: BeginningEle
     native_types:
     - BeginningEle
@@ -13,17 +13,17 @@ facility:
     - Mark
     beamline_relation: Inline
     ReferenceP:
-      id: inst:BEG/ReferenceP
+      id: BEG/ReferenceP
       species_ref: electron
       pc_ref: 3000000.0
-  - id: inst:MARKER1
+  - id: MARKER1
     kind: Marker
     native_types:
     - Marker
     functions:
     - Mark
     beamline_relation: Inline
-  - id: inst:DRIFT1
+  - id: DRIFT1
     kind: Drift
     native_types:
     - Drift
@@ -31,9 +31,9 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DRIFT1/LongitudinalPlacementP
+      id: DRIFT1/LongitudinalPlacementP
       length: 100.0
-  - id: inst:S1
+  - id: S1
     kind: Bend
     native_types:
     - Bend
@@ -41,7 +41,7 @@ facility:
     - Steering
     beamline_relation: Inline
     BendP:
-      id: inst:S1/BendP
+      id: S1/BendP
       Bn0_ref: 1.2
       e1: 9.1
       e2: -10.2
@@ -57,7 +57,7 @@ facility:
       radius_ref: 4.2
       tilt_ref: 2.0
     BodyShiftP:
-      id: inst:S1/BodyShiftP
+      id: S1/BodyShiftP
       x_offset: 9.1
       y_offset: 9.2
       z_offset: 9.3
@@ -65,9 +65,9 @@ facility:
       y_rot: -2.0
       z_rot: -3.0
     LongitudinalPlacementP:
-      id: inst:S1/LongitudinalPlacementP
+      id: S1/LongitudinalPlacementP
       length: 10.0
-  - id: inst:QUAD1
+  - id: QUAD1
     kind: Quadrupole
     native_types:
     - Quadrupole
@@ -75,16 +75,16 @@ facility:
     - Focusing
     beamline_relation: Inline
     MagneticMultipoleP:
-      id: inst:QUAD1/MagneticMultipoleP
+      id: QUAD1/MagneticMultipoleP
       mag_components:
       - order: 1
         tilt: 1.0
         Kn: 32.0
         Ks: 10.0
     LongitudinalPlacementP:
-      id: inst:QUAD1/LongitudinalPlacementP
+      id: QUAD1/LongitudinalPlacementP
       length: 0.01
-  - id: inst:SOL1
+  - id: SOL1
     kind: Solenoid
     native_types:
     - Solenoid
@@ -92,12 +92,12 @@ facility:
     - Focusing
     beamline_relation: Inline
     SolenoidP:
-      id: inst:SOL1/SolenoidP
+      id: SOL1/SolenoidP
       Ksol: 10.0
     LongitudinalPlacementP:
-      id: inst:SOL1/LongitudinalPlacementP
+      id: SOL1/LongitudinalPlacementP
       length: 0.0
-  - id: inst:MULTIPOLE1
+  - id: MULTIPOLE1
     kind: Multipole
     native_types:
     - Multipole
@@ -105,7 +105,7 @@ facility:
     - Focusing
     beamline_relation: Inline
     MagneticMultipoleP:
-      id: inst:MULTIPOLE1/MagneticMultipoleP
+      id: MULTIPOLE1/MagneticMultipoleP
       mag_components:
       - order: 1
         tilt: 1.0
@@ -124,9 +124,9 @@ facility:
         KnL: 11.0
         KsL: 12.0
     LongitudinalPlacementP:
-      id: inst:MULTIPOLE1/LongitudinalPlacementP
+      id: MULTIPOLE1/LongitudinalPlacementP
       length: 37.6
-  - id: inst:RFCAV1
+  - id: RFCAV1
     kind: RFCavity
     native_types:
     - RFCavity
@@ -134,7 +134,7 @@ facility:
     - BeamAcceleration
     beamline_relation: Inline
     RFP:
-      id: inst:RFCAV1/RFP
+      id: RFCAV1/RFP
       frequency: 100000.0
       voltage: 100.0
       gradient: 0.2
@@ -144,9 +144,9 @@ facility:
       num_cells: 1
       zero_phase: ACCELERATING
     LongitudinalPlacementP:
-      id: inst:RFCAV1/LongitudinalPlacementP
+      id: RFCAV1/LongitudinalPlacementP
       length: 1.3
-  - id: inst:RFCAV2
+  - id: RFCAV2
     kind: RFCavity
     native_types:
     - RFCavity
@@ -154,7 +154,7 @@ facility:
     - BeamAcceleration
     beamline_relation: Inline
     RFP:
-      id: inst:RFCAV2/RFP
+      id: RFCAV2/RFP
       harmon: 2000
       voltage: 100.0
       gradient: 0.2
@@ -164,9 +164,9 @@ facility:
       num_cells: 1
       zero_phase: BELOW_TRANSITION
     LongitudinalPlacementP:
-      id: inst:RFCAV2/LongitudinalPlacementP
+      id: RFCAV2/LongitudinalPlacementP
       length: 1.3
-  - id: inst:RFCAV3
+  - id: RFCAV3
     kind: RFCavity
     native_types:
     - RFCavity
@@ -174,7 +174,7 @@ facility:
     - BeamAcceleration
     beamline_relation: Inline
     RFP:
-      id: inst:RFCAV3/RFP
+      id: RFCAV3/RFP
       voltage: 100.0
       gradient: 0.2
       phase: 3.1
@@ -183,10 +183,10 @@ facility:
       num_cells: 1
       zero_phase: ABOVE_TRANSITION
     LongitudinalPlacementP:
-      id: inst:RFCAV3/LongitudinalPlacementP
+      id: RFCAV3/LongitudinalPlacementP
       length: 1.3
   beamlines:
-  - id: inst:RING
+  - id: RING
     kind: BeamLine
     functions:
     - BeamLineSection
@@ -197,33 +197,33 @@ facility:
   signals: []
   signal_bindings: []
   component_relations:
-  - id: inst:RING_BEG_PRECEDES_MARKER1
-    subject: inst:BEG
+  - id: RING_BEG_PRECEDES_MARKER1
+    subject: BEG
     predicate: pals:precedes
-    object: inst:MARKER1
+    object: MARKER1
     context: beamline_order
-    beamline_context: inst:RING
-  - id: inst:RING_S1_PRECEDES_QUAD1
-    subject: inst:S1
+    beamline_context: RING
+  - id: RING_S1_PRECEDES_QUAD1
+    subject: S1
     predicate: pals:precedes
-    object: inst:QUAD1
+    object: QUAD1
     context: beamline_order
-    beamline_context: inst:RING
-  - id: inst:RING_SOL1_PRECEDES_MULTIPOLE1
-    subject: inst:SOL1
+    beamline_context: RING
+  - id: RING_SOL1_PRECEDES_MULTIPOLE1
+    subject: SOL1
     predicate: pals:precedes
-    object: inst:MULTIPOLE1
+    object: MULTIPOLE1
     context: beamline_order
-    beamline_context: inst:RING
-  - id: inst:RING_RFCAV1_PRECEDES_RFCAV2
-    subject: inst:RFCAV1
+    beamline_context: RING
+  - id: RING_RFCAV1_PRECEDES_RFCAV2
+    subject: RFCAV1
     predicate: pals:precedes
-    object: inst:RFCAV2
+    object: RFCAV2
     context: beamline_order
-    beamline_context: inst:RING
-  - id: inst:RING_RFCAV2_PRECEDES_RFCAV3
-    subject: inst:RFCAV2
+    beamline_context: RING
+  - id: RING_RFCAV2_PRECEDES_RFCAV3
+    subject: RFCAV2
     predicate: pals:precedes
-    object: inst:RFCAV3
+    object: RFCAV3
     context: beamline_order
-    beamline_context: inst:RING
+    beamline_context: RING

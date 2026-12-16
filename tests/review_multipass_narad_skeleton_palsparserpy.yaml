@@ -5,7 +5,7 @@ notes:
 - Generated from a PALSParserPy-expanded lattice without control system enrichment.
 facility:
   components:
-  - id: inst:BEGIN
+  - id: BEGIN
     kind: BeginningEle
     native_types:
     - BeginningEle
@@ -13,10 +13,10 @@ facility:
     - Mark
     beamline_relation: Inline
     ReferenceP:
-      id: inst:BEGIN/ReferenceP
+      id: BEGIN/ReferenceP
       species_ref: electron
       E_tot_ref: 1000000000.0
-  - id: inst:DRIFT_BEFORE
+  - id: DRIFT_BEFORE
     kind: Drift
     native_types:
     - Drift
@@ -24,9 +24,9 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DRIFT_BEFORE/LongitudinalPlacementP
+      id: DRIFT_BEFORE/LongitudinalPlacementP
       length: 1.0
-  - id: inst:SOLENOID
+  - id: SOLENOID
     kind: Solenoid
     native_types:
     - Solenoid
@@ -34,12 +34,12 @@ facility:
     - Focusing
     beamline_relation: Inline
     SolenoidP:
-      id: inst:SOLENOID/SolenoidP
+      id: SOLENOID/SolenoidP
       Bsol: 0.5
     LongitudinalPlacementP:
-      id: inst:SOLENOID/LongitudinalPlacementP
+      id: SOLENOID/LongitudinalPlacementP
       length: 0.5
-  - id: inst:DRIFT_AFTER
+  - id: DRIFT_AFTER
     kind: Drift
     native_types:
     - Drift
@@ -47,10 +47,10 @@ facility:
     - DriftSpace
     beamline_relation: Inline
     LongitudinalPlacementP:
-      id: inst:DRIFT_AFTER/LongitudinalPlacementP
+      id: DRIFT_AFTER/LongitudinalPlacementP
       length: 1.0
   beamlines:
-  - id: inst:RECIRCULATOR
+  - id: RECIRCULATOR
     kind: BeamLine
     functions:
     - BeamLineSection
@@ -61,15 +61,15 @@ facility:
   signals: []
   signal_bindings: []
   component_relations:
-  - id: inst:RECIRCULATOR_BEGIN_PRECEDES_DRIFT_BEFORE
-    subject: inst:BEGIN
+  - id: RECIRCULATOR_BEGIN_PRECEDES_DRIFT_BEFORE
+    subject: BEGIN
     predicate: pals:precedes
-    object: inst:DRIFT_BEFORE
+    object: DRIFT_BEFORE
     context: beamline_order
-    beamline_context: inst:RECIRCULATOR
-  - id: inst:RECIRCULATOR_DRIFT_BEFORE_PRECEDES_SOLENOID
-    subject: inst:DRIFT_BEFORE
+    beamline_context: RECIRCULATOR
+  - id: RECIRCULATOR_DRIFT_BEFORE_PRECEDES_SOLENOID
+    subject: DRIFT_BEFORE
     predicate: pals:precedes
-    object: inst:SOLENOID
+    object: SOLENOID
     context: beamline_order
-    beamline_context: inst:RECIRCULATOR
+    beamline_context: RECIRCULATOR

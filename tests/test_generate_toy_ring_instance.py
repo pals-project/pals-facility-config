@@ -18,14 +18,14 @@ spec.loader.exec_module(generator)
 
 def test_requested_pvs_and_semantics():
     components = [
-        {"id": "inst:ES12_T1", "kind": "Kicker"},
-        {"id": "inst:ES12_BPM0", "kind": "DiagnosticDevice"},
+        {"id": "ES12_T1", "kind": "Kicker"},
+        {"id": "ES12_BPM0", "kind": "DiagnosticDevice"},
     ]
     generator.apply_toy_ring_kind_rules(components)
     assert components[1]["kind"] == "BeamPositionMonitor"
     assert components[1]["functions"] == ["BeamPositionMeasurement"]
     signals, bindings = generator.generate_epics_signals(components)
-    signals = {s["id"].removeprefix("inst:"): s for s in signals}
+    signals = {s["id"]: s for s in signals}
     assert set(signals) == {
         "es12-t1:PS:H:Status", "es12-t1:PS:H:Current-SP", "es12-t1:PS:H:Current-RB",
         "es12-t1:PS:V:Status", "es12-t1:PS:V:Current-SP", "es12-t1:PS:V:Current-RB",
@@ -49,22 +49,22 @@ def test_requested_pvs_and_semantics():
             assert signal["quantity_kind"] == "ElectricCurrent"
             binding = next(b for b in bindings if b["object"] == signal["id"])
             assert binding["predicate"] == "HasLimitSignal"
-            assert binding["subject"] == "inst:ES12_T1"
+            assert binding["subject"] == "ES12_T1"
             limit = "min" if name.endswith(".DRVL") else "max"
             assert signal["alias"] == [
                 f"{'horizontal' if ':H:' in name else 'vertical'}_current_{limit}"
             ]
     assert len(bindings) == 12
     assert {b["subject"] for b in bindings} == {c["id"] for c in components}
-    assert {b["object"] for b in bindings} == {f"inst:{name}" for name in signals}
+    assert {b["object"] for b in bindings} == set(signals)
 
 
 def test_occurrences_share_pvs_and_unrelated_elements_are_ignored():
     components = [
-        {"id": f"inst:es12_t1_{i:03}", "kind": "Kicker"} for i in (1, 2)
+        {"id": f"es12_t1_{i:03}", "kind": "Kicker"} for i in (1, 2)
     ] + [
-        {"id": "inst:ES12_T1_EXTRA", "kind": "Kicker"},
-        {"id": "inst:ES12_Q0", "kind": "Quadrupole"},
+        {"id": "ES12_T1_EXTRA", "kind": "Kicker"},
+        {"id": "ES12_Q0", "kind": "Quadrupole"},
     ]
     signals, bindings = generator.generate_epics_signals(components)
     assert len(signals) == 10
