@@ -1,6 +1,6 @@
-# NARAD-DataServices
+# PALS Facility Configuration
 
-This repository contains the code for the NARAD Data Services, which provide access to schemas and ontologies for the NARAD project. 
+This repository contains the code for the PALS Facility Configuration, which provides access to schemas and ontologies for the NARAD project.
 The services are built using LinkML and are designed to facilitate the integration and use of accelerator operations data across various applications.
 
 ## Prerequisites
@@ -162,7 +162,7 @@ the original PALS source.
 
 ## Repository Structure
 
-* [docs/](docs/) — generated and maintained documentation resources.
+* [docs/](docs/) — maintained documentation and schema reference pages generated in CI.
 * [examples/](examples/) — final NARAD instances that validate against the
   current schema.
   * [pals_inputs/](examples/pals_inputs/) — PALS source lattices used by the
@@ -173,7 +173,7 @@ the original PALS source.
 * [tests/](tests/) — translator, enrichment, and schema regression tests and
   their small test fixtures.
 
-The `project/`, `src/narad/datamodel/`, and `docs/schema/` directories are
+The `project/`, `src/narad/datamodel/`, `docs/elements/`, and `docs/schema/` directories are
 generated locally and ignored by Git. Translation skeletons and other
 intermediates are written under `.local/translation/`, which is also ignored.
 
@@ -188,12 +188,17 @@ intermediates are written under `.local/translation/`, which is also ignored.
     recipe in `justfile`:
     * `--truncate-descriptions False`
     * `--diagram-type er_diagram`
-    * `--example-directory doc_examples/`, where example files are located
     * `--subfolder-type-separation`, which generates documentation in
       subfolders for compatibility with mkdocs
     * `--template-directory docs/templates-linkml`
   * To pass extra flags, set `LINKML_GENERATORS_DOC_ARGS` in
     `config.public.mk`.
+  * Generated reference pages are not committed. CI rebuilds them for pull requests
+    into `main` and publishes the site at
+    https://pals-project.github.io/pals-facility-config/ after merges to `main`.
+    Run `just testdoc` to preview locally.
+  * Templates in `docs/templates-linkml/` override LinkML defaults, including
+    a fix for slots with units. `just gen-doc` sets `PYTHONHASHSEED=0` for stable output.
 
 * `just gen-python`
   * Generates Python classes in `src/narad/datamodel/` from the LinkML schema.

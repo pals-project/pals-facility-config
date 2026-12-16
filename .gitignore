@@ -12,7 +12,6 @@ build/
 # Generated from the LinkML schema; regenerate with the gen-* just recipes
 /project/
 /src/narad/datamodel/
-/docs/schema/
 
 # Intermediate RDF files
 *.resolved.yaml
@@ -48,3 +47,20 @@ htmlcov/
 # Ignore macOS Finder metadata
 .DS_Store
 **/.DS_Store
+
+# Generated schema documentation.
+# These pages are produced by `just gen-doc` and rebuilt by CI on Linux; they are not
+# tracked. See linkml/linkml#632: on case-insensitive filesystems (macOS) a locally
+# generated tree can differ from the Linux one, so checking it in produces spurious diffs.
+/docs/elements/
+
+# The merged (imports-resolved) schema, written by `just gen-doc` via gen-yaml.
+# Not tracked: gen-yaml stamps a `generation_date` into it, so the file differs on
+# every single run. Committing it guarantees a dirty working tree for anyone who
+# regenerates the docs, and makes any "is it up to date?" CI check fail every time.
+# CI regenerates it and publishes it with the site, so the download link still works.
+/docs/schema/
+
+# Built documentation site
+/site/
+/public/
