@@ -11,13 +11,13 @@ authors = [
 license = "MIT"
 license-files = ["LICENSE"]
 readme = "README.md"
-requires-python = ">=3.9,<4.0"
+requires-python = ">=3.10,<4.0"
 dynamic = ["version"]
 
 dependencies = [
   "jsonasobj2>=1.0.4",
   "linkml-runtime>=1.9.4",
-  "palsparserpy",
+  "palsparserpy>=0.0.2",
   "pydantic>=2.0",
   "PyYAML>=6.0",
   "rdflib>=6.0",
@@ -81,6 +81,3 @@ extend-exclude = [
   "project/*",
   "src/narad/datamodel/*",
 ]
-
-[tool.uv.sources]
-palsparserpy = { path = "../../PALS/PALSParserPy", editable = true }

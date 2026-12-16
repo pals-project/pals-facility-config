@@ -4,8 +4,8 @@
 Usage: python palsparserpy_to_narad.py -input INPUT_PALS_YAML [-output OUTPUT_YAML]
 Run ``python palsparserpy_to_narad.py -help`` for option details.
 
-PALSParserPy and its compiled PALSParserCpp library must be available in the
-active Python environment.  PALSParserPy owns PALS parsing, inheritance, nested
+Install PALSParserPy with ``uv sync``; published wheels bundle its native parser.
+PALSParserPy owns PALS parsing, inheritance, nested
 beamline expansion, and signed repeats; this module owns the NARAD mapping.
 Unsupported expanded element kinds are listed in a warning and omitted without
 creating a precedence relation across the resulting gap; users must decide how

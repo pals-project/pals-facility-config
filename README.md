@@ -22,50 +22,31 @@ build and generation commands:
 uv tool install rust-just
 ```
 
-The project also requires Git, CMake, and a C++ compiler to build its PALS
-parser dependency.
+The project requires Python 3.10 or later. `uv` can provision a compatible
+Python version when needed.
 
 ## Environment Setup
 
-The project declares
-[PALSParserPy](https://github.com/pals-project/PALSParserPy) as an editable local
-dependency. `uv sync` installs it automatically alongside the other dependencies
-and retains it on subsequent syncs. The wrapper uses the shared library built by
-[PALSParserCpp](https://github.com/pals-project/PALSParserCpp).
-
-The configured checkout layout is:
-
-```text
-Documents/
-├── NARAD/
-│   └── NARAD-DataServices/
-└── PALS/
-    ├── PALSParserCpp/
-    └── PALSParserPy/
-```
-
-For a fresh setup, run these commands from the NARAD-DataServices repository root
-(skip cloning and building if the parser checkouts and C++ build already exist):
+Run from the NARAD-DataServices repository root:
 
 ```console
-mkdir -p ../../PALS
-git clone https://github.com/pals-project/PALSParserCpp.git ../../PALS/PALSParserCpp
-git clone https://github.com/pals-project/PALSParserPy.git ../../PALS/PALSParserPy
-cmake -S ../../PALS/PALSParserCpp -B ../../PALS/PALSParserCpp/build
-cmake --build ../../PALS/PALSParserCpp/build
 uv sync
 ```
 
-The local source is configured in `[tool.uv.sources]` in `pyproject.toml`. If your
-Python wrapper checkout is elsewhere, update it with
-`uv add --editable /path/to/PALSParserPy`. This also updates `uv.lock`.
+The project installs [PALSParserPy](https://github.com/pals-project/PALSParserPy)
+from PyPI (version 0.0.2 or later). Published wheels bundle the native parser
+and its dependencies, so supported platforms need no separate PALSParserCpp
+checkout, CMake, or C++ build. `uv.lock` records the resolved package version.
 
-If PALSParserCpp is stored elsewhere, set `PALS_PARSER_CPP_DIR` to its checkout
-or `PALS_PARSER_CPP_LIB` to the compiled shared library before using
-PALSParserPy. `uv sync` installs the Python wrapper; the C++ library is built
-separately. See the upstream
-[PALSParserPy installation guide](https://pals-project.github.io/PALSParserPy/guide/installation.html)
-for details.
+Upstream wheels support Python 3.10+ on Linux x86-64 (glibc 2.28+), macOS
+Intel/Apple silicon (11+), and Windows x86-64. Other platforms may build from
+the source distribution, which requires CMake and a C++17 compiler (GCC 9+).
+See the [upstream installation instructions](https://github.com/pals-project/PALSParserPy#installation).
+
+If upgrading from the previous local checkout setup, run `uv sync` to replace
+the editable installation with the locked PyPI package. Remove any old
+`PALS_PARSER_CPP_DIR` or `PALS_PARSER_CPP_LIB` exports from your shell setup to
+use the bundled native library instead of an external override.
 
 Verify the complete environment with:
 

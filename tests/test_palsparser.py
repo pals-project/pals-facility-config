@@ -11,6 +11,7 @@ from translators.palsparserpy_to_narad import (
     component_functions,
     component_model,
     magnetic_multipoles,
+    mapped_elements,
     translatable_component_models,
 )
 
@@ -122,7 +123,7 @@ def test_bta_twiss_update_matches_current_lattice(tmp_path: Path) -> None:
     assert "beta_a" in dh1b["TwissP"]
 
 
-def test_translator_derives_multipass_and_reports_unsupported_elements(
+def test_translator_derives_multipass_after_placeholder_expansion(
     tmp_path: Path,
 ) -> None:
     output = tmp_path / "review_multipass_narad.yaml"
@@ -153,9 +154,10 @@ def test_translator_derives_multipass_and_reports_unsupported_elements(
         if component["kind"] == "Solenoid"
     )
     assert solenoid["SolenoidP"]["Bsol"] == 0.5
-    assert "unresolved_placeholder (Placeholder)" in result.stderr
+    # Upstream removes Placeholder elements during lattice expansion.
+    assert all(c["id"] != "inst:UNRESOLVED_PLACEHOLDER" for c in facility["components"])
     assert "multipass identity and relationships are not yet defined" in result.stderr
-    assert len(facility["component_relations"]) == 2
+    assert len(facility["component_relations"]) == 3
 
 
 def test_translator_reports_unresolved_line_reference(tmp_path: Path) -> None:
@@ -279,3 +281,17 @@ def test_inherited_and_overridden_default_functions() -> None:
     assert component_functions(narad_model.BeamLineSection) == ["BeamLineSection"]
     assert component_model("RFCavity") is narad_model.RFCavity
     assert component_model("NotANaradComponent") is None
+
+
+def test_mapping_reports_unsupported_elements_and_retains_gaps() -> None:
+    branch = {"line": [
+        {"before": {"kind": "Drift", "length": 1.0}},
+        {"unsupported": {"kind": "UnsupportedKind"}},
+        {"after": {"kind": "Drift", "length": 1.0}},
+    ]}
+    with pytest.warns(UserWarning, match=r"unsupported \(UnsupportedKind\)"):
+        mapped = mapped_elements(branch)
+    assert [name for name, _ in mapped] == ["before", "unsupported", "after"]
+    assert mapped[0][1] is not None
+    assert mapped[1][1] is None
+    assert mapped[2][1] is not None

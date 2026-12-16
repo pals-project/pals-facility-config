@@ -19,7 +19,7 @@ change_log:
   instance_version: 0.0.1
   summary: Updated the instance to reflect the latest NARAD schema.
 notes:
-- 'Translated from Bmad lattice file: /Users/weijianlin/Documents/Booster/julia/booster_PP1000_current_controls_flat.bmad'
+- 'Translated from Bmad lattice file: booster_PP1000_current_controls_flat.bmad'
 - Generated from a PALSParserPy-expanded lattice without control system enrichment.
 - Enriched with Booster BPM, corrector, quadrupole, sextupole, and main-dipole ADO signal naming rules.
 facility:
