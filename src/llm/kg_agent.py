@@ -11,11 +11,11 @@ import gradio as gr
 from langchain_core.messages import HumanMessage, ToolMessage
 from langchain_core.tools import StructuredTool
 from langchain_openai import ChatOpenAI
-from neo4j import GraphDatabase, Query
+from neo4j import READ_ACCESS, GraphDatabase, Query
 from pydantic import BaseModel, Field
 
 WRITE_CYPHER_PATTERN = re.compile(
-    r"\\b(CREATE|MERGE|DELETE|DETACH|SET|REMOVE|DROP|LOAD\\s+CSV|CALL\\s+dbms\\.)\\b",
+    r"\b(CREATE|MERGE|DELETE|DETACH|SET|REMOVE|DROP|LOAD\s+CSV|CALL\s+dbms\.)\b",
     re.IGNORECASE,
 )
 
@@ -62,7 +62,7 @@ def run_neo4j_query_with_warnings(uri: str, user: str, password: str, database: 
         raise gr.Error("Neo4j URI, user, password, and database are required when graph context is enabled.")
 
     with GraphDatabase.driver(uri.strip(), auth=(user.strip(), password.strip())) as driver:
-        with driver.session(database=database.strip()) as session:
+        with driver.session(database=database.strip(), default_access_mode=READ_ACCESS) as session:
             result = session.run(Query(typed_query))
             records = result.data()
             summary = result.consume()
